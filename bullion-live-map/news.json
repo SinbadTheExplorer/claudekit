@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-11-30T20:12:04Z",
+  "generated_at": "2026-11-30T21:12:06Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+      "published": "2026-11-30T21:11:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "This biotech\u2019s stock rocketed 92% after lung-cancer drug outperforms Merck\u2019s Keytruda",
+      "image": "news-images/9f22d2612ec4656c11eb9dcb.jpg",
+      "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+      "published": "2026-11-30T21:10:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Netflix taps seasoned WBD execs for new film label",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
+      "published": "2026-11-30T20:58:36Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "New proposal \u2018would fundamentally change Medicare as we now know it\u2019",
+      "image": "news-images/693b6969c6ceab5d6f0e141d.jpg",
+      "link": "https://www.marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
+      "published": "2026-11-30T20:57:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Launch of \u2018GTA 6\u2019 was so big it kept people from going to the gym",
+      "image": "news-images/ebdbc49f34beee65dc521eff.jpg",
+      "link": "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories",
+      "published": "2026-11-30T20:55:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Update: US Equity Indexes Advance Following Standout Gains in Communication Services",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-following-205445813.html?.tsrc=rss",
+      "published": "2026-11-30T20:54:45Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "consumer",
+      "headline": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/11/30/black-friday-sales-point-to-strong-holiday-season-for-top-retail-stocks.html",
+      "published": "2026-11-30T20:53:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Rises, Alphabet Surges As AI Trade Heats Up; These Plays Offers Entries (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow.html?.tsrc=rss",
+      "published": "2026-11-30T20:19:07Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "energy",
+      "headline": "U.S. crude oil posts biggest monthly loss since March 2020",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "published": "2026-11-30T20:13:09Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "federal",
       "headline": "Bond traders are betting on more Fed rate hikes beyond December",
@@ -16,14 +88,6 @@
       "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
       "published": "2026-11-30T19:55:38Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "House intelligence panel leadership dropped from Huang interview",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-      "published": "2026-11-30T19:54:08Z",
-      "sentiment": "bearish"
     },
     {
       "category": "federal",
@@ -67,26 +131,10 @@
     },
     {
       "category": "realestate",
-      "headline": "My husband maintains his dad\u2019s house while his sister lives there rent-free. Can we evict her when their father dies?",
+      "headline": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
       "image": "news-images/efb0b8fd6742c661e4c691bb.jpg",
       "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
       "published": "2026-11-30T19:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
-      "published": "2026-11-30T19:25:53Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "energy",
-      "headline": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
-      "published": "2026-11-30T19:25:19Z",
       "sentiment": "neutral"
     },
     {
@@ -98,22 +146,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "healthcare",
-      "headline": "New proposal \u2018would fundamentally change Medicare as we now know it\u2019",
-      "image": "news-images/693b6969c6ceab5d6f0e141d.jpg",
-      "link": "https://www.marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
-      "published": "2026-11-30T19:19:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Up, Anthropic Soars As Dario Amodei Says This; Cyber Play Offers Entry (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
-      "published": "2026-11-30T19:16:26Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "tech",
       "headline": "Update: Wall Street Rises Intraday as Tech Stocks Advance",
       "image": null,
@@ -122,35 +154,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "healthcare",
-      "headline": "This biotech\u2019s stock rocketed 86% after lung-cancer drug outperforms Merck\u2019s Keytruda",
-      "image": "news-images/9f22d2612ec4656c11eb9dcb.jpg",
-      "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-      "published": "2026-11-30T19:05:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-      "published": "2026-11-30T18:52:15Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "energy",
       "headline": "Sector Update: Energy Stocks Rise Monday Afternoon",
       "image": null,
       "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-184457932.html?.tsrc=rss",
       "published": "2026-11-30T18:44:57Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Netflix taps seasoned WBD execs for new film label",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/11/30/netflix-pam-abdy-mike-de-luca-film-label.html",
-      "published": "2026-11-30T18:42:50Z",
       "sentiment": "neutral"
     },
     {
@@ -227,14 +235,6 @@
     },
     {
       "category": "tech",
-      "headline": "How copper cables became a multibillion-dollar battleground for the future of AI",
-      "image": "news-images/2101e71521296e15383865d1.jpg",
-      "link": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories",
-      "published": "2026-11-30T17:26:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
       "image": null,
       "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
@@ -267,6 +267,14 @@
     },
     {
       "category": "financials",
+      "headline": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+      "published": "2026-11-30T15:26:52Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
       "headline": "Wall Street Starts December Up",
       "image": null,
       "link": "https://finance.yahoo.com/markets/articles/wall-street-starts-december-150000347.html?.tsrc=rss",
@@ -274,11 +282,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Stocks Bounce Back. The Correction Might Not Be Done Yet.",
+      "category": "industrials",
+      "headline": "Is GE Aerospace Stock Outperforming the Dow?",
       "image": null,
-      "link": "https://finance.yahoo.com/m/e6e52d17-6ebf-384a-8ca7-0d215aac66e1/stocks-bounce-back.-the.html?.tsrc=rss",
-      "published": "2026-11-30T14:32:00Z",
+      "link": "https://www.barchart.com/story/news/9057867/is-ge-aerospace-stock-outperforming-the-dow?.tsrc=rss",
+      "published": "2026-11-30T14:34:17Z",
       "sentiment": "neutral"
     },
     {
@@ -288,14 +296,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd38e4a0-6b58-4d7f-845b-9da986e8a4f2&amp;mod=mw_rss_bulletins",
       "published": "2026-11-30T14:30:48Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Pre-Markets Up Ahead of \"Jobs Week\" Data",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/articles/pre-markets-ahead-jobs-week-143000091.html?.tsrc=rss",
-      "published": "2026-11-30T14:30:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -322,8 +322,8 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-11-30T20:07:36Z",
-  "source_item_count": 69,
+  "newest_item_published": "2026-11-30T21:11:33Z",
+  "source_item_count": 68,
   "sources": {
     "cnbc": {
       "contributed": 13,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 27,
       "label": "CNBC",
-      "newest": "2026-11-30T19:55:38Z",
+      "newest": "2026-11-30T21:11:33Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-11-30T20:03:00Z",
+      "newest": "2026-11-30T21:10:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -355,10 +355,10 @@
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 19,
+      "fetched": 18,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-11-30T19:39:58Z",
+      "newest": "2026-11-30T20:54:45Z",
       "ok": true
     }
   }
