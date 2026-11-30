@@ -1,12 +1,20 @@
 {
-  "generated_at": "2026-11-30T19:12:09Z",
+  "generated_at": "2026-11-30T20:12:04Z",
   "headlines": [
     {
-      "category": "healthcare",
-      "headline": "This biotech\u2019s stock rocketed 86% after lung-cancer drug outperforms Merck\u2019s Keytruda",
-      "image": "news-images/9f22d2612ec4656c11eb9dcb.jpg",
-      "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
-      "published": "2026-11-30T19:05:00Z",
+      "category": "federal",
+      "headline": "Bond traders are betting on more Fed rate hikes beyond December",
+      "image": "news-images/fa567fa12c406f9579b7ca03.jpg",
+      "link": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e?mod=mw_rss_topstories",
+      "published": "2026-11-30T20:03:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+      "published": "2026-11-30T19:55:38Z",
       "sentiment": "neutral"
     },
     {
@@ -14,8 +22,112 @@
       "headline": "House intelligence panel leadership dropped from Huang interview",
       "image": null,
       "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-      "published": "2026-11-30T19:02:24Z",
+      "published": "2026-11-30T19:54:08Z",
       "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html",
+      "published": "2026-11-30T19:51:29Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "industrials",
+      "headline": "A SpaceX-Tesla merger would finally give Musk the control he seeks",
+      "image": "news-images/0e75b41d4acc0e5f9bb6f6ff.jpg",
+      "link": "https://www.marketwatch.com/story/a-spacex-tesla-merger-would-finally-give-musk-the-control-he-seeks-596cffa6?mod=mw_rss_topstories",
+      "published": "2026-11-30T19:47:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/article/wall-street-is-bouncing-back-from-its-worst-november-since-2008-but-ai-bubble-and-fed-fears-arent-going-anywhere-194220630.html?.tsrc=rss",
+      "published": "2026-11-30T19:39:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/11/28/pslf-payment-count-errors-borrower-restored-credit.html",
+      "published": "2026-11-30T19:39:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
+      "published": "2026-11-30T19:31:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "My husband maintains his dad\u2019s house while his sister lives there rent-free. Can we evict her when their father dies?",
+      "image": "news-images/efb0b8fd6742c661e4c691bb.jpg",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "published": "2026-11-30T19:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/11/30/whats-behind-the-surge-in-cybersecurity-stocks-plus-chip-names-extend-their-rebound.html",
+      "published": "2026-11-30T19:25:53Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "energy",
+      "headline": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "published": "2026-11-30T19:25:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "November Is On Pace for Wall Street's Most Volatile Month Since April 2025",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/af541f94-8b00-3e2c-99e3-11deca1fa7d3/november-is-on-pace-for-wall.html?.tsrc=rss",
+      "published": "2026-11-30T19:25:14Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "New proposal \u2018would fundamentally change Medicare as we now know it\u2019",
+      "image": "news-images/693b6969c6ceab5d6f0e141d.jpg",
+      "link": "https://www.marketwatch.com/story/new-proposal-would-fundamentally-change-medicare-as-we-now-know-it-26de6152?mod=mw_rss_topstories",
+      "published": "2026-11-30T19:19:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Up, Anthropic Soars As Dario Amodei Says This; Cyber Play Offers Entry (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
+      "published": "2026-11-30T19:16:26Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: Wall Street Rises Intraday as Tech Stocks Advance",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-rises-intraday-tech-190843646.html?.tsrc=rss",
+      "published": "2026-11-30T19:08:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "This biotech\u2019s stock rocketed 86% after lung-cancer drug outperforms Merck\u2019s Keytruda",
+      "image": "news-images/9f22d2612ec4656c11eb9dcb.jpg",
+      "link": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+      "published": "2026-11-30T19:05:00Z",
+      "sentiment": "neutral"
     },
     {
       "category": "federal",
@@ -74,27 +186,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Stock Market Today: Dow Up, Anthropic Soars As Dario Amodei Says This; Black Friday Sales Pop (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/76e6c9b2-21da-3a1b-933c-baa2fbf981f5/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
-      "published": "2026-11-30T18:11:07Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "tech",
       "headline": "This chip stock is Morgan Stanley\u2019s new top pick \u2014\u00a0after Nvidia got the boot",
       "image": "news-images/41614973a3ae2eceef22d5d8.jpg",
       "link": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036?mod=mw_rss_topstories",
       "published": "2026-11-30T18:05:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html",
-      "published": "2026-11-30T17:56:47Z",
       "sentiment": "neutral"
     },
     {
@@ -123,6 +219,14 @@
     },
     {
       "category": "tech",
+      "headline": "These AI stocks have risen the most since ChatGPT\u2019s launch four years ago",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8f0f544b-a87e-4559-82e1-f2fa738701b6&amp;mod=mw_rss_bulletins",
+      "published": "2026-11-30T17:29:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
       "headline": "How copper cables became a multibillion-dollar battleground for the future of AI",
       "image": "news-images/2101e71521296e15383865d1.jpg",
       "link": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f?mod=mw_rss_topstories",
@@ -139,50 +243,10 @@
     },
     {
       "category": "other",
-      "headline": "Cramer likes this transport stock and sees knock-on benefits from Anthropic's comeback",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/11/30/cramer-likes-this-transport-stock-and-sees-knock-on-benefits-from-anthropics-comeback.html",
-      "published": "2026-11-30T17:15:29Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "These AI stocks have risen the most since ChatGPT\u2019s launch four years ago",
-      "image": "news-images/cb3111d3daeac65da95a85b7.jpg",
-      "link": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94?mod=mw_rss_topstories",
-      "published": "2026-11-30T17:11:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Don\u2019t make yourself indispensable at work, says expert: You\u2019ll \u2018accidentally trap yourself\u2019",
       "image": null,
       "link": "https://www.cnbc.com/make-it/2026/11/30/dont-make-yourself-indispensable-at-work-executive-coach.html",
       "published": "2026-11-30T17:05:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "These were the worst-performing stocks during a November marked by market mood swings",
-      "image": "news-images/443621b607372a4e9e10422e.jpg",
-      "link": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f?mod=mw_rss_topstories",
-      "published": "2026-11-30T17:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
-      "published": "2026-11-30T16:50:21Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "This is how the AI boom could end badly",
-      "image": "news-images/073048c35ae691a01802c45e.jpg",
-      "link": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd?mod=mw_rss_topstories",
-      "published": "2026-11-30T16:44:00Z",
       "sentiment": "neutral"
     },
     {
@@ -194,43 +258,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "realestate",
-      "headline": "My husband maintains his dad\u2019s house while his sister lives there rent-free. Can we evict her when their father dies?",
-      "image": "news-images/efb0b8fd6742c661e4c691bb.jpg",
-      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-      "published": "2026-11-30T16:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Before buying cheap tech stocks, consider this warning sign",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6cc0af81-f554-40bd-91ab-1f5ed9bdeb91&amp;mod=mw_rss_bulletins",
       "published": "2026-11-30T15:40:20Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
-      "published": "2026-11-30T15:26:52Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "The U.S. shut a chip loophole. Could China\u2019s AI momentum stall?",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
-      "published": "2026-11-30T15:09:23Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The workplace benefits Gen Z values more than older generations\u2014'Pretty soon, they're going to be the managers in the room'",
-      "image": null,
-      "link": "https://www.cnbc.com/make-it/2026/11/30/gen-z-workplace-benefits-free-food-flexibility-mentorship.html",
-      "published": "2026-11-30T15:00:01Z",
       "sentiment": "neutral"
     },
     {
@@ -266,36 +298,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Nasdaq and S&P 500 Futures Advance as AI Stocks Recover Ahead of US Employment Data: Wall Street",
-      "image": null,
-      "link": "https://investorshub.advfn.com/market-news/article/40897/nasdaq-and-sp-500-futures-advance-as-ai-stocks-recover-ahead-of-us-employment-data-wall-street?.tsrc=rss",
-      "published": "2026-11-30T14:23:08Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Economic calendar: Jobs data takes center stage this week",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8b2fccc7-34be-4301-9345-89c88fc7417b&amp;mod=mw_rss_bulletins",
       "published": "2026-11-30T14:20:18Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Tech Stocks Extend Recovery",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140850790.html?.tsrc=rss",
-      "published": "2026-11-30T14:08:50Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Update: US Equity Futures Rise Pre-Bell as Tech Stocks Continue Momentum From Last Week's Rally",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-135248250.html?.tsrc=rss",
-      "published": "2026-11-30T13:52:48Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95c0ea13-8ad2-4f4d-96f3-a0d06fd565d2&amp;mod=mw_rss_bulletins",
       "published": "2026-11-29T14:37:47Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "A stock-market bottom may be forming. The Fed remains a wild card.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=edd115cc-c3e9-45cf-885e-0687fd1b5b9d&amp;mod=mw_rss_bulletins",
-      "published": "2026-11-29T14:08:58Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-11-30T19:05:00Z",
+  "newest_item_published": "2026-11-30T20:07:36Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 13,
       "error": null,
       "fetched": 30,
-      "fresh": 26,
+      "fresh": 27,
       "label": "CNBC",
-      "newest": "2026-11-30T19:02:24Z",
+      "newest": "2026-11-30T19:55:38Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,16 +340,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-11-30T19:05:00Z",
+      "newest": "2026-11-30T20:03:00Z",
       "ok": true
     },
     "mw_bulletins": {
       "contributed": 7,
       "error": null,
       "fetched": 10,
-      "fresh": 9,
+      "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-11-30T18:34:34Z",
+      "newest": "2026-11-30T20:07:36Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 19,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-11-30T18:44:57Z",
+      "newest": "2026-11-30T19:39:58Z",
       "ok": true
     }
   }
