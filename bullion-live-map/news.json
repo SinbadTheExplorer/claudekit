@@ -1,6 +1,126 @@
 {
-  "generated_at": "2026-12-01T16:12:04Z",
+  "generated_at": "2026-12-01T17:12:05Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Gen Z is more likely to bet on sports than invest, poll finds",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
+      "published": "2026-12-01T17:09:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "published": "2026-12-01T17:04:11Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Job openings rose in October to highest level in more than two years",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+      "published": "2026-12-01T17:01:17Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+      "published": "2026-12-01T16:58:34Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "published": "2026-12-01T16:57:54Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+      "published": "2026-12-01T16:51:39Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "published": "2026-12-01T16:51:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Fintech Tests Entry (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
+      "published": "2026-12-01T16:46:51Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "These small-cap stocks are relatively cheap and expected to soar",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=44bcdbf3-b506-42f0-a379-abeba57e7210&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-01T16:46:31Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Cramer says stick with this industrial AI stock. Plus, his thoughts on Jensen Huang's testimony",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/01/cramer-on-this-industrial-ai-stock-plus-his-thoughts-on-jensen-huang.html",
+      "published": "2026-12-01T16:45:23Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
+      "image": "news-images/c7e633e20abe327546db313c.jpg",
+      "link": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02?mod=mw_rss_topstories",
+      "published": "2026-12-01T16:39:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "federal",
+      "headline": "Jensen Huang repeated his apologies before Congress\u2014here\u2019s what a truly accountable leader would do, says expert",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/01/jensen-huang-apology-accountability.html",
+      "published": "2026-12-01T16:36:16Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
+      "published": "2026-12-01T16:30:18Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "financials",
+      "headline": "Wall Street's Ed Yardeni makes a strong S&P 500 call for 2027",
+      "image": null,
+      "link": "https://www.thestreet.com/investing/stocks/wall-streets-ed-yardeni-makes-a-strong-sp-500-call-for-2027?.tsrc=rss",
+      "published": "2026-12-01T16:17:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Don\u2019t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
+      "image": "news-images/d8ef03ab434f52600bb530f3.jpg",
+      "link": "https://www.marketwatch.com/story/dont-cross-this-medicare-income-threshold-if-you-earn-1-too-much-it-can-cost-you-1-000-1a49b7e2?mod=mw_rss_topstories",
+      "published": "2026-12-01T16:13:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
@@ -11,34 +131,10 @@
     },
     {
       "category": "other",
-      "headline": "Democrats elect Chuck Schumer as Senate majority leader over Chris Van Hollen",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-      "published": "2026-12-01T16:04:31Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Black Friday and Cyber Monday spending stays strong despite inflation",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-      "published": "2026-12-01T16:04:12Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "More dads are using paternity leave to save their families thousands of dollars \u2014 but they still have to win the \u2018boss lottery\u2019",
       "image": "news-images/e7889dbce3fbd300bb63ef2c.jpg",
       "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
       "published": "2026-12-01T16:03:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Job openings rose in October to highest level in more than two years",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-      "published": "2026-12-01T16:01:39Z",
       "sentiment": "neutral"
     },
     {
@@ -59,35 +155,11 @@
     },
     {
       "category": "tech",
-      "headline": "Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Chip Plays Shine (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
-      "published": "2026-12-01T15:38:52Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "China restricts exports of humanoid robots \u2014 and underlying tech",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
-      "published": "2026-12-01T15:37:08Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Cerebras\u2019s stock soars toward best day ever following Nvidia partnership",
       "image": "news-images/abd4d72db2d9f3790e87df59.jpg",
       "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
       "published": "2026-12-01T15:24:00Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "published": "2026-12-01T15:20:51Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -123,42 +195,10 @@
     },
     {
       "category": "tech",
-      "headline": "Trump reportedly wants a U.S. stake in Nvidia. Here\u2019s how past bets have paid off.",
-      "image": "news-images/1446fe5caed19743d451bd08.jpg",
-      "link": "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories",
-      "published": "2026-12-01T15:10:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
-      "published": "2026-12-01T15:07:46Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Bloom Energy\u2019s stock is surging as investors cheer a possible SpaceX deal",
-      "image": "news-images/850feeee9927843eccae6689.jpg",
-      "link": "https://www.marketwatch.com/story/bloom-energys-stock-is-surging-as-investors-cheer-a-possible-spacex-deal-4c777ca1?mod=mw_rss_topstories",
-      "published": "2026-12-01T15:06:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Nvidia\u2019s Huang says government didn\u2019t warn him of Chinese spy suspicion",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7df7b52f-0270-49ad-89c2-b6ee34fb6c8c&amp;mod=mw_rss_bulletins",
       "published": "2026-12-01T14:38:12Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
-      "published": "2026-12-01T14:32:54Z",
       "sentiment": "neutral"
     },
     {
@@ -186,22 +226,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "healthcare",
-      "headline": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/sara-brenner-acting-fda-commissioner-rkf-jr.html",
-      "published": "2026-12-01T14:20:23Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "international",
-      "headline": "NATO member Estonia closes road border with Russia, says other countries may follow",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html",
-      "published": "2026-12-01T14:17:56Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "US Stock Futures Point Higher as Technology Recovery Continues Ahead of Nvidia CEO Testimony: Dow Jones, S&P, Nasdaq, Wall Street",
       "image": null,
@@ -215,14 +239,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141453228.html?.tsrc=rss",
       "published": "2026-12-01T14:14:53Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Prada rebrands as 1913 Group after Versace acquisition",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
-      "published": "2026-12-01T14:14:37Z",
       "sentiment": "neutral"
     },
     {
@@ -256,14 +272,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-edge-higher-135111296.html?.tsrc=rss",
       "published": "2026-12-01T13:51:11Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Major Indexes Tick Higher in Early Trading as Market Looks to Extend Recent AI Rally; Nvidia Shares Jump",
-      "image": null,
-      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12012026-12291461?.tsrc=rss",
-      "published": "2026-12-01T13:28:29Z",
-      "sentiment": "bullish"
     },
     {
       "category": "industrials",
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d4497cb4-0951-49a4-aae7-d7c69b030136&amp;mod=mw_rss_bulletins",
       "published": "2026-11-30T21:13:15Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "federal",
-      "headline": "Bond traders are betting on more Fed rate hikes beyond December",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a6a19530-42e6-42db-b0fa-0e90446aad66&amp;mod=mw_rss_bulletins",
-      "published": "2026-11-30T20:07:36Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-01T16:08:00Z",
+  "newest_item_published": "2026-12-01T17:09:44Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-01T16:04:31Z",
+      "newest": "2026-12-01T17:09:44Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-01T16:08:00Z",
+      "newest": "2026-12-01T16:39:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-01T15:13:31Z",
+      "newest": "2026-12-01T16:46:31Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-01T15:38:52Z",
+      "newest": "2026-12-01T16:46:51Z",
       "ok": true
     }
   }
