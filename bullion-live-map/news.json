@@ -1,13 +1,85 @@
 {
-  "generated_at": "2026-12-01T20:12:04Z",
+  "generated_at": "2026-12-01T21:12:08Z",
   "headlines": [
     {
       "category": "tech",
-      "headline": "Amazon showcases its AI prowess. Plus, why Cardinal Health is having its worst day of 2026",
+      "headline": "Dow clinches 6th straight day of gains as tech rally boosts Nasdaq, S&P 500",
       "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/01/amazon-showcases-its-ai-prowess-plus-why-cardinal-health-is-having-its-worst-day-of-2026.html",
-      "published": "2026-12-01T19:57:43Z",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=631ccda6-6b36-4c0f-ba80-f9d75eac98cb&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-01T21:03:19Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Rise Late Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205930504.html?.tsrc=rss",
+      "published": "2026-12-01T20:59:30Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Advance as Communication Services, Technology Boost AI Trade",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-advance-communication-205246376.html?.tsrc=rss",
+      "published": "2026-12-01T20:52:46Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/01/its-a-new-era-for-nvidia-as-jensen-huang-testifies-during-the-chipmakers-splashy-conference.html",
+      "published": "2026-12-01T20:48:11Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Up As Amazon Unveils Open AI model; This Leisure Play Clears Entry (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up-as.html?.tsrc=rss",
+      "published": "2026-12-01T20:47:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Corporate insiders are buying the dip again. That\u2019s a good sign for the market.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=783e794b-cf99-40bd-b6ef-62e5bac9985e&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-01T20:41:01Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Amazon turns to a dot-com-era financing move to fund its AI push",
+      "image": "news-images/7df7a90b0c661a55eedc7046.jpg",
+      "link": "https://www.marketwatch.com/story/amazon-turns-to-a-dot-com-era-financing-move-to-fund-its-ai-push-7597dc02?mod=mw_rss_topstories",
+      "published": "2026-12-01T20:38:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+      "image": "news-images/cd5c6bbc20ec9417d93e7461.jpg",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "published": "2026-12-01T20:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Corporate insiders are buying the dip again \u2014 and that\u2019s a good sign for the stock market",
+      "image": "news-images/f97c4b574902963929d28d02.jpg",
+      "link": "https://www.marketwatch.com/story/corporate-insiders-are-buying-the-dip-again-and-thats-a-good-sign-for-the-stock-market-84557ecf?mod=mw_rss_topstories",
+      "published": "2026-12-01T20:11:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "crypto",
+      "headline": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/crypto-may-have-grown-up-but-the-trump-token-crash-shows-a-wild-west-flavor-remains-.html",
+      "published": "2026-12-01T20:00:22Z",
+      "sentiment": "bearish"
     },
     {
       "category": "other",
@@ -51,18 +123,18 @@
     },
     {
       "category": "tech",
-      "headline": "Stock Market Today: Dow Up As Amazon Unveils Open AI Model; This Stock Soars On SpaceX Move (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up-as.html?.tsrc=rss",
-      "published": "2026-12-01T19:19:53Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
       "headline": "Update: Equities Rise Intraday as Markets Parse Nvidia CEO Huang's Remarks",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-markets-parse-191549469.html?.tsrc=rss",
       "published": "2026-12-01T19:15:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Salesforce options are doing something unusual ahead of earnings",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/salesforce-options-are-doing-something-unusual-ahead-of-earnings.html",
+      "published": "2026-12-01T19:15:14Z",
       "sentiment": "neutral"
     },
     {
@@ -138,14 +210,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Black Friday and Cyber Monday spending stays strong despite inflation",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-      "published": "2026-12-01T18:16:10Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Anthropic\u2019s stock keeps rising. This analyst says it\u2019s time to \u2018own the leader.\u2019",
       "image": null,
@@ -186,14 +250,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "realestate",
-      "headline": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-      "image": "news-images/cd5c6bbc20ec9417d93e7461.jpg",
-      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "published": "2026-12-01T17:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Stock Market Run-up Builds Thanks to an AI Rebound and Rising Oil",
       "image": null,
@@ -218,14 +274,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "financials",
-      "headline": "Wall Street's Ed Yardeni makes a strong S&P 500 call for 2027",
-      "image": null,
-      "link": "https://www.thestreet.com/investing/stocks/wall-streets-ed-yardeni-makes-a-strong-sp-500-call-for-2027?.tsrc=rss",
-      "published": "2026-12-01T16:17:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "healthcare",
       "headline": "Don\u2019t cross this Medicare income threshold: If you earn $1 too much, it can cost you $1,000",
       "image": "news-images/d8ef03ab434f52600bb530f3.jpg",
@@ -239,22 +287,6 @@
       "image": "news-images/34f5a0e546c3ce10649e64e9.jpg",
       "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
       "published": "2026-12-01T16:08:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "More dads are using paternity leave to save their families thousands of dollars \u2014 but they still have to win the \u2018boss lottery\u2019",
-      "image": "news-images/e7889dbce3fbd300bb63ef2c.jpg",
-      "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
-      "published": "2026-12-01T16:03:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Job openings hit 2\u00bd-year high. Is hiring also on the upswing?",
-      "image": "news-images/bdc45481205802596962db18.jpg",
-      "link": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
-      "published": "2026-12-01T15:45:00Z",
       "sentiment": "neutral"
     },
     {
@@ -274,14 +306,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "December Kicks Off With Another Rally, but It's Not the All-Clear",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/fc0f7ed0-988f-3467-9c14-166aa7677a41/december-kicks-off-with.html?.tsrc=rss",
-      "published": "2026-12-01T14:31:51Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "tech",
       "headline": "Dow opens higher as tech rebound enters a third session",
       "image": null,
@@ -296,42 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=460cfdb5-fff4-4271-a6a8-a28ae4f9461b&amp;mod=mw_rss_bulletins",
       "published": "2026-12-01T12:33:27Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "This new $1,000 tax break is another great reason to donate on Giving Tuesday",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16981973-d841-4a5a-b1c3-81eed4e31651&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-01T00:48:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I'm 73 with $88,000 in RMDs coming next year. How can I keep my taxes low?",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b4424676-eecd-4c2b-9411-eca501259af2&amp;mod=mw_rss_bulletins",
-      "published": "2026-11-30T23:13:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Will stocks rise in December? What history shows for the Dow, S&P 500 and Nasdaq",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72198529-e586-46cf-a7d0-744efb29f6ea&amp;mod=mw_rss_bulletins",
-      "published": "2026-11-30T22:32:56Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-01T19:57:43Z",
-  "source_item_count": 66,
+  "newest_item_published": "2026-12-01T21:03:19Z",
+  "source_item_count": 68,
   "sources": {
     "cnbc": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-01T19:57:43Z",
+      "newest": "2026-12-01T20:48:11Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-01T19:13:00Z",
+      "newest": "2026-12-01T20:38:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 10,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-01T19:14:43Z",
+      "newest": "2026-12-01T21:03:19Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 16,
-      "fresh": 16,
+      "fetched": 18,
+      "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-01T19:19:53Z",
+      "newest": "2026-12-01T20:59:30Z",
       "ok": true
     }
   }
