@@ -1,12 +1,84 @@
 {
-  "generated_at": "2026-12-01T19:12:04Z",
+  "generated_at": "2026-12-01T20:12:04Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Amazon showcases its AI prowess. Plus, why Cardinal Health is having its worst day of 2026",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/01/amazon-showcases-its-ai-prowess-plus-why-cardinal-health-is-having-its-worst-day-of-2026.html",
+      "published": "2026-12-01T19:57:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Trump\u2019s immigration crackdown is slowing the economy and shrinking the population, report says",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html",
+      "published": "2026-12-01T19:57:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
+      "published": "2026-12-01T19:55:32Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "published": "2026-12-01T19:11:13Z",
+      "published": "2026-12-01T19:51:17Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+      "published": "2026-12-01T19:28:57Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Disney shares are nearing a once-improbable milestone",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html",
+      "published": "2026-12-01T19:27:27Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Up As Amazon Unveils Open AI Model; This Stock Soars On SpaceX Move (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up-as.html?.tsrc=rss",
+      "published": "2026-12-01T19:19:53Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: Equities Rise Intraday as Markets Parse Nvidia CEO Huang's Remarks",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-markets-parse-191549469.html?.tsrc=rss",
+      "published": "2026-12-01T19:15:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "How I\u2019m saving $1,300 on my health insurance next year",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95bd9ab1-182a-4fc9-9630-2532ced85611&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-01T19:14:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Launch of \u2018GTA 6\u2019 was so big it kept people from going to the gym",
+      "image": "news-images/ebdbc49f34beee65dc521eff.jpg",
+      "link": "https://www.marketwatch.com/story/launch-of-gta-6-was-so-big-it-kept-people-from-going-to-the-gym-eac8cb7e?mod=mw_rss_topstories",
+      "published": "2026-12-01T19:13:00Z",
       "sentiment": "neutral"
     },
     {
@@ -18,20 +90,20 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-      "published": "2026-12-01T18:50:33Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Update: US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-184428527.html?.tsrc=rss",
       "published": "2026-12-01T18:44:28Z",
       "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Constellation\u2019s new CEO is going outside the brewer\u2019s sweet spot for the next leg of growth",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/01/constellation-ceo-going-outside-brewer-sweet-spot-for-next-leg-of-growth.html",
+      "published": "2026-12-01T18:42:31Z",
+      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -90,22 +162,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Stock Market Today: Dow, Nasdaq Up As Jensen Huang Says This; Rubrik Plunges, Defends Key Level (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow%2C.html?.tsrc=rss",
-      "published": "2026-12-01T17:45:06Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Amazon releases open-weight AI model as potential China crackdown looms",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
-      "published": "2026-12-01T17:45:01Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "federal",
       "headline": "Update: Communication Services, Technology Push US Equity Indexes Higher Amid Soaring Treasury Yields",
       "image": null,
@@ -138,30 +194,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Gen Z is more likely to bet on sports than invest, poll finds",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/gen-z-sports-betting-investing.html",
-      "published": "2026-12-01T17:09:44Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Job openings rose in October to highest level in more than two years",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
-      "published": "2026-12-01T17:01:17Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
-      "published": "2026-12-01T16:58:34Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Stock Market Run-up Builds Thanks to an AI Rebound and Rising Oil",
       "image": null,
@@ -176,14 +208,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=44bcdbf3-b506-42f0-a379-abeba57e7210&amp;mod=mw_rss_bulletins",
       "published": "2026-12-01T16:46:31Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Cramer says stick with this industrial AI stock. Plus, his thoughts on Jensen Huang's testimony",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/01/cramer-on-this-industrial-ai-stock-plus-his-thoughts-on-jensen-huang.html",
-      "published": "2026-12-01T16:45:23Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -235,14 +259,6 @@
     },
     {
       "category": "tech",
-      "headline": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
-      "image": "news-images/fb066666f58dc8b0748fe2b4.jpg",
-      "link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
-      "published": "2026-12-01T15:42:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Trump reportedly wants a U.S. stake in Nvidia. How past bets have paid off.",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a83b4f9c-5a06-4745-b489-532b2afe27c4&amp;mod=mw_rss_bulletins",
@@ -271,14 +287,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d333696e-9d23-4b05-899f-6a0008a3738f&amp;mod=mw_rss_bulletins",
       "published": "2026-12-01T14:30:51Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Dow Jones Industrial Average: Blue-Chip Stocks Look to Rebound After a Rough November",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/01/dow-jones-industrial-average-blue-chip-stocks-look-to-rebound-after-a-rough-november/?.tsrc=rss",
-      "published": "2026-12-01T14:20:32Z",
       "sentiment": "bullish"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72198529-e586-46cf-a7d0-744efb29f6ea&amp;mod=mw_rss_bulletins",
       "published": "2026-11-30T22:32:56Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "A SpaceX-Tesla merger would finally give Elon Musk the control he seeks",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=62da2977-c706-4cd6-bfaf-24494f97aa3c&amp;mod=mw_rss_bulletins",
-      "published": "2026-11-30T21:26:41Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-01T19:11:13Z",
+  "newest_item_published": "2026-12-01T19:57:43Z",
   "source_item_count": 66,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-01T19:11:13Z",
+      "newest": "2026-12-01T19:57:43Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-01T19:00:00Z",
+      "newest": "2026-12-01T19:13:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-01T18:02:42Z",
+      "newest": "2026-12-01T19:14:43Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 16,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-01T18:44:28Z",
+      "newest": "2026-12-01T19:19:53Z",
       "ok": true
     }
   }
