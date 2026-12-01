@@ -1,20 +1,132 @@
 {
-  "generated_at": "2026-12-01T15:12:05Z",
+  "generated_at": "2026-12-01T16:12:04Z",
   "headlines": [
     {
-      "category": "tech",
-      "headline": "Trump reportedly wants a U.S. stake in Nvidia. Here\u2019s how past bets have paid off.",
-      "image": "news-images/1446fe5caed19743d451bd08.jpg",
-      "link": "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories",
-      "published": "2026-12-01T15:10:00Z",
+      "category": "other",
+      "headline": "Most Americans believe their finances will get better next year. Here\u2019s how to make that happen.",
+      "image": "news-images/34f5a0e546c3ce10649e64e9.jpg",
+      "link": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6?mod=mw_rss_topstories",
+      "published": "2026-12-01T16:08:00Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Democrats elect Chuck Schumer as Senate majority leader over Chris Van Hollen",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+      "published": "2026-12-01T16:04:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "published": "2026-12-01T16:04:12Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "More dads are using paternity leave to save their families thousands of dollars \u2014 but they still have to win the \u2018boss lottery\u2019",
+      "image": "news-images/e7889dbce3fbd300bb63ef2c.jpg",
+      "link": "https://www.marketwatch.com/story/dads-are-using-paternity-leave-to-save-their-families-thousands-of-dollars-but-its-still-a-boss-lottery-d7eabe58?mod=mw_rss_topstories",
+      "published": "2026-12-01T16:03:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Job openings rose in October to highest level in more than two years",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html",
+      "published": "2026-12-01T16:01:39Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Job openings hit 2\u00bd-year high. Is hiring also on the upswing?",
+      "image": "news-images/bdc45481205802596962db18.jpg",
+      "link": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d?mod=mw_rss_topstories",
+      "published": "2026-12-01T15:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
+      "image": "news-images/fb066666f58dc8b0748fe2b4.jpg",
+      "link": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171?mod=mw_rss_topstories",
+      "published": "2026-12-01T15:42:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Up, Nvidia Jumps As Jensen Huang Says This; Chip Plays Shine (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
+      "published": "2026-12-01T15:38:52Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "China restricts exports of humanoid robots \u2014 and underlying tech",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "published": "2026-12-01T15:37:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Cerebras\u2019s stock soars toward best day ever following Nvidia partnership",
+      "image": "news-images/abd4d72db2d9f3790e87df59.jpg",
+      "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
+      "published": "2026-12-01T15:24:00Z",
+      "sentiment": "bullish"
     },
     {
       "category": "tech",
       "headline": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "published": "2026-12-01T15:08:29Z",
+      "published": "2026-12-01T15:20:51Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
+      "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
+      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "published": "2026-12-01T15:20:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+      "image": "news-images/efb0b8fd6742c661e4c691bb.jpg",
+      "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+      "published": "2026-12-01T15:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "My wealthy brother and I split a $6,000 bill 50/50 for our parents\u2019 Christmas flights and hotel. Is that fair?",
+      "image": "news-images/77b8565beb9561bbfb735b05.jpg",
+      "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+      "published": "2026-12-01T15:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Trump reportedly wants a U.S. stake in Nvidia. How past bets have paid off.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a83b4f9c-5a06-4745-b489-532b2afe27c4&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-01T15:13:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Trump reportedly wants a U.S. stake in Nvidia. Here\u2019s how past bets have paid off.",
+      "image": "news-images/1446fe5caed19743d451bd08.jpg",
+      "link": "https://www.marketwatch.com/story/trump-reportedly-wants-a-u-s-stake-in-nvidia-heres-how-past-bets-have-paid-off-3e5b3677?mod=mw_rss_topstories",
+      "published": "2026-12-01T15:10:00Z",
       "sentiment": "neutral"
     },
     {
@@ -34,30 +146,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "healthcare",
-      "headline": "How I\u2019m saving $1,300 on my health insurance next year",
-      "image": "news-images/eb9bbd659401579179bd0bef.jpg",
-      "link": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
-      "published": "2026-12-01T14:52:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Jensen Huang tells lawmakers Nvidia didn\u2019t believe its restricted chips would go to China",
-      "image": "news-images/515d8a0a9af6b80f34ee0070.jpg",
-      "link": "https://www.marketwatch.com/story/jensen-huang-tells-lawmakers-nvidia-didnt-believe-it-was-selling-chips-that-would-go-to-china-and-he-says-the-government-didnt-warn-him-about-potential-spy-04d7e375?mod=mw_rss_topstories",
-      "published": "2026-12-01T14:49:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Extends Gains As Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow.html?.tsrc=rss",
-      "published": "2026-12-01T14:48:54Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "tech",
       "headline": "Nvidia\u2019s Huang says government didn\u2019t warn him of Chinese spy suspicion",
       "image": null,
@@ -74,20 +162,20 @@
       "sentiment": "neutral"
     },
     {
+      "category": "other",
+      "headline": "December Kicks Off With Another Rally, but It's Not the All-Clear",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/fc0f7ed0-988f-3467-9c14-166aa7677a41/december-kicks-off-with.html?.tsrc=rss",
+      "published": "2026-12-01T14:31:51Z",
+      "sentiment": "bullish"
+    },
+    {
       "category": "tech",
       "headline": "Dow opens higher as tech rebound enters a third session",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d333696e-9d23-4b05-899f-6a0008a3738f&amp;mod=mw_rss_bulletins",
       "published": "2026-12-01T14:30:51Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday \u2014 and beyond",
-      "image": "news-images/c77bd09eb55d1973246a1bbd.jpg",
-      "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-      "published": "2026-12-01T14:25:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -138,34 +226,10 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "North Korea\u2019s Kim Jong Un holds talks with China\u2019s Xi in historic state visit",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html",
-      "published": "2026-12-01T14:10:44Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/01/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-      "published": "2026-12-01T14:04:18Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Winning ETF Areas of a Bitter November",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/winning-etf-areas-bitter-november-140000251.html?.tsrc=rss",
-      "published": "2026-12-01T14:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I\u2019ve been married for 58 years and we\u2019ve shared every penny. Why do so many couples keep their finances separate?",
-      "image": "news-images/0a0c87a10e18a60e48151710.jpg",
-      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
       "published": "2026-12-01T14:00:00Z",
       "sentiment": "neutral"
     },
@@ -176,14 +240,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/global-x-nyse-100-etf-135500345.html?.tsrc=rss",
       "published": "2026-12-01T13:55:00Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Expensive artificial-intelligence stocks alone won\u2019t pop this market bubble \u2014 history shows what actually triggers a bust",
-      "image": "news-images/ef17f6e328682e0349801e28.jpg",
-      "link": "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585?mod=mw_rss_topstories",
-      "published": "2026-12-01T13:54:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -202,60 +258,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
-      "image": "news-images/1880f7892ad815e354b222d3.jpg",
-      "link": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories",
-      "published": "2026-12-01T13:47:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "realestate",
-      "headline": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html",
-      "published": "2026-12-01T13:32:24Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-      "image": "news-images/cd5c6bbc20ec9417d93e7461.jpg",
-      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "published": "2026-12-01T13:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
-      "headline": "Stock Market Today: S&P 500, Nasdaq Futures Rise as Market Looks to Extend Recent AI Rally",
+      "headline": "Stock Market Today: Major Indexes Tick Higher in Early Trading as Market Looks to Extend Recent AI Rally; Nvidia Shares Jump",
       "image": null,
       "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12012026-12291461?.tsrc=rss",
       "published": "2026-12-01T13:28:29Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
-      "published": "2026-12-01T13:19:09Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "Why the housing slump hasn\u2019t broken the U.S. economy: the stock market has replaced the American dream",
-      "image": "news-images/17706e5751c64ed4f03ec40b.jpg",
-      "link": "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d?mod=mw_rss_topstories",
-      "published": "2026-12-01T13:16:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "US Equity Futures Edge Higher Pre-Bell as AI Stocks Continue Recovery",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-edge-higher-130258373.html?.tsrc=rss",
-      "published": "2026-12-01T13:02:58Z",
-      "sentiment": "neutral"
     },
     {
       "category": "industrials",
@@ -312,18 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a6a19530-42e6-42db-b0fa-0e90446aad66&amp;mod=mw_rss_bulletins",
       "published": "2026-11-30T20:07:36Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "New proposal \u2018would fundamentally change Medicare as we now know it\u2019",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4c5c87d7-81ab-4221-be60-964b826de0f6&amp;mod=mw_rss_bulletins",
-      "published": "2026-11-30T19:25:37Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-01T15:10:00Z",
-  "source_item_count": 67,
+  "newest_item_published": "2026-12-01T16:08:00Z",
+  "source_item_count": 68,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-01T15:08:29Z",
+      "newest": "2026-12-01T16:04:31Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-01T15:10:00Z",
+      "newest": "2026-12-01T16:08:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-01T14:38:12Z",
+      "newest": "2026-12-01T15:13:31Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 17,
-      "fresh": 16,
+      "fetched": 18,
+      "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-01T14:48:54Z",
+      "newest": "2026-12-01T15:38:52Z",
       "ok": true
     }
   }
