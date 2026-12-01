@@ -1,12 +1,148 @@
 {
-  "generated_at": "2026-12-01T13:12:07Z",
+  "generated_at": "2026-12-01T14:12:07Z",
   "headlines": [
     {
+      "category": "tech",
+      "headline": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "published": "2026-12-01T14:11:35Z",
+      "sentiment": "neutral"
+    },
+    {
       "category": "other",
-      "headline": "The Devil Wears\u2026 \u20181913 Group\u2019? Prada fashion group changes its name",
+      "headline": "Prada rebrands as 1913 Group after Versace acquisition",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/01/prada-1913-group-name-change.html",
-      "published": "2026-12-01T13:04:07Z",
+      "published": "2026-12-01T14:08:53Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/01/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+      "published": "2026-12-01T14:04:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I\u2019ve been married for 58 years and we\u2019ve shared every penny. Why do so many couples keep their finances separate?",
+      "image": "news-images/0a0c87a10e18a60e48151710.jpg",
+      "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
+      "published": "2026-12-01T14:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Global X NYSE 100 ETF Begins Week with Nearly 2% Jump: NYSE Content Update",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/global-x-nyse-100-etf-135500345.html?.tsrc=rss",
+      "published": "2026-12-01T13:55:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Expensive artificial-intelligence stocks alone won\u2019t pop this market bubble \u2014 history shows what actually triggers a bust",
+      "image": "news-images/ef17f6e328682e0349801e28.jpg",
+      "link": "https://www.marketwatch.com/story/expensive-artificial-intelligence-stocks-alone-wont-pop-this-market-bubble-history-shows-what-actually-triggers-a-bust-98790585?mod=mw_rss_topstories",
+      "published": "2026-12-01T13:54:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Tech Futures Extend Gains; Nvidia Jumps Ahead Of Jensen Huang Hearing (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-tech.html?.tsrc=rss",
+      "published": "2026-12-01T13:53:12Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Futures Edge Higher Pre-Bell as AI Stocks Continue Recovery",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-edge-higher-135111296.html?.tsrc=rss",
+      "published": "2026-12-01T13:51:11Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "This veteran investor issued warnings ahead of the 1987 crash and the dot-com bust. He sees a 50% Nasdaq plunge ahead.",
+      "image": "news-images/1880f7892ad815e354b222d3.jpg",
+      "link": "https://www.marketwatch.com/story/this-veteran-investor-issued-warnings-ahead-of-the-1987-crash-and-the-dot-com-bust-he-sees-a-50-nasdaq-plunge-ahead-2cbbc43e?mod=mw_rss_topstories",
+      "published": "2026-12-01T13:47:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "realestate",
+      "headline": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html",
+      "published": "2026-12-01T13:32:24Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+      "image": "news-images/cd5c6bbc20ec9417d93e7461.jpg",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "published": "2026-12-01T13:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/anthropic-ai-math-security-shortcut.html",
+      "published": "2026-12-01T13:24:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/comeback-quandary-why-this-market-bounce-may-have-trouble-keeping-momentum.html",
+      "published": "2026-12-01T13:19:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Futures Extend Gains as Nvidia CEO Readies for Congress",
+      "image": null,
+      "link": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?.tsrc=rss",
+      "published": "2026-12-01T13:17:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "realestate",
+      "headline": "Why the housing slump hasn\u2019t broken the U.S. economy: the stock market has replaced the American dream",
+      "image": "news-images/17706e5751c64ed4f03ec40b.jpg",
+      "link": "https://www.marketwatch.com/story/why-the-housing-slump-hasnt-broken-the-u-s-economy-the-stock-market-has-replaced-the-american-dream-9bbf8d7d?mod=mw_rss_topstories",
+      "published": "2026-12-01T13:16:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "This charitable tax break could be a 'lost deduction' for 2026, advisor says \u2014 how to claim it",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/charitable-deduction-nonitemizers-2026.html",
+      "published": "2026-12-01T13:15:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "image": "news-images/30337d1c28855fc80a2a8f5d.jpg",
+      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "published": "2026-12-01T13:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
+      "published": "2026-12-01T13:11:51Z",
       "sentiment": "neutral"
     },
     {
@@ -23,14 +159,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-edge-higher-130258373.html?.tsrc=rss",
       "published": "2026-12-01T13:02:58Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/bidding-for-commercial-real-estate-weakens-despite-ample-credit.html",
-      "published": "2026-12-01T13:00:01Z",
       "sentiment": "neutral"
     },
     {
@@ -83,22 +211,6 @@
     },
     {
       "category": "other",
-      "headline": "Advent calendars are bigger than ever \u2014 now that they contain wine, tinned fish and lingerie",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/advent-calendars-retail-sales-trend.html",
-      "published": "2026-12-01T12:01:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/saxo-outrageous-2027-predictions.html",
-      "published": "2026-12-01T11:53:11Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "November Rattled Traders. Fools Kept Their Cool.",
       "image": null,
       "link": "https://www.fool.com/investing/2026/12/01/november-rattled-traders-fools-kept-their-cool/?.tsrc=rss",
@@ -107,7 +219,7 @@
     },
     {
       "category": "other",
-      "headline": "Stock-market rebounds are a trap, says strategist who warns the bull run has already peaked",
+      "headline": "Stock-market rebounds are a trap, says strategist who warns the bull is out of running room",
       "image": "news-images/d3e9ebef2a666ca42bd5c9c3.jpg",
       "link": "https://www.marketwatch.com/story/stock-market-rebounds-are-a-trap-says-strategist-who-warns-the-bull-run-has-already-peaked-d9c36335?mod=mw_rss_topstories",
       "published": "2026-12-01T11:39:00Z",
@@ -130,124 +242,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Euro zone inflation eases from three-year high \u2014 but rate hike still looms",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/euro-zone-inflation-interest-rates.html",
-      "published": "2026-12-01T11:23:18Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "My wealthy brother and I split a $6,000 bill 50/50 for our parents\u2019 Christmas flights and hotel. Is that fair?",
-      "image": "news-images/77b8565beb9561bbfb735b05.jpg",
-      "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-      "published": "2026-12-01T11:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Why DIA Beat 60/40 Over Five Years",
       "image": null,
       "link": "https://www.trefis.com/stock/dia/articles/629975/why-dia-beat-60-40-over-five-years/2026-12-01?.tsrc=rss",
       "published": "2026-12-01T11:11:17Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "financials",
-      "headline": "One bank\u2019s \u2018outrageous\u2019 2027 bets include a Trump resignation, the S&P 500 falling into a bear market and a ban on human driving",
-      "image": "news-images/0dc908aaa536ace615243e6d.jpg",
-      "link": "https://www.marketwatch.com/story/one-banks-outrageous-2027-bets-include-a-trump-resignation-the-s-p-500-falling-into-a-bear-market-and-a-ban-on-human-driving-0d8f4687?mod=mw_rss_topstories",
-      "published": "2026-12-01T11:11:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "international",
-      "headline": "NATO member Estonia closes road border with Russia, says other countries may follow",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/estonia-russia-border-ukraine-war-nato.html",
-      "published": "2026-12-01T11:08:58Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stocks are caught in a \u2018Fed put\u2019 trap. Why the S&P 500\u2019s rally may stall at 7,500.",
-      "image": "news-images/922c4530fe597bb772a83163.jpg",
-      "link": "https://www.marketwatch.com/story/stocks-are-caught-in-a-fed-put-trap-why-the-s-p-500s-rally-may-stall-at-7-500-733e3a3a?mod=mw_rss_topstories",
-      "published": "2026-12-01T10:50:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Futures Tick Higher After November\u2019s Choppy AI Trade \u2014 NVDA, MRVL, RBRK, NLST In Focus",
-      "image": null,
-      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-tick-higher-after-november-s-choppy-ai-trade-nvda-mrvl-rbrk-nlst-in-focus/cNP6eTJR9of?.tsrc=rss",
-      "published": "2026-12-01T10:33:17Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "US Stock Futures Advance Ahead of Nvidia CEO\u2019s Meetings With Lawmakers, Manufacturing Data and Marvell Earnings: Dow Jones, S&P, Nasdaq, Wall Street",
-      "image": null,
-      "link": "https://investorshub.advfn.com/market-news/article/40944/us-stock-futures-advance-ahead-of-nvidia-ceos-meetings-with-lawmakers-manufacturing-data-and-marvell-earnings-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-      "published": "2026-12-01T10:18:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-      "image": "news-images/cd5c6bbc20ec9417d93e7461.jpg",
-      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "published": "2026-12-01T10:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Hugh Jackman finds a buyer for New York apartment listed for $29 million",
-      "image": "news-images/096187bf3b156b11d6368fc9.jpg",
-      "link": "https://www.marketwatch.com/story/hugh-jackman-finds-a-buyer-for-new-york-apartment-listed-for-29-million-e59c6c0f?mod=mw_rss_topstories",
-      "published": "2026-12-01T10:03:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html",
-      "published": "2026-12-01T10:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
-      "published": "2026-12-01T09:32:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher as AI trade steadies",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-091513322.html?.tsrc=rss",
-      "published": "2026-12-01T09:15:13Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/tata-boardroom-fight-india-apple.html",
-      "published": "2026-12-01T08:33:20Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market News for Dec 1, 2026",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-1-075900786.html?.tsrc=rss",
-      "published": "2026-12-01T07:59:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -322,25 +322,25 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-01T13:04:07Z",
-  "source_item_count": 69,
+  "newest_item_published": "2026-12-01T14:11:35Z",
+  "source_item_count": 68,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-01T13:04:07Z",
+      "newest": "2026-12-01T14:11:35Z",
       "ok": true
     },
     "marketwatch": {
-      "contributed": 9,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-01T12:45:00Z",
+      "newest": "2026-12-01T14:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -355,10 +355,10 @@
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 19,
-      "fresh": 19,
+      "fetched": 18,
+      "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-01T13:02:58Z",
+      "newest": "2026-12-01T13:55:00Z",
       "ok": true
     }
   }
