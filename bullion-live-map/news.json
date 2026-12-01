@@ -1,20 +1,84 @@
 {
-  "generated_at": "2026-12-01T18:12:04Z",
+  "generated_at": "2026-12-01T19:12:04Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "published": "2026-12-01T19:11:13Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
+      "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
+      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "published": "2026-12-01T19:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
+      "published": "2026-12-01T18:50:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Rise Amid Soaring Treasury Yields as Communication Services, Technology Gains Boost AI Trade",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-amid-184428527.html?.tsrc=rss",
+      "published": "2026-12-01T18:44:28Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
+      "published": "2026-12-01T18:37:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/trump-accounts-unclaimed-donations.html",
+      "published": "2026-12-01T18:35:54Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Rise in Afternoon Trading",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-183111062.html?.tsrc=rss",
+      "published": "2026-12-01T18:31:11Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "What it\u2019s like to study abroad \u2014 40 years after graduating from college",
+      "image": "news-images/aa3993e16742d5a65760713e.jpg",
+      "link": "https://www.marketwatch.com/story/what-its-like-to-study-abroad-40-years-after-graduating-from-college-9542351c?mod=mw_rss_topstories",
+      "published": "2026-12-01T18:22:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Black Friday and Cyber Monday spending stays strong despite inflation",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
+      "published": "2026-12-01T18:16:10Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Anthropic\u2019s stock keeps rising. This analyst says it\u2019s time to \u2018own the leader.\u2019",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0c0ceff5-5902-4337-87f9-14d4cedcf3cb&amp;mod=mw_rss_bulletins",
       "published": "2026-12-01T18:02:42Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia\u2019s Jensen Huang says he didn\u2019t believe Alice Huang was a Chinese spy",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "published": "2026-12-01T17:59:39Z",
       "sentiment": "neutral"
     },
     {
@@ -48,14 +112,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-push-us-174254492.html?.tsrc=rss",
       "published": "2026-12-01T17:42:54Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Meta is testing whether AI agents can sell hardware",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
-      "published": "2026-12-01T17:42:22Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -103,30 +159,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/01/air-traffic-us-ground-stop-router-failure.html",
       "published": "2026-12-01T16:58:34Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Black Friday and Cyber Monday spending stays strong despite inflation",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/black-friday-cyber-monday-spending.html",
-      "published": "2026-12-01T16:57:54Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/senate-democrats-schumer-van-hollen.html",
-      "published": "2026-12-01T16:51:39Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/spacex-coreweave-ai-financing.html",
-      "published": "2026-12-01T16:51:28Z",
       "sentiment": "neutral"
     },
     {
@@ -211,22 +243,6 @@
     },
     {
       "category": "tech",
-      "headline": "Cerebras\u2019s stock soars toward best day ever following Nvidia partnership",
-      "image": "news-images/abd4d72db2d9f3790e87df59.jpg",
-      "link": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121?mod=mw_rss_topstories",
-      "published": "2026-12-01T15:24:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-      "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
-      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "published": "2026-12-01T15:20:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Trump reportedly wants a U.S. stake in Nvidia. How past bets have paid off.",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a83b4f9c-5a06-4745-b489-532b2afe27c4&amp;mod=mw_rss_bulletins",
@@ -264,22 +280,6 @@
       "link": "https://247wallst.com/investing/2026/12/01/dow-jones-industrial-average-blue-chip-stocks-look-to-rebound-after-a-rough-november/?.tsrc=rss",
       "published": "2026-12-01T14:20:32Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "US Stock Futures Point Higher as Technology Recovery Continues Ahead of Nvidia CEO Testimony: Dow Jones, S&P, Nasdaq, Wall Street",
-      "image": null,
-      "link": "https://investorshub.advfn.com/market-news/article/41019/us-stock-futures-point-higher-as-technology-recovery-continues-ahead-of-nvidia-ceo-testimony-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-      "published": "2026-12-01T14:14:59Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Investors Return to Semiconductor, AI Stocks",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141453228.html?.tsrc=rss",
-      "published": "2026-12-01T14:14:53Z",
-      "sentiment": "neutral"
     },
     {
       "category": "industrials",
@@ -322,8 +322,8 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-01T18:02:42Z",
-  "source_item_count": 67,
+  "newest_item_published": "2026-12-01T19:11:13Z",
+  "source_item_count": 66,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-01T17:59:39Z",
+      "newest": "2026-12-01T19:11:13Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-01T17:54:00Z",
+      "newest": "2026-12-01T19:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -355,10 +355,10 @@
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 17,
+      "fetched": 16,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-01T17:45:06Z",
+      "newest": "2026-12-01T18:44:28Z",
       "ok": true
     }
   }
