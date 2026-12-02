@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-02T19:12:06Z",
+  "generated_at": "2026-12-02T20:12:06Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
+      "published": "2026-12-02T20:11:34Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/warren-wyden-nvidia-accounting-china-chip-smuggling.html",
+      "published": "2026-12-02T20:08:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Lutnick will sit for \u2018transcribed interview\u2019 about Nvidia before Senate banking on Dec. 17",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+      "published": "2026-12-02T20:05:24Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
+      "published": "2026-12-02T20:02:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Nasdaq Pressured Amid Nvidia Investigation; Medical Stock Vaults Higher (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "published": "2026-12-02T19:44:57Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Anthropic gives the encryption industry a scare. What investors need to know",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "published": "2026-12-02T19:35:11Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "image": "news-images/1a3faa1bee4ae3158147b818.jpg",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "published": "2026-12-02T19:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Tesla, Google and Amazon are duking it out with robotaxis on the streets of Miami",
+      "image": "news-images/eaf40f256e9cf3a4378fd497.jpg",
+      "link": "https://www.marketwatch.com/story/tesla-google-and-amazon-are-duking-it-out-with-robotaxis-on-the-streets-of-miami-72e06046?mod=mw_rss_topstories",
+      "published": "2026-12-02T19:19:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "What Warren Buffett can teach families about estate planning",
+      "image": "news-images/617d9f805d2b115379d15302.jpg",
+      "link": "https://www.marketwatch.com/story/what-warren-buffett-can-teach-families-about-estate-planning-c5c5fe17?mod=mw_rss_topstories",
+      "published": "2026-12-02T19:18:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Jensen Huang makes surprise appearance at Nvidia panel in display of confidence",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=60e744ba-0835-4a32-ba9a-3f0d10f804c6&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-02T19:17:10Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "A pullback gives us a chance to buy more of this rallying retail stock",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/02/a-pullback-gives-us-a-chance-to-buy-more-of-this-rallying-retail-stock.html",
+      "published": "2026-12-02T19:15:23Z",
+      "sentiment": "bullish"
+    },
     {
       "category": "other",
       "headline": "The 'VIX' just did something it hasn't done in 40 years",
@@ -18,19 +106,19 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
-      "published": "2026-12-02T19:07:10Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
       "published": "2026-12-02T19:06:14Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Warren Buffett's Smartest Move After the 1987 Crash Is a Lesson for This Market Sell-Off",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/02/warren-buffett-smartest-move-after-1987-crash-lesson-for-market-sell-off/?.tsrc=rss",
+      "published": "2026-12-02T19:03:01Z",
       "sentiment": "bearish"
     },
     {
@@ -90,35 +178,11 @@
       "sentiment": "bullish"
     },
     {
-      "category": "tech",
-      "headline": "Stock Market Today: Nasdaq Down Amid Nvidia's Huang News; Moderna Jumps (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "published": "2026-12-02T18:34:50Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "financials",
-      "headline": "Lutnick will sit for \u2018transcribed interview\u2019 about Nvidia before Senate banking on Dec. 17",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-      "published": "2026-12-02T18:29:44Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "realestate",
       "headline": "Here's why apartment rents heated up during the slowest month of the year",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/02/apartment-rent-november-2026.html",
       "published": "2026-12-02T18:28:27Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-      "published": "2026-12-02T18:25:52Z",
       "sentiment": "neutral"
     },
     {
@@ -147,34 +211,10 @@
     },
     {
       "category": "other",
-      "headline": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
-      "published": "2026-12-02T18:15:59Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Mike Khouw: This pandemic darling looks poised for a comeback.",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/mike-khouw-this-pandemic-darling-looks-poised-for-a-comeback.html",
-      "published": "2026-12-02T18:05:59Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
       "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
       "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
       "published": "2026-12-02T18:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-      "published": "2026-12-02T17:48:47Z",
       "sentiment": "neutral"
     },
     {
@@ -199,14 +239,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-big-174025735.html?.tsrc=rss",
       "published": "2026-12-02T17:40:25Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why Warren Buffett thought Berkshire Hathaway\u2019s stock would rise when he died",
-      "image": "news-images/8a25f2a62577a5526575986c.jpg",
-      "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-      "published": "2026-12-02T17:29:00Z",
       "sentiment": "neutral"
     },
     {
@@ -243,35 +275,11 @@
     },
     {
       "category": "other",
-      "headline": "Dow's 7-Day Win Streak Puts Index on Pace for Record-Setting Gains",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/2232f533-3364-3e0a-a5b0-7060f57360cc/dow%27s-7-day-win-streak-puts.html?.tsrc=rss",
-      "published": "2026-12-02T16:27:10Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "realestate",
-      "headline": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
-      "image": "news-images/a33daecfdc3c5a47889dea72.jpg",
-      "link": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
-      "published": "2026-12-02T16:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Berkshire Hathaway\u2019s stock falls. Buffett thought it would rise after his death.",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=25a21c98-b362-4995-8d1d-c96c544d31f5&amp;mod=mw_rss_bulletins",
       "published": "2026-12-02T15:31:32Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Is it rude to ask people to give me cash \u2014 and only cash \u2014 this Christmas?",
-      "image": "news-images/870bfd8057bb1d7d5da2eced.jpg",
-      "link": "https://www.marketwatch.com/story/all-i-want-for-christmas-is-cash-how-can-i-ask-for-money-without-sounding-greedy-95b0ec8e?mod=mw_rss_topstories",
-      "published": "2026-12-02T15:30:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=aa7ee21f-cd71-4bed-9823-14f50ac10719&amp;mod=mw_rss_bulletins",
       "published": "2026-12-02T01:09:28Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Warren Buffett, legendary investor and former chairman of Berkshire, dies at 96",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7b91474-6bcd-4d64-815f-18b956602ba8&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-01T23:54:22Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-02T19:11:13Z",
+  "newest_item_published": "2026-12-02T20:11:34Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-02T19:11:13Z",
+      "newest": "2026-12-02T20:11:34Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-02T19:02:00Z",
+      "newest": "2026-12-02T19:30:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-02T18:55:10Z",
+      "newest": "2026-12-02T19:17:10Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 17,
       "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-02T18:55:47Z",
+      "newest": "2026-12-02T19:44:57Z",
       "ok": true
     }
   }
