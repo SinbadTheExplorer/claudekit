@@ -1,12 +1,68 @@
 {
-  "generated_at": "2026-12-02T16:12:05Z",
+  "generated_at": "2026-12-02T17:12:10Z",
   "headlines": [
+    {
+      "category": "financials",
+      "headline": "Commerce Sec. Lutnick will sit for \u2018transcribed interview\u2019 before Senate banking on Dec. 17",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+      "published": "2026-12-02T17:07:07Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-      "published": "2026-12-02T16:08:03Z",
+      "published": "2026-12-02T17:04:56Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "international",
+      "headline": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
+      "published": "2026-12-02T17:02:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "published": "2026-12-02T16:56:56Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Air Taxi Maker Completes Deal For Boeing's Drone, VTOL Subsidiaries",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/d4fa3587-05ee-3a1e-bba8-e8f968ba787d/air-taxi-maker-completes-deal.html?.tsrc=rss",
+      "published": "2026-12-02T16:53:06Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Frustrated over Huang\u2019s evasiveness, lawmakers question Nvidia\u2019s top lawyer",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=121380d7-3a63-4608-869e-fac4c49316fa&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-02T16:51:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Republican and Democratic lawmakers are frustrated with Jensen Huang\u2019s evasiveness. Now they\u2019re grilling Nvidia\u2019s top lawyer.",
+      "image": "news-images/8cdc884c73dfda62a6963b57.jpg",
+      "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
+      "published": "2026-12-02T16:46:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Nasdaq Falls On Nvidia Probe; BAAJA Boosts Energy Stocks (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "published": "2026-12-02T16:41:01Z",
       "sentiment": "bearish"
     },
     {
@@ -14,7 +70,31 @@
       "headline": "Here's why apartment rents heated up during the slowest month of the year",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/02/apartment-rent-november-2026.html",
-      "published": "2026-12-02T16:00:48Z",
+      "published": "2026-12-02T16:31:52Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jim Cramer: This is the ultimate takeaway from Warren Buffett's investing legacy",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/02/jim-cramer-this-is-the-ultimate-takeaway-from-warren-buffetts-investing-legacy-.html",
+      "published": "2026-12-02T16:31:39Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why Warren Buffett thought Berkshire Hathaway\u2019s stock would rise when he died",
+      "image": "news-images/8a25f2a62577a5526575986c.jpg",
+      "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+      "published": "2026-12-02T16:31:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "image": "news-images/37fe81387e7e33ababd3e966.jpg",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "published": "2026-12-02T16:15:00Z",
       "sentiment": "neutral"
     },
     {
@@ -23,22 +103,6 @@
       "image": "news-images/a33daecfdc3c5a47889dea72.jpg",
       "link": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee?mod=mw_rss_topstories",
       "published": "2026-12-02T16:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Republican and Democratic lawmakers are frustrated with Jensen Huang\u2019s evasiveness. Now they\u2019re grilling Nvidia\u2019s top lawyer.",
-      "image": "news-images/8cdc884c73dfda62a6963b57.jpg",
-      "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
-      "published": "2026-12-02T15:55:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-      "published": "2026-12-02T15:53:38Z",
       "sentiment": "neutral"
     },
     {
@@ -82,28 +146,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Stock Market Today: Nasdaq Falls As Nvidia's Huang Admits This; AI Stock Soars (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "published": "2026-12-02T15:29:09Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Private companies added 76,000 jobs in November, close to expectations",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
       "published": "2026-12-02T15:25:52Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Berkshire Hathaway\u2019s stock falls \u2014 why Buffett thought it would rise after his passing",
-      "image": "news-images/8a25f2a62577a5526575986c.jpg",
-      "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-      "published": "2026-12-02T15:22:00Z",
-      "sentiment": "bearish"
     },
     {
       "category": "other",
@@ -130,35 +178,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Macy's stock drops despite six straight quarters of comparable sales growth",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-      "published": "2026-12-02T14:47:50Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Jensen Huang accused of \u2018willful blindness\u2019 by lawmaker as another says he admitted Nvidia chips were smuggled to China",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-      "published": "2026-12-02T14:47:09Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Social Security\u2019s new name for age 62 comes with a warning \u2014 a \u2018minimum\u2019 claim could now lock in a 45% cut for life",
       "image": "news-images/ade817a043b9073b759b41d1.jpg",
       "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
       "published": "2026-12-02T14:43:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Rubio warns Ukraine war \u2018metastasizing\u2019 across Europe as Russia\u2019s neighbors tighten borders",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/rubio-ukraine-war-nato-border-security.html",
-      "published": "2026-12-02T14:40:14Z",
       "sentiment": "neutral"
     },
     {
@@ -258,22 +282,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "tech",
-      "headline": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
-      "published": "2026-12-02T13:15:06Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "image": "news-images/37fe81387e7e33ababd3e966.jpg",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "published": "2026-12-02T13:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Even a government watchdog is worried about private-equity risks to your 401(k)",
       "image": null,
@@ -312,18 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f20532d7-7a5f-4319-833f-e7f12a2844b4&amp;mod=mw_rss_bulletins",
       "published": "2026-12-01T22:37:14Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Trump reportedly wants U.S. stake in Nvidia. Here\u2019s how past bets have paid off.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4fb5fe09-5c87-49e1-ad41-1dcddaf4ff3f&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-01T22:18:05Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-02T16:08:03Z",
-  "source_item_count": 69,
+  "newest_item_published": "2026-12-02T17:07:07Z",
+  "source_item_count": 68,
   "sources": {
     "cnbc": {
       "contributed": 11,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-02T16:08:03Z",
+      "newest": "2026-12-02T17:07:07Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-02T16:00:00Z",
+      "newest": "2026-12-02T16:46:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-02T15:31:32Z",
+      "newest": "2026-12-02T16:51:32Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 19,
-      "fresh": 18,
+      "fetched": 18,
+      "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-02T15:35:01Z",
+      "newest": "2026-12-02T16:53:06Z",
       "ok": true
     }
   }
