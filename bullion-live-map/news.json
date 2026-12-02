@@ -1,20 +1,124 @@
 {
-  "generated_at": "2026-12-02T13:12:06Z",
+  "generated_at": "2026-12-02T14:12:06Z",
   "headlines": [
     {
       "category": "tech",
-      "headline": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+      "headline": "Exchange-Traded Funds, Equity Futures Mixed Pre-Bell Wednesday as Investors Reassess AI Stocks",
       "image": null,
-      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
-      "published": "2026-12-02T13:04:10Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140305948.html?.tsrc=rss",
+      "published": "2026-12-02T14:03:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Futures Mixed Pre-Bell as Traders Assess Lawmakers' Scrutiny on Nvidia",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-pre-135721891.html?.tsrc=rss",
+      "published": "2026-12-02T13:57:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Jones Rises, Nasdaq Falls As Lawmakers Criticize Nvidia CEO Huang (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-dow-jones.html?.tsrc=rss",
+      "published": "2026-12-02T13:56:20Z",
       "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Private companies added 76,000 jobs in November, close to expectations",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "published": "2026-12-02T13:53:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Social Security\u2019s new name for age 62 comes with a warning \u2014a \u2018minimum\u2019 claim could now lock in a 45% cut for life.",
+      "image": "news-images/ade817a043b9073b759b41d1.jpg",
+      "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+      "published": "2026-12-02T13:52:00Z",
+      "sentiment": "neutral"
     },
     {
       "category": "other",
       "headline": "Macy's posts sixth straight quarter of comparable sales growth",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/02/macys-m-q3-2026-earnings.html",
-      "published": "2026-12-02T12:58:50Z",
+      "published": "2026-12-02T13:48:45Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Jensen Huang accused of \u2018willful blindness\u2019 by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
+      "published": "2026-12-02T13:46:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018The casino has gotten very attractive to people\u2019: Warren Buffett has died at a pivotal moment for the stock market",
+      "image": "news-images/39f1c400213fe6103e5b8e30.jpg",
+      "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
+      "published": "2026-12-02T13:40:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "ADP says businesses created a mild 76,000 new jobs in November",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=aa10ff36-f949-4e8e-a0cb-5e05e4091e82&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-02T13:39:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/02/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "published": "2026-12-02T13:30:34Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "My wealthy brother and I split a $6,000 bill for our parents\u2019 Christmas flights and hotel 50/50. Is that fair?",
+      "image": "news-images/77b8565beb9561bbfb735b05.jpg",
+      "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
+      "published": "2026-12-02T13:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn\u2019t going away.",
+      "image": "news-images/75b5b69368d0b0ba4af9b434.jpg",
+      "link": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210?mod=mw_rss_topstories",
+      "published": "2026-12-02T13:27:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Dow Jones Futures Rise, Techs Fall As Lawmakers Rip Nvidia CEO Jensen Huang; Warren Buffett Dies At 96",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures-rise%2C-techs.html?.tsrc=rss",
+      "published": "2026-12-02T13:15:06Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018He wants to play golf\u2019: My husband and I agreed to retire to a condo by the ocean. Now he\u2019s changed his mind",
+      "image": "news-images/37fe81387e7e33ababd3e966.jpg",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "published": "2026-12-02T13:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "US Equity Futures Mixed Pre-Bell as Traders Assess Lawmakers' Scrutiny on Nvidia",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mixed-pre-131150249.html?.tsrc=rss",
+      "published": "2026-12-02T13:11:50Z",
       "sentiment": "neutral"
     },
     {
@@ -31,14 +135,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d1c3d0a5-4db4-4170-930d-2e3266d0e4fe&amp;mod=mw_rss_bulletins",
       "published": "2026-12-02T12:57:09Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Why Warren Buffett\u2019s death is a pivotal moment for a stock market caught between \u2018gambling\u2019 and artificial intelligence",
-      "image": "news-images/39f1c400213fe6103e5b8e30.jpg",
-      "link": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af?mod=mw_rss_topstories",
-      "published": "2026-12-02T12:54:00Z",
       "sentiment": "neutral"
     },
     {
@@ -98,14 +194,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Nvidia CEO Jensen Huang had \u2018willful blindness\u2019 on chips and national security, Mast says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/01/jensen-huang-had-willful-blindness-on-chips-and-national-security-gop-rep-says-after-nvidia-ceo-testimony.html",
-      "published": "2026-12-02T12:10:29Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
       "image": null,
@@ -147,33 +235,9 @@
     },
     {
       "category": "other",
-      "headline": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-      "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
-      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "published": "2026-12-02T11:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Sticky inflation, an El Ni\u00f1o food shock and a yield-curve inversion: What could catch investors by surprise in 2027",
-      "image": "news-images/8b4a63d4c36f5fd298f34590.jpg",
-      "link": "https://www.marketwatch.com/story/sticky-inflation-an-el-nino-food-shock-and-a-yield-curve-inversion-what-could-catch-investors-by-surprise-in-2027-09f0e3a7?mod=mw_rss_topstories",
-      "published": "2026-12-02T11:05:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Stock Market News for Dec 2, 2026",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-2-101500264.html?.tsrc=rss",
-      "published": "2026-12-02T10:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-      "image": "news-images/1a3faa1bee4ae3158147b818.jpg",
-      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
       "published": "2026-12-02T10:15:00Z",
       "sentiment": "neutral"
     },
@@ -194,30 +258,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Tech Stocks Fall as Huang Backlash Spooks the Market",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/a5654d7b-5a75-318d-a7d3-39e39edc1a24/tech-stocks-fall-as-huang.html?.tsrc=rss",
-      "published": "2026-12-02T09:58:33Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "realestate",
-      "headline": "What luxury real estate buyers want most, according to The Agency founder Mauricio Umansky",
-      "image": "news-images/3bc40a2423b7fcedcff85328.jpg",
-      "link": "https://www.marketwatch.com/story/what-luxury-real-estate-buyers-want-most-according-to-the-agency-founder-mauricio-umansky-bfbc45cf?mod=mw_rss_topstories",
-      "published": "2026-12-02T09:58:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "New Inflation Data Shows Trumpflation Is Evolving, Which Is Terrible News for a Historically Pricey, AI-Driven Stock Market",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/02/new-inflation-data-shows-trumpflation-is-evolving-terrible-news-historically-pricey-ai-driven-stock-market/?.tsrc=rss",
-      "published": "2026-12-02T09:26:02Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "international",
       "headline": "North Korea vows to make China ties top foreign policy priority in historic meeting",
       "image": null,
@@ -226,44 +266,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures waver as investors mourn Warren Buffett, AI rally comes under pressure",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-investors-mourn-warren-buffett-090503924.html?.tsrc=rss",
-      "published": "2026-12-02T09:05:03Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "other",
       "headline": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html",
       "published": "2026-12-02T08:28:24Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "international",
-      "headline": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-      "published": "2026-12-02T06:43:32Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Coca-Cola Is the Third Best-Performing Dow Stock of 2026. Can It Keep the Streak Going in 2027?",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/02/coca-cola-is-the-third-best-performing-dow-stock-of-2026-can-it-keep-the-streak-going-in-2027/?.tsrc=rss",
-      "published": "2026-12-02T06:20:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
-      "published": "2026-12-02T06:00:01Z",
-      "sentiment": "neutral"
     },
     {
       "category": "healthcare",
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=631ccda6-6b36-4c0f-ba80-f9d75eac98cb&amp;mod=mw_rss_bulletins",
       "published": "2026-12-01T21:03:19Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Amazon turns to a dot-com-era financing move to fund its AI push",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=81e30737-6642-4a71-830f-67ac70428b8a&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-01T20:43:11Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-02T13:04:10Z",
+  "newest_item_published": "2026-12-02T14:03:05Z",
   "source_item_count": 70,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-02T12:58:50Z",
+      "newest": "2026-12-02T13:53:43Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-02T12:58:00Z",
+      "newest": "2026-12-02T13:52:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-02T12:57:09Z",
+      "newest": "2026-12-02T13:39:09Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 20,
       "fresh": 20,
       "label": "Yahoo Finance",
-      "newest": "2026-12-02T13:04:10Z",
+      "newest": "2026-12-02T14:03:05Z",
       "ok": true
     }
   }
