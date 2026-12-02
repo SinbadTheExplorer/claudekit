@@ -1,12 +1,140 @@
 {
-  "generated_at": "2026-12-02T20:12:06Z",
+  "generated_at": "2026-12-02T21:12:04Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
+      "image": "news-images/1b6abf92004c183c42a9822c.jpg",
+      "link": "https://www.marketwatch.com/story/snowflakes-stock-pops-as-blowout-sales-forecast-outweighs-earnings-miss-d5003983?mod=mw_rss_topstories",
+      "published": "2026-12-02T21:10:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Dow logs 7th straight gain, longest win streak in over a year; tech stocks lag",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=571a18a0-0754-4bf9-931c-146f16fcefb3&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-02T21:06:33Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Rise Wednesday",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-wednesday-210618016.html?.tsrc=rss",
+      "published": "2026-12-02T21:06:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/amazons-twitch-ceo-to-step-down-from-livestreamer.html",
+      "published": "2026-12-02T21:05:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
+      "published": "2026-12-02T21:04:02Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Jumps Nearly 400 Points As Nvidia Slides; Mortgage Stock Jumps (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
+      "published": "2026-12-02T20:54:51Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: Communication Services, Technology Slide Lands US Equity Indexes in Mixed Territory",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/communication-services-technology-slide-lands-204839381.html?.tsrc=rss",
+      "published": "2026-12-02T20:48:39Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "It\u2019s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/02/its-not-too-late-to-buy-crowdstrike-and-palo-alto-here-are-3-levels-to-consider.html",
+      "published": "2026-12-02T20:42:27Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "What\u2019s at stake as Nvidia CEO Jensen Huang faces public Senate grilling Thursday",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7bcccfbc-4f67-42a4-977b-fb3fa1aa9c54&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-02T20:39:29Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+      "published": "2026-12-02T20:37:27Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Volatility Drops as Small Caps and Chipmakers Lead Midweek Advance",
+      "image": null,
+      "link": "https://finance.yahoo.com/news/volatility-drops-small-caps-chipmakers-203700091.html?.tsrc=rss",
+      "published": "2026-12-02T20:37:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "What\u2019s at stake as Nvidia CEO Jensen Huang faces public Senate grilling on Thursday",
+      "image": "news-images/56285878c7071d8bc7857fcb.jpg",
+      "link": "https://www.marketwatch.com/story/whats-at-stake-as-nvidia-ceo-jensen-huang-faces-public-senate-grilling-on-thursday-fa83a16e?mod=mw_rss_topstories",
+      "published": "2026-12-02T20:33:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why Warren Buffett thought Berkshire Hathaway\u2019s stock would rise when he died",
+      "image": "news-images/8a25f2a62577a5526575986c.jpg",
+      "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+      "published": "2026-12-02T20:27:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "federal",
       "headline": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/02/trump-baaja-renewable-wind-solar-permit.html",
-      "published": "2026-12-02T20:11:34Z",
+      "published": "2026-12-02T20:25:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+      "published": "2026-12-02T20:21:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Could Berkshire finally offer a dividend following Warren Buffett\u2019s death?",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c49f32b8-36b0-4ba9-a650-6c9c72ca9fa3&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-02T20:13:27Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "What happens to Berkshire\u2019s \u2018enormous\u2019 cash pile after Warren Buffett\u2019s death? Perhaps something he long avoided.",
+      "image": "news-images/1ff8b5826c9136510641d480.jpg",
+      "link": "https://www.marketwatch.com/story/what-happens-to-berkshires-enormous-cash-pile-after-warren-buffetts-death-perhaps-something-he-long-avoided-eba7bb51?mod=mw_rss_topstories",
+      "published": "2026-12-02T20:09:00Z",
       "sentiment": "neutral"
     },
     {
@@ -31,14 +159,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
       "published": "2026-12-02T20:02:19Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Nasdaq Pressured Amid Nvidia Investigation; Medical Stock Vaults Higher (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/d067d4ee-72f9-3b9e-ae66-71dfd0b6b0c8/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "published": "2026-12-02T19:44:57Z",
       "sentiment": "neutral"
     },
     {
@@ -80,38 +200,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=60e744ba-0835-4a32-ba9a-3f0d10f804c6&amp;mod=mw_rss_bulletins",
       "published": "2026-12-02T19:17:10Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "A pullback gives us a chance to buy more of this rallying retail stock",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/02/a-pullback-gives-us-a-chance-to-buy-more-of-this-rallying-retail-stock.html",
-      "published": "2026-12-02T19:15:23Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "The 'VIX' just did something it hasn't done in 40 years",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/the-vix-just-did-something-it-hasnt-done-in-40-years.html",
-      "published": "2026-12-02T19:11:13Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/allegiant-air-amazon-leo-wifi.html",
-      "published": "2026-12-02T19:07:17Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Huang jokes about his ouster on stage from GTC DC: \u2018I missed Nvidia for like two weeks\u2019",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-      "published": "2026-12-02T19:06:14Z",
-      "sentiment": "bearish"
     },
     {
       "category": "other",
@@ -170,35 +258,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Sandisk\u2019s stock may be \u2018underestimated\u2019 even after this year\u2019s big rally",
-      "image": "news-images/7244b9bf4bc1b1bc5cba23ec.jpg",
-      "link": "https://www.marketwatch.com/story/sandisks-stock-may-be-underestimated-even-after-this-years-big-rally-484ccd01?mod=mw_rss_topstories",
-      "published": "2026-12-02T18:44:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "realestate",
-      "headline": "Here's why apartment rents heated up during the slowest month of the year",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/02/apartment-rent-november-2026.html",
-      "published": "2026-12-02T18:28:27Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Update: Equities Mixed Intraday as Nvidia Retreats Following CEO's Congressional Testimony",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/equities-mixed-intraday-nvidia-retreats-182430865.html?.tsrc=rss",
       "published": "2026-12-02T18:24:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Transportation stocks are having a banner year. These 11 stocks get high marks from analysts.",
-      "image": "news-images/cc3444a9d25b8d15899421cd.jpg",
-      "link": "https://www.marketwatch.com/story/11-highly-rated-stocks-in-a-red-hot-sector-that-often-gets-overlooked-2a2a4290?mod=mw_rss_topstories",
-      "published": "2026-12-02T18:24:00Z",
       "sentiment": "neutral"
     },
     {
@@ -210,22 +274,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-      "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
-      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "published": "2026-12-02T18:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Republican and Democratic lawmakers are frustrated with Jensen Huang\u2019s evasiveness. Now they\u2019re grilling Nvidia\u2019s top lawyer.",
-      "image": "news-images/8cdc884c73dfda62a6963b57.jpg",
-      "link": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46?mod=mw_rss_topstories",
-      "published": "2026-12-02T17:47:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks",
       "image": null,
@@ -234,35 +282,11 @@
       "sentiment": "bullish"
     },
     {
-      "category": "tech",
-      "headline": "Update: US Equity Indexes Mixed as Big-Tech Retreats Following Nvidia CEO's Congressional Testimony",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-big-174025735.html?.tsrc=rss",
-      "published": "2026-12-02T17:40:25Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "realestate",
       "headline": "Mortgage rates blamed as jeweler laments slowdown in engagement-ring sales",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=06d8c531-cdaf-4c1a-9b08-ed6e02f70492&amp;mod=mw_rss_bulletins",
       "published": "2026-12-02T17:26:45Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Top Midday Stories: Huang Acknowledges Nvidia Chip Diversions to China; 'Oracle of Omaha' Warren Buffett Dies at 96",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-huang-acknowledges-171949928.html?.tsrc=rss",
-      "published": "2026-12-02T17:19:49Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "Air Taxi Maker Completes Deal For Boeing's Drone, VTOL Subsidiaries",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/d4fa3587-05ee-3a1e-bba8-e8f968ba787d/air-taxi-maker-completes-deal.html?.tsrc=rss",
-      "published": "2026-12-02T16:53:06Z",
       "sentiment": "neutral"
     },
     {
@@ -296,33 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=aa10ff36-f949-4e8e-a0cb-5e05e4091e82&amp;mod=mw_rss_bulletins",
       "published": "2026-12-02T13:39:09Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Even a government watchdog is worried about private-equity risks to your 401(k)",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d1c3d0a5-4db4-4170-930d-2e3266d0e4fe&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-02T12:57:09Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Economic calendar: ADP employment report gives clues to the U.S. job market",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0ce40395-d8d6-4308-b55d-60e304af1525&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-02T12:19:11Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "Don\u2019t cross this Medicare income threshold: It can cost you thousands of dollars",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=aa7ee21f-cd71-4bed-9823-14f50ac10719&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-02T01:09:28Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-02T20:11:34Z",
+  "newest_item_published": "2026-12-02T21:10:00Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-02T20:11:34Z",
+      "newest": "2026-12-02T21:05:01Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-02T19:30:00Z",
+      "newest": "2026-12-02T21:10:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-02T19:17:10Z",
+      "newest": "2026-12-02T21:06:33Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 17,
       "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-02T19:44:57Z",
+      "newest": "2026-12-02T21:06:18Z",
       "ok": true
     }
   }
