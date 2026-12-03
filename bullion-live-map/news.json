@@ -1,12 +1,108 @@
 {
-  "generated_at": "2026-12-03T16:12:10Z",
+  "generated_at": "2026-12-03T17:12:08Z",
   "headlines": [
     {
-      "category": "crypto",
-      "headline": "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+      "category": "other",
+      "headline": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
-      "published": "2026-12-03T16:07:28Z",
+      "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+      "published": "2026-12-03T17:03:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+      "image": "news-images/55e2bcc61f4be1e089e91f68.jpg",
+      "link": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc?mod=mw_rss_topstories",
+      "published": "2026-12-03T16:54:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "published": "2026-12-03T16:51:57Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Prediction: Disney Will Beat the Nasdaq, S&P 500, and Dow for the First Time Since 2018",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/03/prediction-disney-will-beat-the-nasdaq-s-and-p-500-and-dow-for-the-first-time-since-2018/?.tsrc=rss",
+      "published": "2026-12-03T16:50:02Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "industrials",
+      "headline": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "published": "2026-12-03T16:47:06Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Microsoft\u2019s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
+      "published": "2026-12-03T16:44:25Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "The Dow Is Up 6.5% in 7 Days While Nvidia Drags Tech Down",
+      "image": null,
+      "link": "https://247wallst.com/investing/2026/12/03/the-dow-is-up-6-5-in-7-days-while-nvidia-drags-tech-down/?.tsrc=rss",
+      "published": "2026-12-03T16:43:26Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Why Big Tech\u2019s encryption warning sent bitcoin down over 10%",
+      "image": "news-images/c7006ec68da21e7e9d6d18d7.jpg",
+      "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
+      "published": "2026-12-03T16:40:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
+      "published": "2026-12-03T16:33:16Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "crypto",
+      "headline": "Bitcoin drops 8% as quantum security worries grow",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "published": "2026-12-03T16:30:58Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Cybersecurity stocks jump and bitcoin slumps after Big Tech warns of encryption dangers",
+      "image": "news-images/d4cb05f07eef10157d96d9cc.jpg",
+      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-jump-bitcoin-slumps-after-big-tech-warns-on-encryption-danger-3538f69d?mod=mw_rss_topstories",
+      "published": "2026-12-03T16:29:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/03/micron-lands-a-big-upgrade-ahead-of-a-key-catalyst-plus-costcos-monthly-sales-shine.html",
+      "published": "2026-12-03T16:28:39Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "realestate",
+      "headline": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+      "image": "news-images/cd5c6bbc20ec9417d93e7461.jpg",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "published": "2026-12-03T16:15:00Z",
       "sentiment": "neutral"
     },
     {
@@ -14,7 +110,15 @@
       "headline": "Major crypto political donors lend Trump Media $450 million to help repay debt",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-      "published": "2026-12-03T16:06:49Z",
+      "published": "2026-12-03T16:13:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+      "published": "2026-12-03T16:07:28Z",
       "sentiment": "neutral"
     },
     {
@@ -31,14 +135,6 @@
       "image": "news-images/6e44cf103488265b3a02a66a.jpg",
       "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
       "published": "2026-12-03T16:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "AI, quantum computing and encryption security explained",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
-      "published": "2026-12-03T15:59:54Z",
       "sentiment": "neutral"
     },
     {
@@ -63,6 +159,14 @@
       "image": "news-images/b1e616f029659f5e5a9bfd62.jpg",
       "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
       "published": "2026-12-03T15:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Palo Alto, CrowdStrike, Strategy, Quantinuum, Nvidia, Salesforce, Tesla, and More Stocks That Explain Today\u2019s Market",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/palo-alto%2C-crowdstrike%2C.html?.tsrc=rss",
+      "published": "2026-12-03T15:32:00Z",
       "sentiment": "neutral"
     },
     {
@@ -99,6 +203,14 @@
     },
     {
       "category": "other",
+      "headline": "Salesforce's Worst Day Since 2024 Drags the Dow",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/eec01bdb-2a6e-3457-b9bd-0949bf85961b/salesforce%27s-worst-day-since.html?.tsrc=rss",
+      "published": "2026-12-03T15:16:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
       "headline": "Warren Buffett wanted the richest Americans to pay more in taxes. \u2018He changed the conversation, but he didn\u2019t change the tax code.\u2019",
       "image": "news-images/54a3880e7e9173278e2f8826.jpg",
       "link": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
@@ -114,11 +226,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "'Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "category": "other",
+      "headline": "Best-Performing Leveraged ETFs of November",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
-      "published": "2026-12-03T15:00:11Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/best-performing-leveraged-etfs-november-150000076.html?.tsrc=rss",
+      "published": "2026-12-03T15:00:00Z",
       "sentiment": "neutral"
     },
     {
@@ -127,38 +239,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=65d1e0bb-6a8a-49a2-bb54-d4754b9e93db&amp;mod=mw_rss_bulletins",
       "published": "2026-12-03T14:59:52Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Warren Buffett mourned as far more than a great investor",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
-      "published": "2026-12-03T14:58:49Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "published": "2026-12-03T14:43:28Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Gold jumps 2% as bitcoin slides on latest encryption panic",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-      "published": "2026-12-03T14:40:08Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
-      "published": "2026-12-03T14:33:59Z",
       "sentiment": "neutral"
     },
     {
@@ -171,34 +251,10 @@
     },
     {
       "category": "crypto",
-      "headline": "Bitcoin plunges 13% as quantum security worries grow",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-      "published": "2026-12-03T14:33:05Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "crypto",
       "headline": "Dow, S&P 500 and Nasdaq open lower as crypto stocks sink amid encryption scare",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3b224d7a-8221-4ad6-a3b0-3480ecbfc71e&amp;mod=mw_rss_bulletins",
       "published": "2026-12-03T14:30:49Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-      "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
-      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "published": "2026-12-03T14:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Micron\u2019s stock is now a \u2018buy\u2019 \u2014 and more of Goldman Sachs\u2019s new calls on the chip sector",
-      "image": "news-images/3259c2376a03ac899ddff507.jpg",
-      "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
-      "published": "2026-12-03T14:07:00Z",
       "sentiment": "neutral"
     },
     {
@@ -210,68 +266,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "This is the most common move investors make when the stock markets swing",
-      "image": null,
-      "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
-      "published": "2026-12-03T14:01:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "November's jobs report could be key for the Fed's next interest-rate decision",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b238233f-d305-48cb-bd4f-13c2307f0f20&amp;mod=mw_rss_bulletins",
       "published": "2026-12-03T13:57:29Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "The Fed is ready to raise interest rates. Could the November jobs report throw a curveball?",
-      "image": "news-images/2a1a37b6d247fa7ba62ec107.jpg",
-      "link": "https://www.marketwatch.com/story/the-fed-is-ready-to-raise-interest-rates-could-the-november-jobs-report-throw-a-curveball-ffc5e61f?mod=mw_rss_topstories",
-      "published": "2026-12-03T13:53:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Update: US Equity Futures Fall Pre-Bell as Traders Await Nvidia CEO's Senate Hearing",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-135008358.html?.tsrc=rss",
-      "published": "2026-12-03T13:50:08Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
-      "published": "2026-12-03T13:19:56Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Premarket movers: Snowflake, Five Below jump; C3.ai,  American Eagle fall",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-snowflake-five-below-131033861.html?.tsrc=rss",
-      "published": "2026-12-03T13:10:33Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The Dow Posts a Seventh Straight Gain, Its Longest Run Since May 2025",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-posts-seventh-straight-gain-130500028.html?.tsrc=rss",
-      "published": "2026-12-03T13:05:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "US Equity Futures Fall Pre-Bell as Traders Await Nvidia CEO's Senate Hearing",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-130115756.html?.tsrc=rss",
-      "published": "2026-12-03T13:01:15Z",
-      "sentiment": "bearish"
     },
     {
       "category": "industrials",
@@ -322,7 +322,7 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-03T16:07:28Z",
+  "newest_item_published": "2026-12-03T17:03:58Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-03T16:07:28Z",
+      "newest": "2026-12-03T17:03:58Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-03T16:00:00Z",
+      "newest": "2026-12-03T16:54:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -356,9 +356,9 @@
       "contributed": 10,
       "error": null,
       "fetched": 18,
-      "fresh": 16,
+      "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-03T15:47:28Z",
+      "newest": "2026-12-03T16:50:02Z",
       "ok": true
     }
   }
