@@ -1,6 +1,126 @@
 {
-  "generated_at": "2026-12-03T20:12:13Z",
+  "generated_at": "2026-12-03T21:12:06Z",
   "headlines": [
+    {
+      "category": "crypto",
+      "headline": "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+      "published": "2026-12-03T21:09:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow snaps 7-day win streak, Nasdaq and S&P 500 end higher",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=668040fd-23bd-40b3-8fb7-34ce7d91266c&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-03T21:07:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Bitcoin drops 12% as quantum security worries grow",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "published": "2026-12-03T21:06:53Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "Nvidia's Huang Faced a Grilling in Congress. Stocks Were Mixed.",
+      "image": null,
+      "link": "https://www.ibtimes.com/stocks-mixed-nvidia-testimony-tesla-spacex-merger-3810499?.tsrc=rss",
+      "published": "2026-12-03T21:04:24Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+      "published": "2026-12-03T20:59:41Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Decline Late Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-afternoon-205744183.html?.tsrc=rss",
+      "published": "2026-12-03T20:57:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Amazon buys 120 satellite launches with Bezos\u2019 Blue Origin amid rocket capacity crunch",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+      "published": "2026-12-03T20:55:47Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Update: US Equity Indexes Mixed Amid Huang's Senate Hearing; Bitcoin Sinks Amid Cryptography Warning",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-mixed-amid-205257406.html?.tsrc=rss",
+      "published": "2026-12-03T20:52:57Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "published": "2026-12-03T20:49:14Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Should you worry about AI cracking the encryption on your bank account?",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7cf4f4b7-5009-4535-bfbe-1dec44a82aa3&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-03T20:41:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why Netskope Stock Is Rocketing Higher Today",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/03/why-netskope-stock-is-rocketing-higher-today/?.tsrc=rss",
+      "published": "2026-12-03T20:39:15Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How Warren Buffett\u2019s stock-selection strategy can live forever",
+      "image": "news-images/447ba1f5520acbf499ba5802.jpg",
+      "link": "https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories",
+      "published": "2026-12-03T20:36:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Should you worry about AI cracking the encryption on your bank account? Here\u2019s what to know.",
+      "image": "news-images/441258d23391b72d92dfe4f4.jpg",
+      "link": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+      "published": "2026-12-03T20:32:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/03/cyber-stocks-soar-on-new-ai-fears-how-we-view-crowdstrike-palo-alto.html",
+      "published": "2026-12-03T20:31:42Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "financials",
+      "headline": "Stock Market Today: Dow Slips As Nasdaq Rebounds; Encryption Fears Spread To Big Banks (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html?.tsrc=rss",
+      "published": "2026-12-03T20:23:42Z",
+      "sentiment": "bullish"
+    },
     {
       "category": "tech",
       "headline": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
@@ -8,14 +128,6 @@
       "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
       "published": "2026-12-03T20:11:59Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "energy",
-      "headline": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
-      "published": "2026-12-03T20:11:08Z",
-      "sentiment": "neutral"
     },
     {
       "category": "crypto",
@@ -58,14 +170,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "financials",
-      "headline": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/03/homestretch-nsa-nvidia-ge-vernova.html",
-      "published": "2026-12-03T19:44:24Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "They lined up at 3:45 a.m. for the  Jensen Huang hearing. \u2018We\u2019re here to watch Jensen get raked over the coals.\u2019",
       "image": "news-images/19247d96621629d1b8e8cb97.jpg",
@@ -98,35 +202,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "crypto",
-      "headline": "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
-      "published": "2026-12-03T19:22:42Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Bitcoin drops 13% as quantum security worries grow",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-      "published": "2026-12-03T19:20:48Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "realestate",
       "headline": "My husband covers his dad\u2019s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
       "image": "news-images/efb0b8fd6742c661e4c691bb.jpg",
       "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
       "published": "2026-12-03T19:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Amazon buys 120 satellite launches with Bezos\u2019 Blue Origin amid rocket capacity crunch",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-      "published": "2026-12-03T19:11:22Z",
       "sentiment": "neutral"
     },
     {
@@ -170,14 +250,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html?.tsrc=rss",
-      "published": "2026-12-03T18:42:51Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "other",
       "headline": "Billionaire family offices bet on robotics startups outside the U.S.",
       "image": null,
@@ -210,28 +282,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Don\u2019t know how to respond to recent stock market swings? Here\u2019s what most investors do.",
-      "image": null,
-      "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
-      "published": "2026-12-03T17:55:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "realestate",
       "headline": "Will home prices and mortgage rates fall in 2027? Here's what to expect.",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=262900d5-fd9a-4cf7-b613-4c4bb3fb4063&amp;mod=mw_rss_bulletins",
       "published": "2026-12-03T17:53:42Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
-      "image": "news-images/be12d1f29c71cfa3089b932c.jpg",
-      "link": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5?mod=mw_rss_topstories",
-      "published": "2026-12-03T17:52:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -243,50 +299,10 @@
     },
     {
       "category": "other",
-      "headline": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
-      "published": "2026-12-03T17:12:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Prediction: Disney Will Beat the Nasdaq, S&P 500, and Dow for the First Time Since 2018",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/03/prediction-disney-will-beat-the-nasdaq-s-and-p-500-and-dow-for-the-first-time-since-2018/?.tsrc=rss",
-      "published": "2026-12-03T16:50:02Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "The Dow Is Up 6.5% in 7 Days While Nvidia Drags Tech Down",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/03/the-dow-is-up-6-5-in-7-days-while-nvidia-drags-tech-down/?.tsrc=rss",
-      "published": "2026-12-03T16:43:26Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Who would line up at 3:45 a.m. for the Jensen Huang hearing? These people.",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=66b27144-471c-4528-a810-93b8498d2158&amp;mod=mw_rss_bulletins",
       "published": "2026-12-03T15:54:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Dow Jones Today: What Investors Should Watch After the Opening Bell",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/03/dow-jones-today-what-investors-should-watch-after-of-the-opening-bell/?.tsrc=rss",
-      "published": "2026-12-03T15:47:28Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The S&P 500 Just Had Its Worst November Since 2008. Here's What History Says Happens Next.",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/03/sp-500-had-worst-november-since-2008-what-history-says-happens-next/?.tsrc=rss",
-      "published": "2026-12-03T15:25:47Z",
       "sentiment": "neutral"
     },
     {
@@ -304,25 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3b224d7a-8221-4ad6-a3b0-3480ecbfc71e&amp;mod=mw_rss_bulletins",
       "published": "2026-12-03T14:30:49Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "November's jobs report could be key for the Fed's next interest-rate decision",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b238233f-d305-48cb-bd4f-13c2307f0f20&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-03T13:57:29Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "Economic calendar: latest data on manufacturing, services and layoffs",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f730c228-24b6-43ed-985a-d58726b46c8b&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-03T12:32:41Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-03T20:11:59Z",
+  "newest_item_published": "2026-12-03T21:09:30Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-03T20:11:59Z",
+      "newest": "2026-12-03T21:09:30Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-03T19:57:00Z",
+      "newest": "2026-12-03T20:36:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-03T20:04:53Z",
+      "newest": "2026-12-03T21:07:33Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
       "fetched": 18,
-      "fresh": 17,
+      "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-03T19:04:08Z",
+      "newest": "2026-12-03T21:04:24Z",
       "ok": true
     }
   }
