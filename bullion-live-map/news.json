@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-03T18:12:20Z",
+  "generated_at": "2026-12-03T19:12:08Z",
   "headlines": [
+    {
+      "category": "consumer",
+      "headline": "Amazon buys 120 satellite launches with Bezos\u2019 Blue Origin amid rocket capacity crunch",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+      "published": "2026-12-03T19:11:22Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "published": "2026-12-03T19:05:51Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Softer in Afternoon Trading",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-softer-afternoon-185722165.html?.tsrc=rss",
+      "published": "2026-12-03T18:57:22Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Dow and S&P 500 dip, Nasdaq pares gains as tech gains stall",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=da4f46da-8bac-43db-8883-6564fd35e855&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-03T18:55:33Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "How to invest your retirement account like Warren Buffett",
+      "image": "news-images/b7aae054027afcca19d30693.jpg",
+      "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
+      "published": "2026-12-03T18:54:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Slips as Nasdaq Rebounds; Bitcoin Slides While Nvidia Rivals Rally (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-slips.html?.tsrc=rss",
+      "published": "2026-12-03T18:42:51Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Billionaire family offices bet on robotics startups outside the U.S.",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
+      "published": "2026-12-03T18:33:23Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: Equities Mixed Intraday as Nvidia CEO's Senate Testimony in Focus",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-mixed-intraday-nvidia-ceo-182805829.html?.tsrc=rss",
+      "published": "2026-12-03T18:28:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "published": "2026-12-03T18:15:25Z",
+      "sentiment": "bullish"
+    },
     {
       "category": "crypto",
       "headline": "Michael Saylor\u2019s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
@@ -23,14 +95,6 @@
       "image": "news-images/c5ce0bbe0c13d3280fabef11.jpg",
       "link": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories",
       "published": "2026-12-03T18:01:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-      "published": "2026-12-03T17:56:21Z",
       "sentiment": "neutral"
     },
     {
@@ -74,14 +138,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "consumer",
-      "headline": "Amazon buys 120 satellite launches with Bezos\u2019 Blue Origin amid rocket capacity crunch",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
-      "published": "2026-12-03T17:46:49Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "What it\u2019s like to study abroad \u2014 40 years after graduating from college",
       "image": "news-images/aa3993e16742d5a65760713e.jpg",
@@ -106,14 +162,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "crypto",
-      "headline": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-      "published": "2026-12-03T17:37:34Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "federal",
       "headline": "Why Schwab\u2019s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
       "image": "news-images/e7921eb64ad68c87382c6d0a.jpg",
@@ -130,27 +178,11 @@
       "sentiment": "bearish"
     },
     {
-      "category": "other",
-      "headline": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
-      "published": "2026-12-03T17:15:25Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "consumer",
       "headline": "My wealthy brother and I split a $6,000 bill for our parents\u2019 Christmas flights and hotel 50/50. Is that fair?",
       "image": "news-images/77b8565beb9561bbfb735b05.jpg",
       "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
       "published": "2026-12-03T17:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Stock Market Today: Dow, Nasdaq Diverge; Bitcoin Slides; Huang Faces Senate (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow%2C.html?.tsrc=rss",
-      "published": "2026-12-03T17:14:32Z",
       "sentiment": "neutral"
     },
     {
@@ -194,19 +226,19 @@
       "sentiment": "neutral"
     },
     {
-      "category": "crypto",
-      "headline": "Why Big Tech\u2019s encryption warning sent bitcoin down over 10%",
-      "image": "news-images/c7006ec68da21e7e9d6d18d7.jpg",
-      "link": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697?mod=mw_rss_topstories",
-      "published": "2026-12-03T16:40:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/03/black-friday-ai-agent-sales.html",
       "published": "2026-12-03T16:33:16Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/03/micron-lands-a-big-upgrade-ahead-of-a-key-catalyst-plus-costcos-monthly-sales-shine.html",
+      "published": "2026-12-03T16:28:39Z",
       "sentiment": "bullish"
     },
     {
@@ -226,14 +258,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Palo Alto, CrowdStrike, Strategy, Quantinuum, Nvidia, Salesforce, Tesla, and More Stocks That Explain Today\u2019s Market",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/152bfac6-7cfb-3377-8d7c-dae287979aeb/palo-alto%2C-crowdstrike%2C.html?.tsrc=rss",
-      "published": "2026-12-03T15:32:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "The S&P 500 Just Had Its Worst November Since 2008. Here's What History Says Happens Next.",
       "image": null,
@@ -247,14 +271,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/m/eec01bdb-2a6e-3457-b9bd-0949bf85961b/salesforce%27s-worst-day-since.html?.tsrc=rss",
       "published": "2026-12-03T15:16:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Best-Performing Leveraged ETFs of November",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/best-performing-leveraged-etfs-november-150000076.html?.tsrc=rss",
-      "published": "2026-12-03T15:00:00Z",
       "sentiment": "neutral"
     },
     {
@@ -304,34 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8a6b1df7-cdb3-46d5-9cfe-715d9be910ec&amp;mod=mw_rss_bulletins",
       "published": "2026-12-03T11:11:32Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Social Security\u2019s new name for age 62 comes with a warning",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fef3c7eb-8653-4f2d-b665-f2875de34f2a&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-03T00:45:23Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "What\u2019s at stake as Nvidia CEO Jensen Huang faces public Senate grilling",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd0c49e9-28e2-479c-ae5e-67715eb6c5f0&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-02T23:16:55Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-03T18:04:11Z",
+  "newest_item_published": "2026-12-03T19:11:22Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-03T18:04:11Z",
+      "newest": "2026-12-03T19:11:22Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,16 +340,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-03T18:01:00Z",
+      "newest": "2026-12-03T18:54:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 10,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-03T17:53:42Z",
+      "newest": "2026-12-03T18:55:33Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-03T17:55:59Z",
+      "newest": "2026-12-03T18:57:22Z",
       "ok": true
     }
   }
