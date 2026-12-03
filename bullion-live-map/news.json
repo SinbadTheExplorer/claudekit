@@ -1,12 +1,140 @@
 {
-  "generated_at": "2026-12-03T14:12:07Z",
+  "generated_at": "2026-12-03T15:12:11Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Warren Buffett wanted the richest Americans to pay more in taxes. \u2018He changed the conversation, but he didn\u2019t change the tax code.\u2019",
+      "image": "news-images/54a3880e7e9173278e2f8826.jpg",
+      "link": "https://www.marketwatch.com/story/warren-buffett-wanted-the-richest-americans-to-pay-more-in-taxes-he-changed-the-conversation-but-he-didnt-change-the-tax-code-2315447e?mod=mw_rss_topstories",
+      "published": "2026-12-03T15:09:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Should I move up my wedding just to get on my fianc\u00e9\u2019s health insurance, or will that make it less special?",
+      "image": "news-images/f2d8a384afa50ad23f8f68ca.jpg",
+      "link": "https://www.marketwatch.com/story/should-i-move-up-my-wedding-just-to-get-on-my-fiances-health-insurance-or-will-that-make-it-less-special-84b7412d?mod=mw_rss_topstories",
+      "published": "2026-12-03T15:05:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "'Do not ignore this\u2019: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html",
+      "published": "2026-12-03T15:00:11Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Here's what to know as Jensen Huang testifies before the Senate: live updates",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=65d1e0bb-6a8a-49a2-bb54-d4754b9e93db&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-03T14:59:52Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Warren Buffett mourned as far more than a great investor",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/warren-buffett-mourned-as-far-more-than-a-great-investor.html",
+      "published": "2026-12-03T14:58:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-falls.html?.tsrc=rss",
+      "published": "2026-12-03T14:46:27Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "AI and quantum computing raise encryption risks: What you need to know",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+      "published": "2026-12-03T14:45:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+      "published": "2026-12-03T14:43:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Gold jumps 2% as bitcoin slides on latest encryption panic",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "published": "2026-12-03T14:40:08Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/toyota-rav4-sales-2027.html",
+      "published": "2026-12-03T14:33:59Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Tech Threats Test Wall Street's Gusto",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/5e8c137f-929c-3a2e-abaf-96af43abf6d5/tech-threats-test-wall.html?.tsrc=rss",
+      "published": "2026-12-03T14:33:27Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Bitcoin plunges 13% as quantum security worries grow",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "published": "2026-12-03T14:33:05Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "crypto",
+      "headline": "Dow, S&P 500 and Nasdaq open lower as crypto stocks sink amid encryption scare",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3b224d7a-8221-4ad6-a3b0-3480ecbfc71e&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-03T14:30:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My favorite end-of-year money move saved me $621\u2014and it only takes 20 minutes",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/03/subscription-audit-cut-recurring-costs.html",
+      "published": "2026-12-03T14:30:01Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "crypto",
       "headline": "Major crypto political donors lend Trump Media $450 million to help repay debt",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
-      "published": "2026-12-03T14:10:22Z",
+      "published": "2026-12-03T14:23:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
+      "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
+      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "published": "2026-12-03T14:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Tech companies give markets a scare about encryption. What investors need to know",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/02/anthropic-cryptography-post-quantum-security.html",
+      "published": "2026-12-03T14:13:57Z",
       "sentiment": "neutral"
     },
     {
@@ -15,22 +143,6 @@
       "image": "news-images/3259c2376a03ac899ddff507.jpg",
       "link": "https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories",
       "published": "2026-12-03T14:07:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia\u2019s chips helped train a Chinese satellite\u2019s AI. Then Iran used it to attack the U.S.",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
-      "published": "2026-12-03T14:05:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Our top 10 things to watch in the stock market Thursday",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/03/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-      "published": "2026-12-03T14:05:32Z",
       "sentiment": "neutral"
     },
     {
@@ -43,34 +155,10 @@
     },
     {
       "category": "other",
-      "headline": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/lockheed-martin-missile-patriots-defense.html",
-      "published": "2026-12-03T14:03:18Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Skids As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/a8b17762-be21-3a91-8e30-eb7651528f27/stock-market-today%3A-dow-skids.html?.tsrc=rss",
-      "published": "2026-12-03T14:02:48Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
       "headline": "This is the most common move investors make when the stock markets swing",
       "image": null,
       "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
       "published": "2026-12-03T14:01:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Microsoft\u2019s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/microsoft-buyout-ai-jobs-workforce.html",
-      "published": "2026-12-03T14:00:01Z",
       "sentiment": "neutral"
     },
     {
@@ -98,35 +186,11 @@
       "sentiment": "bearish"
     },
     {
-      "category": "crypto",
-      "headline": "Bitcoin plunges 13% as quantum security worries grow",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-      "published": "2026-12-03T13:49:43Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Buffett's best advice for most individual investors",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
-      "published": "2026-12-03T13:46:23Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
       "image": "news-images/1a3faa1bee4ae3158147b818.jpg",
       "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
       "published": "2026-12-03T13:45:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Apple was one of Warren Buffett's best investments. Here's what made it special",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/warren-buffett-apple-investment.html",
-      "published": "2026-12-03T13:40:08Z",
       "sentiment": "neutral"
     },
     {
@@ -154,36 +218,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "Bessent says Europe is doing \u2018nothing\u2019 on AI. This French minister spells out why he\u2019s wrong",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
-      "published": "2026-12-03T13:22:17Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Dow Jones Futures Fall As Salesforce, Bitcoin Dive; Nvidia's Huang Faces Senate Hearing",
       "image": null,
       "link": "https://finance.yahoo.com/m/792f8537-62d0-376c-8b8e-64abdfedf94a/dow-jones-futures-fall-as.html?.tsrc=rss",
       "published": "2026-12-03T13:19:56Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "ACA subsidy cliff could cost you thousands at tax time. Here's how to avoid it",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/aca-obamacare-subsidy-cliff-2026-premium-tax-credits.html",
-      "published": "2026-12-03T13:15:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018I\u2019m appalled\u2019: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-      "image": "news-images/b1e616f029659f5e5a9bfd62.jpg",
-      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-      "published": "2026-12-03T13:15:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -203,26 +243,10 @@
     },
     {
       "category": "tech",
-      "headline": "Stocks try to shrug off November\u2019s AI scare \u2014 but bonds are still stressed out",
-      "image": "news-images/3eba631d412676f3e0446d7b.jpg",
-      "link": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3?mod=mw_rss_topstories",
-      "published": "2026-12-03T13:04:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "US Equity Futures Fall Pre-Bell as Traders Await Nvidia CEO's Senate Hearing",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-130115756.html?.tsrc=rss",
       "published": "2026-12-03T13:01:15Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "realestate",
-      "headline": "Will home prices and mortgage rates fall in 2027? This is your new real-estate playbook.",
-      "image": "news-images/3b7d60e00ef17b0e800a12ad.jpg",
-      "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
-      "published": "2026-12-03T13:01:00Z",
       "sentiment": "bearish"
     },
     {
@@ -247,14 +271,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f730c228-24b6-43ed-985a-d58726b46c8b&amp;mod=mw_rss_bulletins",
       "published": "2026-12-03T12:32:41Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The S&P 500, Nasdaq, and Dow All Entered Correction Territory Last Week. Here's What I'm Doing With My Investments.",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/03/the-sp-500-nasdaq-and-dow-all-entered-correction-territory-last-week-heres-what-im-doing-with-my-investments/?.tsrc=rss",
-      "published": "2026-12-03T12:00:02Z",
       "sentiment": "neutral"
     },
     {
@@ -304,25 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e12f7304-73c5-4f99-899d-dc9a078a42f9&amp;mod=mw_rss_bulletins",
       "published": "2026-12-02T21:37:53Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Snowflake\u2019s stock pops as blowout sales forecast outweighs earnings miss",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=125d1adb-f55c-4ed4-83d3-1254b9bf674d&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-02T21:25:53Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Dow logs 7th straight gain, longest win streak in over a year; tech stocks lag",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=571a18a0-0754-4bf9-931c-146f16fcefb3&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-02T21:06:33Z",
-      "sentiment": "bullish"
     }
   ],
-  "newest_item_published": "2026-12-03T14:10:22Z",
+  "newest_item_published": "2026-12-03T15:09:00Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-03T14:10:22Z",
+      "newest": "2026-12-03T15:00:11Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-03T14:07:00Z",
+      "newest": "2026-12-03T15:09:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-03T13:57:29Z",
+      "newest": "2026-12-03T14:59:52Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
       "fetched": 18,
-      "fresh": 16,
+      "fresh": 15,
       "label": "Yahoo Finance",
-      "newest": "2026-12-03T14:04:53Z",
+      "newest": "2026-12-03T14:46:27Z",
       "ok": true
     }
   }
