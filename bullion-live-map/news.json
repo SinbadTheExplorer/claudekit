@@ -1,12 +1,100 @@
 {
-  "generated_at": "2026-12-04T16:12:04Z",
+  "generated_at": "2026-12-04T17:12:05Z",
   "headlines": [
     {
       "category": "other",
-      "headline": "We're ringing the register on our biggest winner this week",
+      "headline": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "published": "2026-12-04T17:09:23Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "This hedge-fund manager says these two stocks could be the real AI play",
+      "image": "news-images/aad136df1d97632ae55ebef1.jpg",
+      "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
+      "published": "2026-12-04T17:08:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "These companies are top picks to join the S&P 500",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2b56ed6b-ceec-497b-b1cb-46f0260fa8ea&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-04T17:02:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "S&P 500 changes are coming. These companies are top picks to join the index.",
+      "image": "news-images/304fdca4fbc55596db0816c1.jpg",
+      "link": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
+      "published": "2026-12-04T17:01:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+      "image": "news-images/cd5c6bbc20ec9417d93e7461.jpg",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "published": "2026-12-04T17:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+      "published": "2026-12-04T16:56:13Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "published": "2026-12-04T16:50:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "image": "news-images/37fe81387e7e33ababd3e966.jpg",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "published": "2026-12-04T16:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nasdaq drops 2% as OpenAI, Nvidia face new struggles",
+      "image": null,
+      "link": "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/?.tsrc=rss",
+      "published": "2026-12-04T16:27:11Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "We're ringing the register on some shares of our biggest winner this week",
       "image": null,
       "link": "https://www.cnbc.com/investingclub/2026/12/04/were-ringing-the-register-on-our-biggest-winner-this-week-.html",
-      "published": "2026-12-04T16:05:34Z",
+      "published": "2026-12-04T16:23:27Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
+      "image": "news-images/d16cdc978a9774574e71898d.jpg",
+      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+      "published": "2026-12-04T16:16:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018We have $4,000 a month in interest we don\u2019t even touch\u2019: I\u2019m 66 and financially secure. Why is it so hard to spend money?",
+      "image": "news-images/458c1669e0c80cf43fcbfbbb.jpg",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "published": "2026-12-04T16:15:00Z",
       "sentiment": "neutral"
     },
     {
@@ -40,14 +128,6 @@
       "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
       "published": "2026-12-04T15:52:20Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-      "published": "2026-12-04T15:47:23Z",
-      "sentiment": "neutral"
     },
     {
       "category": "federal",
@@ -114,38 +194,6 @@
       "sentiment": "bearish"
     },
     {
-      "category": "financials",
-      "headline": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
-      "published": "2026-12-04T15:02:30Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?",
-      "image": "news-images/1b577d8b8c65d760f37aa036.jpg",
-      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
-      "published": "2026-12-04T15:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia\u2019s stock slides as report says the company may miss its 10-Q filing deadline",
-      "image": "news-images/120278bfdd128de08f3d5d69.jpg",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-      "published": "2026-12-04T14:59:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "There are now enough \u2018buy\u2019 signals to bet on a stock market rally \u2014 but there\u2019s one problem",
-      "image": "news-images/a50ddda13b02d65fe87fb681.jpg",
-      "link": "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories",
-      "published": "2026-12-04T14:47:00Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "federal",
       "headline": "Surprise Jobs Report Won\u2019t Change December Fed Rate Outlook, Says Former Fed Vice Chair Roger Ferguson",
       "image": null,
@@ -186,35 +234,11 @@
       "sentiment": "bearish"
     },
     {
-      "category": "other",
-      "headline": "A new memory stock could soon be headed to the U.S. market",
-      "image": "news-images/6ebb4e27ab3979a02985a219.jpg",
-      "link": "https://www.marketwatch.com/story/a-new-memory-stock-could-soon-be-headed-to-the-u-s-market-4d6e875e?mod=mw_rss_topstories",
-      "published": "2026-12-04T14:29:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "image": "news-images/37fe81387e7e33ababd3e966.jpg",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "published": "2026-12-04T14:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as OpenAI Revenue Concerns Pressure Tech",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-140931016.html?.tsrc=rss",
       "published": "2026-12-04T14:09:31Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
-      "published": "2026-12-04T14:00:32Z",
       "sentiment": "neutral"
     },
     {
@@ -232,14 +256,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4edea666-90a4-45b8-b081-b94ebd6c9a37&amp;mod=mw_rss_bulletins",
       "published": "2026-12-04T13:33:28Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Bond yields are flashing the warning that preceded the 2008 crash and Japan\u2019s real-estate bust, says Bank of America strategist",
-      "image": "news-images/4f1b6e09fcde773bd9fb39e4.jpg",
-      "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
-      "published": "2026-12-04T13:31:00Z",
-      "sentiment": "bearish"
     },
     {
       "category": "other",
@@ -263,14 +279,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ef9786b9-7000-453b-a3c9-2fd0739e548f&amp;mod=mw_rss_bulletins",
       "published": "2026-12-04T13:01:09Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "US Equity Futures Mostly Lower Pre-Bell as Traders Assess OpenAI Revenue Concerns",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-125532129.html?.tsrc=rss",
-      "published": "2026-12-04T12:55:32Z",
       "sentiment": "neutral"
     },
     {
@@ -312,18 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2efda59d-972b-4040-bafd-e05074244140&amp;mod=mw_rss_bulletins",
       "published": "2026-12-03T22:48:59Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Should you worry about AI cracking the encryption on your bank account?",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=22787459-62d2-4c35-ab6b-9493b6287213&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-03T21:36:59Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-04T16:05:34Z",
-  "source_item_count": 68,
+  "newest_item_published": "2026-12-04T17:09:23Z",
+  "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-04T16:05:34Z",
+      "newest": "2026-12-04T17:09:23Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-04T16:00:00Z",
+      "newest": "2026-12-04T17:08:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-04T15:05:05Z",
+      "newest": "2026-12-04T17:02:05Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 18,
-      "fresh": 17,
+      "fetched": 19,
+      "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-04T15:37:49Z",
+      "newest": "2026-12-04T16:27:11Z",
       "ok": true
     }
   }
