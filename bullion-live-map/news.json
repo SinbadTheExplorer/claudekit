@@ -1,20 +1,100 @@
 {
-  "generated_at": "2026-12-04T15:12:05Z",
+  "generated_at": "2026-12-04T16:12:04Z",
   "headlines": [
     {
       "category": "other",
-      "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "headline": "We're ringing the register on our biggest winner this week",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
-      "published": "2026-12-04T15:11:15Z",
-      "sentiment": "bearish"
+      "link": "https://www.cnbc.com/investingclub/2026/12/04/were-ringing-the-register-on-our-biggest-winner-this-week-.html",
+      "published": "2026-12-04T16:05:34Z",
+      "sentiment": "neutral"
     },
     {
       "category": "crypto",
       "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "published": "2026-12-04T15:10:47Z",
+      "published": "2026-12-04T16:03:54Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Connecticut attorney general asks Yale to disclose prediction market ties",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
+      "published": "2026-12-04T16:03:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
+      "image": "news-images/6e44cf103488265b3a02a66a.jpg",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "published": "2026-12-04T16:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "published": "2026-12-04T15:52:20Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "published": "2026-12-04T15:47:23Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Dow Flat, Nasdaq Tumbles Amid Jobs Report Stunner; AI Stocks Get A Jolt (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
+      "published": "2026-12-04T15:37:49Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
+      "published": "2026-12-04T15:35:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/elon-musk-election-spending-republicans-texas-talarico.html",
+      "published": "2026-12-04T15:18:57Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/brian-sullivan-why-oil-could-fall-to-60-a-barrel-next-year.html",
+      "published": "2026-12-04T15:15:11Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+      "image": "news-images/1a3faa1bee4ae3158147b818.jpg",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "published": "2026-12-04T15:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018I\u2019m appalled\u2019: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+      "image": "news-images/b1e616f029659f5e5a9bfd62.jpg",
+      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+      "published": "2026-12-04T15:15:00Z",
       "sentiment": "neutral"
     },
     {
@@ -58,28 +138,12 @@
       "sentiment": "bearish"
     },
     {
-      "category": "federal",
-      "headline": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
-      "published": "2026-12-04T14:55:02Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "There are now enough \u2018buy\u2019 signals to bet on a stock market rally \u2014 but there\u2019s one problem",
       "image": "news-images/a50ddda13b02d65fe87fb681.jpg",
       "link": "https://www.marketwatch.com/story/there-are-now-enough-buy-signals-to-bet-on-a-stock-market-rally-but-theres-one-problem-f33f1283?mod=mw_rss_topstories",
       "published": "2026-12-04T14:47:00Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "federal",
-      "headline": "Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; AI Stocks Get A Jolt (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
-      "published": "2026-12-04T14:46:58Z",
-      "sentiment": "bearish"
     },
     {
       "category": "federal",
@@ -155,42 +219,10 @@
     },
     {
       "category": "other",
-      "headline": "Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/pathstone-launches-private-aviation-advisory-for-ultra-rich-clients.html",
-      "published": "2026-12-04T14:00:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "The cyber industry\u2019s 'open secret': AI attacks are overwhelming the firms meant to stop them",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-      "published": "2026-12-04T13:58:13Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "World economy\u2019s \u2018buffers wearing thin\u2019 as OECD warns AI sell-off could hamper global growth",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
-      "published": "2026-12-04T13:57:27Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
       "headline": "Update: US Equity Futures Mostly Lower Pre-Bell as Traders Assess OpenAI Revenue Concerns",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-135132181.html?.tsrc=rss",
       "published": "2026-12-04T13:51:32Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is \u2018too cozy\u2019 with China",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
-      "published": "2026-12-04T13:39:52Z",
       "sentiment": "neutral"
     },
     {
@@ -211,14 +243,6 @@
     },
     {
       "category": "other",
-      "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "published": "2026-12-04T13:25:44Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Stock Market News for Dec 4, 2026",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-4-132300717.html?.tsrc=rss",
@@ -232,14 +256,6 @@
       "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
       "published": "2026-12-04T13:13:45Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Read this before giving an AI agent access to your bank account. You\u2019ll be on the hook if it misuses your money.",
-      "image": "news-images/46120c7c90d44fa6fa0fb40c.jpg",
-      "link": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
-      "published": "2026-12-04T13:09:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "federal",
@@ -258,27 +274,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
-      "image": "news-images/ebda7a489652eb5f56d2fc3b.jpg",
-      "link": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
-      "published": "2026-12-04T12:34:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Economic calendar: November's jobs, earnings reports are in focus",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8e12ee55-7d0b-46bd-8409-2c761effde37&amp;mod=mw_rss_bulletins",
       "published": "2026-12-04T12:32:05Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "Micron\u2019s stock tends to look cheapest right before a bust. Is this time different?",
-      "image": "news-images/77a0c547ae5f69524af5673e.jpg",
-      "link": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories",
-      "published": "2026-12-04T12:29:00Z",
       "sentiment": "neutral"
     },
     {
@@ -322,7 +322,7 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-04T15:11:15Z",
+  "newest_item_published": "2026-12-04T16:05:34Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-04T15:11:15Z",
+      "newest": "2026-12-04T16:05:34Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-04T15:03:00Z",
+      "newest": "2026-12-04T16:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-04T14:46:58Z",
+      "newest": "2026-12-04T15:37:49Z",
       "ok": true
     }
   }
