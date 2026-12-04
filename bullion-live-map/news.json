@@ -1,6 +1,134 @@
 {
-  "generated_at": "2026-12-04T20:12:09Z",
+  "generated_at": "2026-12-04T21:12:05Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "10-year Treasury yield slides after unexpected November decline in jobs",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "published": "2026-12-04T21:11:46Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stocks end the week with sharp losses as tech selloff accelerates",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=81b65590-fee6-4f77-98f9-c36a493dadbc&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-04T21:09:13Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "published": "2026-12-04T21:08:17Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
+      "image": "news-images/d16cdc978a9774574e71898d.jpg",
+      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+      "published": "2026-12-04T21:07:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+      "published": "2026-12-04T21:05:59Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stocks Plummet as OpenAI and Nvidia Drag the Market and Bring Renewed Jitters to the AI Trade",
+      "image": null,
+      "link": "https://www.ibtimes.com/stocks-slide-nvidia-openai-ai-trade-jitters-3810540?.tsrc=rss",
+      "published": "2026-12-04T21:03:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Mixed Late Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-205225860.html?.tsrc=rss",
+      "published": "2026-12-04T20:52:25Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Bitcoin faces a race against time to prepare for quantum threat",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "published": "2026-12-04T20:52:17Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "OpenAI tells employees it must \u2018lean into the pressures\u2019 of being public company",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/openai-tells-employees-it-must-lean-into-the-pressures-of-being-public-company.html",
+      "published": "2026-12-04T20:51:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "published": "2026-12-04T20:45:30Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "published": "2026-12-04T20:44:17Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Retreat as OpenAI's Revenue Slowdown Rumors Sink Mega-Cap Technology",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-retreat-openai-204322395.html?.tsrc=rss",
+      "published": "2026-12-04T20:43:22Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "AI isn\u2019t coming for your job. It\u2019s creating new ones instead.",
+      "image": "news-images/f6e9c4a2d72eb4a047f32337.jpg",
+      "link": "https://www.marketwatch.com/story/ai-isnt-coming-for-your-job-its-creating-new-ones-instead-3727a2b3?mod=mw_rss_topstories",
+      "published": "2026-12-04T20:22:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Bitcoin sinks below $49,000, heads for worst 2-day slide in 4 years",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=146f3784-5414-45aa-8c47-275eb40d1fac&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-04T20:21:14Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Oracle shares sink toward their worst year since 2001 as debt fears mount",
+      "image": "news-images/74b8f57a6a287664b438a5df.jpg",
+      "link": "https://www.marketwatch.com/story/oracle-shares-sink-toward-their-worst-year-since-2001-as-debt-fears-mount-caa58e20?mod=mw_rss_topstories",
+      "published": "2026-12-04T20:16:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "Housing costs aren\u2019t just a Gen Z problem \u2014 their parents also pay a price when young adults buy homes",
+      "image": "news-images/ce60124f6e7a9577297a2014.jpg",
+      "link": "https://www.marketwatch.com/story/housing-costs-arent-just-a-gen-z-problem-their-parents-also-pay-a-price-when-young-adults-buy-homes-41dcd092?mod=mw_rss_topstories",
+      "published": "2026-12-04T20:15:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Warren Buffett said buying his home was one of his best investments\u2014but not because of how much money it made him",
@@ -11,11 +139,19 @@
     },
     {
       "category": "other",
-      "headline": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+      "headline": "Stock Market Today: Nasdaq Sinks As S&P 500 Breaks A Key Benchmark, Fortinet Vaults Higher (Live Coverage)",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-      "published": "2026-12-04T20:00:01Z",
+      "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "published": "2026-12-04T20:05:25Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Up 29.5%, Here's What It Would Take for SCHD to Crush the S&P 500 Again in 2027",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/04/up-29-5-here-s-what-it-would-take-for-schd-to-crush-the-s-and-p-500-again-in-2027/?.tsrc=rss",
+      "published": "2026-12-04T20:05:02Z",
+      "sentiment": "bullish"
     },
     {
       "category": "healthcare",
@@ -74,52 +210,12 @@
       "sentiment": "bearish"
     },
     {
-      "category": "other",
-      "headline": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
-      "published": "2026-12-04T19:28:52Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: OpenAI Report Slams Nasdaq, AI Stocks; Biotech Name Tumbles (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-openai.html?.tsrc=rss",
-      "published": "2026-12-04T19:15:32Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "federal",
       "headline": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
       "image": "news-images/458c1669e0c80cf43fcbfbbb.jpg",
       "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
       "published": "2026-12-04T19:15:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-      "published": "2026-12-04T19:08:29Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
-      "published": "2026-12-04T19:08:18Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-      "published": "2026-12-04T18:58:12Z",
-      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -154,12 +250,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "crypto",
-      "headline": "Bitcoin faces a race against time to prepare for quantum threat",
+      "category": "tech",
+      "headline": "The Tech Nosedive Is a Repricing of the AI Trade Itself",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-      "published": "2026-12-04T18:42:58Z",
-      "sentiment": "bullish"
+      "link": "https://finance.yahoo.com/m/49af5eba-c671-3b77-bec8-5012c85827cc/the-tech-nosedive-is-a.html?.tsrc=rss",
+      "published": "2026-12-04T18:40:55Z",
+      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -168,14 +264,6 @@
       "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
       "published": "2026-12-04T18:35:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Treasury yields are falling Friday, but don\u2019t blame the ugly jobs report",
-      "image": "news-images/d16cdc978a9774574e71898d.jpg",
-      "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-      "published": "2026-12-04T18:33:00Z",
-      "sentiment": "bearish"
     },
     {
       "category": "other",
@@ -211,67 +299,11 @@
     },
     {
       "category": "other",
-      "headline": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-      "image": "news-images/554fcfa471c738ee52f40cca.jpg",
-      "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-      "published": "2026-12-04T18:16:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-      "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
-      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "published": "2026-12-04T18:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "This hedge-fund manager says these two stocks could be the real AI play",
-      "image": "news-images/aad136df1d97632ae55ebef1.jpg",
-      "link": "https://www.marketwatch.com/story/this-hedge-fund-manager-says-these-two-stocks-could-be-the-real-ai-play-54a57746?mod=mw_rss_topstories",
-      "published": "2026-12-04T17:49:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
-      "image": null,
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/?.tsrc=rss",
-      "published": "2026-12-04T17:40:51Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Update: US Equity Indexes Drop as OpenAI Revenue Slowdown Rumors Hit Technology",
-      "image": null,
-      "link": "https://finance.yahoo.com/technology/ai/articles/us-equity-indexes-drop-openai-173212165.html?.tsrc=rss",
-      "published": "2026-12-04T17:32:12Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
       "headline": "These companies are top picks to join the S&P 500",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2b56ed6b-ceec-497b-b1cb-46f0260fa8ea&amp;mod=mw_rss_bulletins",
       "published": "2026-12-04T17:02:05Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Warren Buffett's Investment Philosophy Simplified for Regular People",
-      "image": null,
-      "link": "https://moneylion.com/trending/money/warren-buffett-investment-philosophy-simplified?.tsrc=rss",
-      "published": "2026-12-04T17:00:41Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nasdaq drops 2% as OpenAI, Nvidia face new struggles",
-      "image": null,
-      "link": "https://nypost.com/2026/12/04/business/nasdaq-drops-2-as-openai-nvidia-face-new-struggles/?.tsrc=rss",
-      "published": "2026-12-04T16:27:11Z",
-      "sentiment": "bearish"
     },
     {
       "category": "tech",
@@ -283,55 +315,23 @@
     },
     {
       "category": "federal",
-      "headline": "Surprise Jobs Report Won\u2019t Change December Fed Rate Outlook, Says Former Fed Vice Chair Roger Ferguson",
-      "image": null,
-      "link": "https://stocktwits.com/news-articles/markets/equity/surprise-jobs-report-won-t-change-december-fed-rate-outlook-says-former-fed-vice-chair-roger-ferguson/cN54CPlR9s5?.tsrc=rss",
-      "published": "2026-12-04T14:41:26Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
       "headline": "Dow opens higher, S&P 500 and Nasdaq fall as investors digest a weak jobs report",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=995ff8a6-d61c-4540-bddd-2ee0b0b6515b&amp;mod=mw_rss_bulletins",
       "published": "2026-12-04T14:30:42Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Jobs report: U.S. employment sees first decline in four months",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4edea666-90a4-45b8-b081-b94ebd6c9a37&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-04T13:33:28Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "The all-important November jobs report is moments away",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ef9786b9-7000-453b-a3c9-2fd0739e548f&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-04T13:01:09Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Economic calendar: November's jobs, earnings reports are in focus",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8e12ee55-7d0b-46bd-8409-2c761effde37&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-04T12:32:05Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-04T20:11:40Z",
+  "newest_item_published": "2026-12-04T21:11:46Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 12,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-04T20:11:40Z",
+      "newest": "2026-12-04T21:11:46Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-04T19:35:00Z",
+      "newest": "2026-12-04T21:07:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 9,
+      "contributed": 8,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-04T19:39:17Z",
+      "newest": "2026-12-04T21:09:13Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
       "fetched": 19,
-      "fresh": 18,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-04T19:15:32Z",
+      "newest": "2026-12-04T21:03:08Z",
       "ok": true
     }
   }
