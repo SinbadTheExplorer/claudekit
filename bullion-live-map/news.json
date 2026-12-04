@@ -1,76 +1,252 @@
 {
-  "generated_at": "2026-12-04T08:55:28Z",
+  "generated_at": "2026-12-04T13:12:05Z",
   "headlines": [
     {
+      "category": "other",
+      "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+      "published": "2026-12-04T13:11:14Z",
+      "sentiment": "neutral"
+    },
+    {
       "category": "tech",
-      "headline": "Nvidia\u2019s stock is \u2018attractive,\u2019 and SK Hynix isn\u2019t headed for the collapse markets are pricing in, says early AI investor",
-      "image": "news-images/c99f3cd5d80ae93f2f0a4b40.jpg",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-      "published": "2026-12-04T08:11:00Z",
+      "headline": "Read this before giving an AI agent access to your bank account. You\u2019ll be on the hook if it misuses your money.",
+      "image": "news-images/46120c7c90d44fa6fa0fb40c.jpg",
+      "link": "https://www.marketwatch.com/story/read-this-before-giving-an-ai-agent-access-to-your-bank-account-youll-be-on-the-hook-if-it-misuses-your-money-6150041c?mod=mw_rss_topstories",
+      "published": "2026-12-04T13:09:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
+      "published": "2026-12-04T13:06:08Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "The all-important November jobs report is moments away",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ef9786b9-7000-453b-a3c9-2fd0739e548f&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-04T13:01:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why this venture capitalist is betting on a token for U.S. home prices",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
+      "published": "2026-12-04T13:01:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "US Equity Futures Mostly Lower Pre-Bell as Traders Assess OpenAI Revenue Concerns",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-125532129.html?.tsrc=rss",
+      "published": "2026-12-04T12:55:32Z",
       "sentiment": "neutral"
     },
     {
       "category": "international",
-      "headline": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+      "headline": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
-      "published": "2026-12-04T06:57:20Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
-      "published": "2026-12-04T06:55:42Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
-      "published": "2026-12-04T06:50:38Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Nasdaq futures slide 2.6% on OpenAI funding questions; nonfarm payrolls awaited",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-flat-amid-023100991.html?.tsrc=rss",
-      "published": "2026-12-04T06:47:07Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
-      "published": "2026-12-04T06:19:31Z",
+      "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+      "published": "2026-12-04T12:50:03Z",
       "sentiment": "neutral"
     },
     {
       "category": "federal",
-      "headline": "India\u2019s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+      "headline": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
+      "image": "news-images/99aaa5c93c98e74315fefd2e.jpg",
+      "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
+      "published": "2026-12-04T12:48:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Equity Futures Mostly Down as Media Report on OpenAI Dents AI Sentiment; Key Jobs Report on Deck",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
-      "published": "2026-12-04T06:03:37Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-futures-mostly-down-media-124517373.html?.tsrc=rss",
+      "published": "2026-12-04T12:45:17Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Jensen Huang was in the hot seat. Why a strong jobs report could make Wall Street sweat.",
+      "image": "news-images/ebda7a489652eb5f56d2fc3b.jpg",
+      "link": "https://www.marketwatch.com/story/jensen-huang-was-in-the-hot-seat-why-a-strong-jobs-report-could-make-wall-street-sweat-61564c0a?mod=mw_rss_topstories",
+      "published": "2026-12-04T12:34:00Z",
       "sentiment": "neutral"
     },
     {
       "category": "other",
-      "headline": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+      "headline": "Economic calendar: November's jobs, earnings reports are in focus",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-      "published": "2026-12-04T05:17:33Z",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8e12ee55-7d0b-46bd-8409-2c761effde37&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-04T12:32:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "Micron\u2019s stock tends to look cheapest right before a bust. Is this time different?",
+      "image": "news-images/77a0c547ae5f69524af5673e.jpg",
+      "link": "https://www.marketwatch.com/story/microns-stock-tends-to-look-cheapest-right-before-a-bust-is-this-time-different-7d1e5b85?mod=mw_rss_topstories",
+      "published": "2026-12-04T12:29:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia, Oracle and other AI stocks fall as new questions emerge about OpenAI\u2019s finances",
+      "image": "news-images/2f2699ffecd8638ccc5fb696.jpg",
+      "link": "https://www.marketwatch.com/story/nvidia-oracle-and-other-ai-stocks-fall-as-new-questions-emerge-about-openais-finances-b83d696a?mod=mw_rss_topstories",
+      "published": "2026-12-04T12:28:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "Jensen Huang\u2019s brutal congressional hearing was just the start for Nvidia. Here\u2019s what comes next",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+      "published": "2026-12-04T12:26:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Tesla CEO Elon Musk warns of Cybercab risks: \u2018Taxi life is a hard life\u2019",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+      "published": "2026-12-04T12:21:01Z",
       "sentiment": "neutral"
     },
     {
       "category": "other",
-      "headline": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
+      "headline": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
+      "image": "news-images/6e44cf103488265b3a02a66a.jpg",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "published": "2026-12-04T12:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Should you worry about AI cracking the encryption on your bank account? Here\u2019s what to know.",
+      "image": "news-images/441258d23391b72d92dfe4f4.jpg",
+      "link": "https://www.marketwatch.com/story/should-you-worry-about-ai-cracking-the-encryption-on-your-bank-account-heres-what-to-know-d5771d04?mod=mw_rss_topstories",
+      "published": "2026-12-04T12:14:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "Will home prices and mortgage rates fall next year? This is your 2027 real-estate playbook.",
+      "image": "news-images/3b7d60e00ef17b0e800a12ad.jpg",
+      "link": "https://www.marketwatch.com/story/will-home-prices-and-mortgage-rates-fall-in-2027-this-is-your-new-real-estate-playbook-046bb04a?mod=mw_rss_topstories",
+      "published": "2026-12-04T12:11:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Don\u2019t know how to respond to recent stock market swings? Here\u2019s what most investors do.",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html",
-      "published": "2026-12-04T04:57:36Z",
+      "link": "https://www.marketwatch.com/story/this-is-the-most-common-move-investors-make-when-the-stock-markets-swing-86bcba00?mod=mw_rss_topstories",
+      "published": "2026-12-04T12:10:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "How I\u2019m saving $1,300 on my health insurance next year",
+      "image": "news-images/eb9bbd659401579179bd0bef.jpg",
+      "link": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
+      "published": "2026-12-04T12:09:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "published": "2026-12-04T12:04:29Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "CNBC\u2019s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+      "published": "2026-12-04T11:57:37Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+      "published": "2026-12-04T11:52:59Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "financials",
+      "headline": "OpenAI, Job Outlooks Cramp Wall Street Pre-Bell; Asia, Europe Off",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/articles/openai-job-outlooks-cramp-wall-111350970.html?.tsrc=rss",
+      "published": "2026-12-04T11:13:50Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Futures Slide As AI Fears Rattle Tech \u2014 NVDA, S, AMZN In Focus, While Jobs Data Looms",
+      "image": null,
+      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-slide-as-ai-fears-rattle-tech-stocks-nvda-s-amzn-in-focus-while-jobs-data-looms/cN54txXR9rp?.tsrc=rss",
+      "published": "2026-12-04T10:49:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "published": "2026-12-04T10:35:14Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street",
+      "image": null,
+      "link": "https://investorshub.advfn.com/market-news/article/41253/us-stock-futures-fall-as-openai-revenue-concerns-and-bitcoin-sell-off-weigh-on-markets-ahead-of-jobs-report-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
+      "published": "2026-12-04T09:42:35Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+      "published": "2026-12-04T09:07:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, with jobs report on deck",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html?.tsrc=rss",
+      "published": "2026-12-04T09:04:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "AI, quantum computing and encryption security explained",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+      "published": "2026-12-04T07:19:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "US futures mixed as cryptocurrencies extend losses ahead of November jobs report",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/articles/asian-shares-fall-us-stocks-053600516.html?.tsrc=rss",
+      "published": "2026-12-04T05:36:00Z",
       "sentiment": "neutral"
     },
     {
@@ -83,74 +259,10 @@
     },
     {
       "category": "other",
-      "headline": "Dow Jones Futures Fall, Techs Tumble On OpenAI News; Anthropic, Palo Alto Lead New Buys",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-fall%2C-techs.html?.tsrc=rss",
-      "published": "2026-12-04T04:08:35Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "industrials",
-      "headline": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html",
-      "published": "2026-12-04T03:51:41Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
-      "published": "2026-12-04T02:48:30Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
       "headline": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its IPO",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ba674d37-05c3-4ee6-bbad-6610a7c47dc9&amp;mod=mw_rss_bulletins",
       "published": "2026-12-04T02:36:53Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its market debut",
-      "image": "news-images/d9d631691608f1467f621572.jpg",
-      "link": "https://www.marketwatch.com/story/anthropic-is-getting-fast-tracked-into-the-nasdaq-100-just-weeks-after-its-market-debut-f235a13e?mod=mw_rss_topstories",
-      "published": "2026-12-04T02:34:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-      "published": "2026-12-04T02:13:48Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Jensen Huang testimony shows national security commitment, Nvidia says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-national-security.html",
-      "published": "2026-12-04T01:57:58Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018I\u2019m appalled\u2019: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
-      "image": "news-images/b1e616f029659f5e5a9bfd62.jpg",
-      "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-      "published": "2026-12-04T01:45:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
-      "image": "news-images/6e44cf103488265b3a02a66a.jpg",
-      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
-      "published": "2026-12-04T01:30:00Z",
       "sentiment": "neutral"
     },
     {
@@ -159,14 +271,6 @@
       "image": null,
       "link": "https://www.fool.com/investing/2026/12/03/prediction-amazon-will-be-1-of-the-dow-s-best-stocks-of-2027-here-s-why-it-s-a-buy-in-december/?.tsrc=rss",
       "published": "2026-12-04T00:50:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia\u2019s Jensen Huang is under fire and AI volatility is rising. Here\u2019s how exposed the S&P 500 really is.",
-      "image": "news-images/bd5778da58dadbf90b499af7.jpg",
-      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-is-battling-to-defend-his-stewardship-over-the-ai-ecosystem-and-heres-how-exposed-the-s-p-500-really-is-d5330984?mod=mw_rss_topstories",
-      "published": "2026-12-04T00:17:00Z",
       "sentiment": "neutral"
     },
     {
@@ -186,99 +290,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "industrials",
-      "headline": "Tesla\u2019s annual meeting covers everything under the sun \u2014 except what investors care about most",
-      "image": "news-images/d9c83d46acc00b39cbd844ac.jpg",
-      "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-      "published": "2026-12-03T23:23:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-      "image": "news-images/cd5c6bbc20ec9417d93e7461.jpg",
-      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "published": "2026-12-03T23:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang\u2019s Public Testimony \u2014  NVDA, COIN, AI, TSLA In Focus",
-      "image": null,
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-higher-as-investors-digest-jensen-huang-s-public-testimony-nvda-coin-ai-tsla-in-focus/cN5ddSUR9Ap?.tsrc=rss",
-      "published": "2026-12-03T23:08:27Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
-      "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
-      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-      "published": "2026-12-03T23:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "New calls for a Y2K-style tech overhaul to prevent an AI cybersecurity disaster",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2efda59d-972b-4040-bafd-e05074244140&amp;mod=mw_rss_bulletins",
       "published": "2026-12-03T22:48:59Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "GameStop is auctioning off \u2018the most important videogame collection in history\u2019 \u2014\u00a0and critics are angry",
-      "image": "news-images/c537214e46584b4538d86fe0.jpg",
-      "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
-      "published": "2026-12-03T22:45:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Hackers could steal your data and unlock it years later \u2014 unless a Y2K-style tech overhaul happens",
-      "image": "news-images/ad0347decf009dfc781ccf6b.jpg",
-      "link": "https://www.marketwatch.com/story/hackers-could-steal-your-data-and-unlock-it-years-later-unless-a-y2k-style-tech-overhaul-takes-place-d82e094e?mod=mw_rss_topstories",
-      "published": "2026-12-03T22:26:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Update: US Equity Indexes Close Mixed After Nvidia CEO's Senate Hearing; Bitcoin Plunges Amid Cryptography Warning",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-close-mixed-222246087.html?.tsrc=rss",
-      "published": "2026-12-03T22:22:46Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Whirlpool (WHR) Rises Higher Than Market: Key Facts",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/whirlpool-whr-rises-higher-market-221502168.html?.tsrc=rss",
-      "published": "2026-12-03T22:15:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "V.F. (VFC) Stock Dips While Market Gains: Key Facts",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/v-f-vfc-stock-dips-221502660.html?.tsrc=rss",
-      "published": "2026-12-03T22:15:02Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "M/I Homes (MHO) Exceeds Market Returns: Some Facts to Consider",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/m-homes-mho-exceeds-market-221502804.html?.tsrc=rss",
-      "published": "2026-12-03T22:15:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Halliburton (HAL) Stock Slides as Market Rises: Facts to Know Before You Trade",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/halliburton-hal-stock-slides-market-221501563.html?.tsrc=rss",
-      "published": "2026-12-03T22:15:01Z",
       "sentiment": "neutral"
     },
     {
@@ -304,25 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=668040fd-23bd-40b3-8fb7-34ce7d91266c&amp;mod=mw_rss_bulletins",
       "published": "2026-12-03T21:07:33Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "As volatility around AI rises, here\u2019s how exposed the S&P 500 really is",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=48a1561b-d8d8-44d5-81b5-730c030af4cd&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-03T20:04:53Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Why Big Tech\u2019s encryption warning sent bitcoin down over 10%",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f2ae0aad-07bc-48d3-8277-50abc34d8562&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-03T19:25:19Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-04T08:11:00Z",
+  "newest_item_published": "2026-12-04T13:11:14Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-04T06:57:20Z",
+      "newest": "2026-12-04T13:11:14Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-04T08:11:00Z",
+      "newest": "2026-12-04T13:09:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-04T02:36:53Z",
+      "newest": "2026-12-04T13:01:09Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-04T06:47:07Z",
+      "newest": "2026-12-04T13:06:08Z",
       "ok": true
     }
   }
