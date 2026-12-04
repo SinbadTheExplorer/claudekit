@@ -1,13 +1,109 @@
 {
-  "generated_at": "2026-12-04T13:12:05Z",
+  "generated_at": "2026-12-04T14:12:12Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+      "published": "2026-12-04T14:10:20Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Trump says he \u2018saw nothing criminal\u2019 in Huang\u2019s testimony, wants Congress to wrap hearings",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+      "published": "2026-12-04T14:09:11Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Dow Rises, Nasdaq Tumbles Amid Jobs Report Stunner; OpenAI News Hits Anthropic, Nvidia (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-dow.html?.tsrc=rss",
+      "published": "2026-12-04T13:59:10Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "The cyber industry\u2019s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "published": "2026-12-04T13:58:13Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Update: US Equity Futures Mostly Lower Pre-Bell as Traders Assess OpenAI Revenue Concerns",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-135132181.html?.tsrc=rss",
+      "published": "2026-12-04T13:51:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "published": "2026-12-04T13:45:39Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is \u2018too cozy\u2019 with China",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+      "published": "2026-12-04T13:39:52Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Jobs report: U.S. employment sees first decline in four months",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4edea666-90a4-45b8-b081-b94ebd6c9a37&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-04T13:33:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Bond yields are flashing the warning that preceded the 2008 crash and Japan\u2019s real-estate bust, says Bank of America strategist",
+      "image": "news-images/4f1b6e09fcde773bd9fb39e4.jpg",
+      "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
+      "published": "2026-12-04T13:31:00Z",
+      "sentiment": "bearish"
+    },
     {
       "category": "other",
       "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-      "published": "2026-12-04T13:11:14Z",
+      "published": "2026-12-04T13:25:44Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why this venture capitalist is betting on a token for U.S. home prices",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
+      "published": "2026-12-04T13:25:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "We have $4 million in a traditional 401(k) after 50 years of marriage. Do we face astronomical taxes?",
+      "image": "news-images/1b577d8b8c65d760f37aa036.jpg",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "published": "2026-12-04T13:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
+      "published": "2026-12-04T13:13:45Z",
+      "sentiment": "bearish"
     },
     {
       "category": "tech",
@@ -18,27 +114,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Dow Jones Futures Rise But Techs Tumble As OpenAI News Hit Anthropic, Nvidia, Other AI Stocks",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/5f57383d-d872-3c97-b1dd-a5bcf9a1aa43/dow-jones-futures-rise-but.html?.tsrc=rss",
-      "published": "2026-12-04T13:06:08Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "federal",
       "headline": "The all-important November jobs report is moments away",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ef9786b9-7000-453b-a3c9-2fd0739e548f&amp;mod=mw_rss_bulletins",
       "published": "2026-12-04T13:01:09Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why this venture capitalist is betting on a token for U.S. home prices",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
-      "published": "2026-12-04T13:01:08Z",
       "sentiment": "neutral"
     },
     {
@@ -55,14 +135,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
       "published": "2026-12-04T12:50:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "What the swarm of interest-rate hikes gathering on the horizon means for the stock market right now",
-      "image": "news-images/99aaa5c93c98e74315fefd2e.jpg",
-      "link": "https://www.marketwatch.com/story/what-the-swarm-of-interest-rate-hikes-gathering-on-the-horizon-means-for-the-stock-market-right-now-27d9ca68?mod=mw_rss_topstories",
-      "published": "2026-12-04T12:48:00Z",
       "sentiment": "neutral"
     },
     {
@@ -154,38 +226,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "healthcare",
-      "headline": "How I\u2019m saving $1,300 on my health insurance next year",
-      "image": "news-images/eb9bbd659401579179bd0bef.jpg",
-      "link": "https://www.marketwatch.com/story/how-im-saving-1-300-on-my-health-insurance-next-year-6d8016e8?mod=mw_rss_topstories",
-      "published": "2026-12-04T12:09:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "published": "2026-12-04T12:04:29Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "CNBC\u2019s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
-      "published": "2026-12-04T11:57:37Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Bitcoin sell-off tests Trump Media\u2019s new $200 million loan",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
-      "published": "2026-12-04T11:52:59Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "financials",
       "headline": "OpenAI, Job Outlooks Cramp Wall Street Pre-Bell; Asia, Europe Off",
       "image": null,
@@ -202,14 +242,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "published": "2026-12-04T10:35:14Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "federal",
       "headline": "US Stock Futures Fall as OpenAI Revenue Concerns and Bitcoin Sell-Off Weigh on Markets Ahead of Jobs Report: Dow Jones, S&P, Nasdaq, Wall Street",
       "image": null,
@@ -218,27 +250,11 @@
       "sentiment": "bearish"
     },
     {
-      "category": "tech",
-      "headline": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
-      "published": "2026-12-04T09:07:43Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, with jobs report on deck",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq mixed as OpenAI report revives AI fears, soft jobs report surprises",
       "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html?.tsrc=rss",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html?.tsrc=rss",
       "published": "2026-12-04T09:04:32Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "AI, quantum computing and encryption security explained",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
-      "published": "2026-12-04T07:19:31Z",
       "sentiment": "neutral"
     },
     {
@@ -250,27 +266,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Asian stocks slide as OpenAI revenue shortfall rekindles AI spending fears",
-      "image": null,
-      "link": "https://finance.yahoo.com/technology/ai/articles/asian-stocks-slide-openai-revenue-044647159.html?.tsrc=rss",
-      "published": "2026-12-04T04:46:47Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its IPO",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ba674d37-05c3-4ee6-bbad-6610a7c47dc9&amp;mod=mw_rss_bulletins",
       "published": "2026-12-04T02:36:53Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Prediction: Amazon Will Be 1 of the Dow's Best Stocks of 2027. Here's Why It's a Buy in December.",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/03/prediction-amazon-will-be-1-of-the-dow-s-best-stocks-of-2027-here-s-why-it-s-a-buy-in-december/?.tsrc=rss",
-      "published": "2026-12-04T00:50:02Z",
       "sentiment": "neutral"
     },
     {
@@ -322,16 +322,16 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-04T13:11:14Z",
-  "source_item_count": 68,
+  "newest_item_published": "2026-12-04T14:10:20Z",
+  "source_item_count": 69,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-04T13:11:14Z",
+      "newest": "2026-12-04T14:10:20Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-04T13:09:00Z",
+      "newest": "2026-12-04T13:31:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 9,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-04T13:01:09Z",
+      "newest": "2026-12-04T13:33:28Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 18,
-      "fresh": 18,
+      "fetched": 19,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-04T13:06:08Z",
+      "newest": "2026-12-04T13:59:10Z",
       "ok": true
     }
   }
