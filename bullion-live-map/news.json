@@ -1,12 +1,44 @@
 {
-  "generated_at": "2026-12-04T19:12:06Z",
+  "generated_at": "2026-12-04T20:12:09Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Warren Buffett said buying his home was one of his best investments\u2014but not because of how much money it made him",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/04/warren-buffet-rent-buy-home.html",
+      "published": "2026-12-04T20:11:40Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-      "published": "2026-12-04T19:00:46Z",
+      "published": "2026-12-04T20:00:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Are \u2018zero-sugar\u2019 foods actually healthier? What nutrition experts say",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/04/allulose-sugar-free-sweetener-health.html",
+      "published": "2026-12-04T19:53:37Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/04/ai-stocks-slide-on-openai-growth-jitters-plus-the-latest-on-salesforce-.html",
+      "published": "2026-12-04T19:49:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Vanguard developing target-date fund with private assets for 401(k) savers",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+      "published": "2026-12-04T19:46:31Z",
       "sentiment": "neutral"
     },
     {
@@ -14,7 +46,71 @@
       "headline": "Potential government shutdown could derail holiday travel",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-      "published": "2026-12-04T18:59:00Z",
+      "published": "2026-12-04T19:44:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Read this before giving an AI agent access to your bank account",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=891d2933-7df1-4f0a-9d0a-63c1cf4a0af6&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-04T19:39:17Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "These 3 stocks look like strong bets in the thriving healthcare sector, a fund manager says",
+      "image": "news-images/c54c64a6a4b4a78365adc21f.jpg",
+      "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
+      "published": "2026-12-04T19:35:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia\u2019s stock slides as report says the company may miss its 10-Q filing deadline",
+      "image": "news-images/120278bfdd128de08f3d5d69.jpg",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
+      "published": "2026-12-04T19:30:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
+      "published": "2026-12-04T19:28:52Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: OpenAI Report Slams Nasdaq, AI Stocks; Biotech Name Tumbles (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-openai.html?.tsrc=rss",
+      "published": "2026-12-04T19:15:32Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+      "image": "news-images/458c1669e0c80cf43fcbfbbb.jpg",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "published": "2026-12-04T19:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
+      "published": "2026-12-04T19:08:29Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
+      "published": "2026-12-04T19:08:18Z",
       "sentiment": "neutral"
     },
     {
@@ -58,6 +154,14 @@
       "sentiment": "neutral"
     },
     {
+      "category": "crypto",
+      "headline": "Bitcoin faces a race against time to prepare for quantum threat",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
+      "published": "2026-12-04T18:42:58Z",
+      "sentiment": "bullish"
+    },
+    {
       "category": "other",
       "headline": "Why has the stock market\u2019s most famous predictor failed?",
       "image": "news-images/6839797e136120b1675e78cb.jpg",
@@ -82,35 +186,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "consumer",
-      "headline": "Vanguard developing target-date fund with private assets for 401(k) savers",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
-      "published": "2026-12-04T18:32:44Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "We have $4 million in a traditional 401(k) after 50 years of marriage. How can we avoid an astronomical tax bill?",
       "image": "news-images/1b577d8b8c65d760f37aa036.jpg",
       "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
       "published": "2026-12-04T18:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-      "published": "2026-12-04T18:25:37Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Connecticut attorney general asks Yale to disclose prediction market ties",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/yale-university-asked-to-disclose-prediction-market-ties-.html",
-      "published": "2026-12-04T18:21:51Z",
       "sentiment": "neutral"
     },
     {
@@ -130,14 +210,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
-      "published": "2026-12-04T18:17:29Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
       "image": "news-images/554fcfa471c738ee52f40cca.jpg",
@@ -146,35 +218,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Where Jim Cramer stands on Nvidia after another brutal week",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/04/where-jim-cramer-stands-on-nvidia-after-another-brutal-week.html",
-      "published": "2026-12-04T18:09:52Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Nasdaq Tumbles On OpenAI Revenue Fears; AI Stocks, Nvidia Get A Jolt (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/91f40ef0-23cf-382c-9745-f3879df453dd/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "published": "2026-12-04T18:05:46Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
       "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
       "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
       "published": "2026-12-04T18:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/schwab-fidelity-long-short-accounts-tax-trading.html",
-      "published": "2026-12-04T17:53:54Z",
       "sentiment": "neutral"
     },
     {
@@ -191,22 +239,6 @@
       "image": null,
       "link": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/?.tsrc=rss",
       "published": "2026-12-04T17:40:51Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "crypto",
-      "headline": "How cryptography guards what matters most: Visualization",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/cryptography-explainer.html",
-      "published": "2026-12-04T17:38:35Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "published": "2026-12-04T17:33:51Z",
       "sentiment": "bearish"
     },
     {
@@ -227,34 +259,10 @@
     },
     {
       "category": "other",
-      "headline": "S&P 500 changes are coming. These companies are top picks to join the index.",
-      "image": "news-images/304fdca4fbc55596db0816c1.jpg",
-      "link": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
-      "published": "2026-12-04T17:01:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Warren Buffett's Investment Philosophy Simplified for Regular People",
       "image": null,
       "link": "https://moneylion.com/trending/money/warren-buffett-investment-philosophy-simplified?.tsrc=rss",
       "published": "2026-12-04T17:00:41Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
-      "image": "news-images/cd5c6bbc20ec9417d93e7461.jpg",
-      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-      "published": "2026-12-04T17:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
-      "image": "news-images/37fe81387e7e33ababd3e966.jpg",
-      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
-      "published": "2026-12-04T16:30:00Z",
       "sentiment": "neutral"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8e12ee55-7d0b-46bd-8409-2c761effde37&amp;mod=mw_rss_bulletins",
       "published": "2026-12-04T12:32:05Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Anthropic is getting fast-tracked into the Nasdaq-100 just weeks after its IPO",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ba674d37-05c3-4ee6-bbad-6610a7c47dc9&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-04T02:36:53Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-04T19:03:04Z",
+  "newest_item_published": "2026-12-04T20:11:40Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-04T19:00:46Z",
+      "newest": "2026-12-04T20:11:40Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-04T18:35:00Z",
+      "newest": "2026-12-04T19:35:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-04T19:03:04Z",
+      "newest": "2026-12-04T19:39:17Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 19,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-04T18:57:54Z",
+      "newest": "2026-12-04T19:15:32Z",
       "ok": true
     }
   }
