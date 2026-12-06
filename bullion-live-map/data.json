@@ -43,8 +43,8 @@
     "fed_decision_kalshi": {
       "cadence": "fomc",
       "class": "measured",
-      "published": "2026-12-05",
-      "ref_date": "2026-12-05",
+      "published": "2026-12-06",
+      "ref_date": "2026-12-06",
       "source": "Kalshi KXFED ladder, bucketed against FRED DFEDTARU",
       "value": {
         "buckets": {
@@ -236,7 +236,7 @@
       "value": 92.62
     }
   },
-  "generated_at": "2026-12-05T18:43:52Z",
+  "generated_at": "2026-12-06T18:38:41Z",
   "history": {
     "2025-12-01": {
       "cpi_yoy": 2.6,
@@ -245,21 +245,8 @@
     },
     "2025-12-05": {
       "dow": 47954.99,
-      "dxy": 98.99,
-      "ffr": 3.89,
-      "gold_px": 4243.0,
-      "hy_oas": 2.85,
-      "ig_oas": 0.79,
       "nasdaq": 23578.13,
-      "nfci": -0.51,
-      "rrp": 1.5,
-      "sofr": 3.93,
       "spx": 6870.4,
-      "tbill_3m": 3.62,
-      "us10y": 4.14,
-      "us2y": 3.56,
-      "vix": 15.4,
-      "wti_px": 60.23,
       "xle": 45.92,
       "xlf": 53.68,
       "xlk": 146.6,
