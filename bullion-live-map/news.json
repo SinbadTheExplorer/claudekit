@@ -1,20 +1,108 @@
 {
-  "generated_at": "2026-12-07T16:12:04Z",
+  "generated_at": "2026-12-07T17:12:06Z",
   "headlines": [
-    {
-      "category": "international",
-      "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-      "published": "2026-12-07T16:11:35Z",
-      "sentiment": "neutral"
-    },
     {
       "category": "other",
       "headline": "Uncle Nearest whiskey founders charged in $250M fraud",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-      "published": "2026-12-07T16:07:29Z",
+      "published": "2026-12-07T17:01:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
+      "image": "news-images/1b577d8b8c65d760f37aa036.jpg",
+      "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
+      "published": "2026-12-07T17:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/eli-lilly-monthly-obesity-drug-brenipatide.html",
+      "published": "2026-12-07T16:54:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Rate Hike Seen Despite This Trump Call (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-dips.html?.tsrc=rss",
+      "published": "2026-12-07T16:48:39Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
+      "published": "2026-12-07T16:36:35Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "industrials",
+      "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "published": "2026-12-07T16:31:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow Jones Today: What Investors Should Watch in Noontime Trading",
+      "image": null,
+      "link": "https://247wallst.com/investing/2026/12/07/dow-jones-today-what-investors-should-watch-in-noontime-trading/?.tsrc=rss",
+      "published": "2026-12-07T16:26:29Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Boeing Stock Slides As Analyst Cuts 737 Production, Free Cash Flow Forecasts",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/8ec5f856-b69d-33a7-b6ec-01e9f2a90243/boeing-stock-slides-as.html?.tsrc=rss",
+      "published": "2026-12-07T16:26:17Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "published": "2026-12-07T16:23:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
+      "image": "news-images/458c1669e0c80cf43fcbfbbb.jpg",
+      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+      "published": "2026-12-07T16:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Will the U.S. government shut down this week? Here are the odds.",
+      "image": "news-images/a8a54715912299d0465933cb.jpg",
+      "link": "https://www.marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories",
+      "published": "2026-12-07T16:14:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+      "published": "2026-12-07T16:12:59Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "We're booking big profits in our other cybersecurity stock",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/07/were-booking-big-profits-in-our-other-cybersecurity-stock.html",
+      "published": "2026-12-07T16:07:53Z",
       "sentiment": "neutral"
     },
     {
@@ -98,14 +186,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Chips Slide As Nvidia Dives On This Issue (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-dips.html?.tsrc=rss",
-      "published": "2026-12-07T15:31:52Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run?",
       "image": null,
@@ -130,46 +210,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "consumer",
-      "headline": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-      "published": "2026-12-07T14:51:53Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "published": "2026-12-07T14:47:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
-      "image": "news-images/d73459b34125b96081b6f6dc.jpg",
-      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-      "published": "2026-12-07T14:40:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
-      "image": "news-images/c629ee145add77baca0dec94.jpg",
-      "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-      "published": "2026-12-07T14:38:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
-      "image": "news-images/60e7ef78f0f04ef18538d817.jpg",
-      "link": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b?mod=mw_rss_topstories",
-      "published": "2026-12-07T14:37:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Nasdaq Tumbles Again as Nvidia Woes Hit the Market",
       "image": null,
@@ -178,27 +218,11 @@
       "sentiment": "bearish"
     },
     {
-      "category": "other",
-      "headline": "Use Warren Buffett\u2019s powerful trick to explain complex ideas and project confidence, says expert",
-      "image": null,
-      "link": "https://www.cnbc.com/make-it/2026/12/07/warren-buffett-object-lesson-communication.html",
-      "published": "2026-12-07T14:34:01Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "S&P 500 and Nasdaq open lower, Dow wavers as Tesla, Nvidia shares decline",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cbb25ed7-bf6a-40a5-a71d-c3801b61e41f&amp;mod=mw_rss_bulletins",
       "published": "2026-12-07T14:30:48Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "New York Times to acquire film review platform Letterboxd",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
-      "published": "2026-12-07T14:28:35Z",
       "sentiment": "neutral"
     },
     {
@@ -240,22 +264,6 @@
       "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12072026-12351382?.tsrc=rss",
       "published": "2026-12-07T13:36:44Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market News for Dec 7, 2026",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html?.tsrc=rss",
-      "published": "2026-12-07T13:21:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "US Equity Futures Mostly Lower Pre-Bell as Traders Anticipate Fed Rate Decision This Week",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-130429493.html?.tsrc=rss",
-      "published": "2026-12-07T13:04:29Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7ed55911-3251-4c04-9dd7-1c19c94b0c7c&amp;mod=mw_rss_bulletins",
       "published": "2026-12-05T20:57:18Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9a82947e-6602-49a3-88a4-2354e4f8d739&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-05T19:19:17Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-07T16:11:35Z",
+  "newest_item_published": "2026-12-07T17:09:19Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
       "fresh": 29,
       "label": "CNBC",
-      "newest": "2026-12-07T16:11:35Z",
+      "newest": "2026-12-07T17:01:44Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,16 +340,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-07T16:00:00Z",
+      "newest": "2026-12-07T17:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 10,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-07T15:32:58Z",
+      "newest": "2026-12-07T17:09:19Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-07T15:31:52Z",
+      "newest": "2026-12-07T16:48:39Z",
       "ok": true
     }
   }
