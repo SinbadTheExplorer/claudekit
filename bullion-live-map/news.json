@@ -1,6 +1,102 @@
 {
-  "generated_at": "2026-12-07T18:12:04Z",
+  "generated_at": "2026-12-07T19:12:08Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
+      "published": "2026-12-07T19:07:59Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Edge Higher Monday Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-184036183.html?.tsrc=rss",
+      "published": "2026-12-07T18:40:36Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
+      "published": "2026-12-07T18:39:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Kalshi traders caught holding \u2018worthless\u2019 Tesla-SpaceX merger tickets after deal talks fail",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/tesla-spacex-merger-talks-kalshi-odds.html",
+      "published": "2026-12-07T18:31:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018He wants to play golf\u2019: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+      "image": "news-images/37fe81387e7e33ababd3e966.jpg",
+      "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+      "published": "2026-12-07T18:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: Equity Markets Fall Intraday as Tesla, Nvidia Weigh on Tech",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-fall-intraday-tesla-182919210.html?.tsrc=rss",
+      "published": "2026-12-07T18:29:19Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Uncle Nearest whiskey founders charged in $250M fraud",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+      "published": "2026-12-07T18:28:22Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "published": "2026-12-07T18:28:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
+      "image": null,
+      "link": "https://www.trefis.com/stock/dia/articles/631924/is-dia-s-smaller-fall-worth-120-000-of-gains/2026-12-07?.tsrc=rss",
+      "published": "2026-12-07T18:28:07Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "industrials",
+      "headline": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
+      "image": "news-images/d73459b34125b96081b6f6dc.jpg",
+      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+      "published": "2026-12-07T18:21:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Stock Market Today: Dow Falls, Nasdaq Dives; Trump Makes This Call; Retail Stock Tests Entry (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss",
+      "published": "2026-12-07T18:10:40Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+      "published": "2026-12-07T18:09:44Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "healthcare",
       "headline": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
@@ -10,27 +106,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/kalshi-wants-scotus-to-punt-on-sports-prediction-markets-case.html",
-      "published": "2026-12-07T18:08:25Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
       "published": "2026-12-07T18:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "published": "2026-12-07T17:45:46Z",
       "sentiment": "neutral"
     },
     {
@@ -59,14 +139,6 @@
     },
     {
       "category": "other",
-      "headline": "Uncle Nearest whiskey founders charged in $250M fraud",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-      "published": "2026-12-07T17:30:15Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
       "image": "news-images/7664f974abffabc7a7c364d5.jpg",
       "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
@@ -83,14 +155,6 @@
     },
     {
       "category": "other",
-      "headline": "What's working and not working in this market, and what we're doing about it",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/07/whats-working-and-not-working-in-this-market-and-what-were-doing-about-it.html",
-      "published": "2026-12-07T17:20:37Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "New York Times to acquire film review platform Letterboxd",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
@@ -98,19 +162,19 @@
       "sentiment": "neutral"
     },
     {
+      "category": "tech",
+      "headline": "Nvidia\u2019s stock drops as 10-Q delay raises fresh questions for investors",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=551589b1-1062-4250-a70c-5dff13a8eac5&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-07T17:09:19Z",
+      "sentiment": "bearish"
+    },
+    {
       "category": "other",
       "headline": "My wife and I have $4 million in a traditional 401(k) after 50 years of marriage. How do we avoid a huge tax bill?",
       "image": "news-images/1b577d8b8c65d760f37aa036.jpg",
       "link": "https://www.marketwatch.com/story/we-have-4-million-in-a-traditional-401-k-after-50-years-of-marriage-do-we-face-astronomical-taxes-013b38b6?mod=mw_rss_topstories",
       "published": "2026-12-07T17:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Rate Hike Seen Despite This Trump Call (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-dips.html?.tsrc=rss",
-      "published": "2026-12-07T16:48:39Z",
       "sentiment": "neutral"
     },
     {
@@ -138,14 +202,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "The Fed is likely to raise interest rates on Dec. 9 \u2014 here's what that means for borrowers",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html",
-      "published": "2026-12-07T16:23:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "It's More Than Nvidia Sinking the Dow",
       "image": null,
@@ -167,14 +223,6 @@
       "image": "news-images/a8a54715912299d0465933cb.jpg",
       "link": "https://www.marketwatch.com/story/will-the-u-s-government-shut-down-this-week-here-are-the-odds-6321c331?mod=mw_rss_topstories",
       "published": "2026-12-07T16:14:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
-      "published": "2026-12-07T16:12:59Z",
       "sentiment": "neutral"
     },
     {
@@ -203,22 +251,6 @@
     },
     {
       "category": "tech",
-      "headline": "Nvidia\u2019s stock drops as 10-Q delay raises fresh questions for investors",
-      "image": "news-images/215d991f2e6e415f2f7b1151.jpg",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
-      "published": "2026-12-07T15:39:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. Were we cheated?",
-      "image": "news-images/78776d592b01decac0924794.jpg",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "published": "2026-12-07T15:35:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Blue Origin's valuation climbs after funding from Nvidia, Amazon, OpenAI",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c4df6c1-0c4e-467e-8759-9157b1bd30ed&amp;mod=mw_rss_bulletins",
@@ -235,35 +267,11 @@
     },
     {
       "category": "tech",
-      "headline": "Nasdaq Tumbles Again as Nvidia Woes Hit the Market",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/02108e01-a7e5-30c2-a48f-4d9e51fc9807/nasdaq-tumbles-again-as.html?.tsrc=rss",
-      "published": "2026-12-07T14:34:56Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
       "headline": "S&P 500 and Nasdaq open lower, Dow wavers as Tesla, Nvidia shares decline",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cbb25ed7-bf6a-40a5-a71d-c3801b61e41f&amp;mod=mw_rss_bulletins",
       "published": "2026-12-07T14:30:48Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141801128.html?.tsrc=rss",
-      "published": "2026-12-07T14:18:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Dow Jones, Nasdaq, S&P 500 weekly preview: Fed decision looms after AI-led selloff",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-nasdaq-p-500-141634754.html?.tsrc=rss",
-      "published": "2026-12-07T14:16:34Z",
-      "sentiment": "bearish"
     },
     {
       "category": "other",
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7033db23-62e4-4c31-bc4d-c981c0716c2a&amp;mod=mw_rss_bulletins",
       "published": "2026-12-05T20:59:29Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "Moderate drinkers live longer, new study shows. But is due to health or wealth?",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7ed55911-3251-4c04-9dd7-1c19c94b0c7c&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-05T20:57:18Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-07T18:08:54Z",
+  "newest_item_published": "2026-12-07T19:07:59Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 29,
       "label": "CNBC",
-      "newest": "2026-12-07T18:08:54Z",
+      "newest": "2026-12-07T19:07:59Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-07T17:34:00Z",
+      "newest": "2026-12-07T18:30:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-07T17:09:19Z",
+      "newest": "2026-12-07T18:37:22Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
       "fetched": 19,
-      "fresh": 18,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-07T17:44:19Z",
+      "newest": "2026-12-07T18:40:36Z",
       "ok": true
     }
   }
