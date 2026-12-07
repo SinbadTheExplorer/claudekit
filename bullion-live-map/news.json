@@ -1,12 +1,20 @@
 {
-  "generated_at": "2026-12-07T13:12:04Z",
+  "generated_at": "2026-12-07T14:12:06Z",
   "headlines": [
     {
-      "category": "other",
-      "headline": "Mercedes staff agree to work more without extra pay to keep German factories open",
+      "category": "consumer",
+      "headline": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
-      "published": "2026-12-07T13:09:02Z",
+      "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+      "published": "2026-12-07T14:10:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+      "published": "2026-12-07T14:09:44Z",
       "sentiment": "neutral"
     },
     {
@@ -14,8 +22,112 @@
       "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "published": "2026-12-07T12:58:50Z",
+      "published": "2026-12-07T14:01:40Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Standard of living drops in retirement as emergency savings lag and costs climb",
+      "image": "news-images/7a79358e8dd1836de50e58d5.jpg",
+      "link": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
+      "published": "2026-12-07T14:00:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Update: US Equity Futures Mostly Lower Pre-Bell as Traders Anticipate Fed Rate Decision This Week",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-135415412.html?.tsrc=rss",
+      "published": "2026-12-07T13:54:15Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
+      "published": "2026-12-07T13:50:07Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Mercedes staff agree to work more without extra pay to keep German factories open",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
+      "published": "2026-12-07T13:49:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
+      "image": "news-images/d73459b34125b96081b6f6dc.jpg",
+      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+      "published": "2026-12-07T13:49:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Musk says SpaceX shares could reach Trump Accounts within a week",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
+      "published": "2026-12-07T13:32:35Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
+      "image": "news-images/c629ee145add77baca0dec94.jpg",
+      "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+      "published": "2026-12-07T13:28:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
+      "image": "news-images/b4520372fef400b435f1545e.jpg",
+      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+      "published": "2026-12-07T13:26:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
+      "published": "2026-12-07T13:20:35Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+      "published": "2026-12-07T13:18:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "In a slow job market, here's how volunteering can help you explore a new career",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/volunteer-consulting-career-change.html",
+      "published": "2026-12-07T13:15:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "US Equity Futures Mostly Lower Pre-Bell as Traders Anticipate Fed Rate Decision This Week",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-130429493.html?.tsrc=rss",
+      "published": "2026-12-07T13:04:29Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Take the Zacks Approach to Beat the Markets: GE, HD & APG",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-approach-beat-markets-ge-125800108.html?.tsrc=rss",
+      "published": "2026-12-07T12:58:00Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -26,8 +138,8 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Eastman and PPG Have 72 Combined Years of Consecutive Dividend Growth",
+      "category": "financials",
+      "headline": "Goldman Sachs Raised Its Dividend 25% This Year and Still Pays Out Less Than a Third of Its Earnings",
       "image": null,
       "link": "https://247wallst.com/investing/2026/12/07/eastman-and-ppg-have-72-combined-years-of-consecutive-dividend-growth/?.tsrc=rss",
       "published": "2026-12-07T12:47:07Z",
@@ -58,22 +170,6 @@
       "sentiment": "bearish"
     },
     {
-      "category": "consumer",
-      "headline": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-      "published": "2026-12-07T12:28:57Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-      "published": "2026-12-07T12:24:53Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "crypto",
       "headline": "What bitcoin\u2019s worst two-day loss on record signals for the S&P 500\u2019s next move",
       "image": "news-images/18a25f0600eb00cf27d85463.jpg",
@@ -84,9 +180,9 @@
     {
       "category": "industrials",
       "headline": "Tesla\u2019s stock slides as SpaceX merger talks are called off",
-      "image": "news-images/d73459b34125b96081b6f6dc.jpg",
-      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-      "published": "2026-12-07T12:11:00Z",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=688aed83-aa92-4d13-85d2-6d7999f8d33b&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-07T12:16:57Z",
       "sentiment": "neutral"
     },
     {
@@ -139,14 +235,6 @@
     },
     {
       "category": "other",
-      "headline": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/dollar-rally-fed-jobs-report.html",
-      "published": "2026-12-07T11:01:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
       "headline": "Stock Futures Mixed As Investors Brace For Fed Decision \u2014 MSFT, NVDA, ORCL, SOFI In Focus",
       "image": null,
       "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-as-investors-brace-for-fed-decision-msft-nvda-orcl-sofi-in-focus/cN5WWWKR9MP?.tsrc=rss",
@@ -162,52 +250,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "crypto",
-      "headline": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is \u2018near the bottom\u2019",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/binance-ceo-richard-teng-bitcoin-quantum.html",
-      "published": "2026-12-07T10:25:36Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. Were we cheated?",
-      "image": "news-images/78776d592b01decac0924794.jpg",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "published": "2026-12-07T10:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
-      "headline": "Micron\u2019s stock set to fall as Bernstein warns its memory-chip advantage could flip",
-      "image": "news-images/2d0c92c2d1086f70a3c08964.jpg",
-      "link": "https://www.marketwatch.com/story/microns-stock-set-to-fall-as-bernstein-warns-its-memory-chip-advantage-could-flip-a26164b5?mod=mw_rss_topstories",
-      "published": "2026-12-07T10:06:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Halle Berry sells her longtime Hollywood Hills mansion for $10.5 million \u2014 in just 7 weeks",
-      "image": "news-images/ce9b7143ffa4e60497cc5dfc.jpg",
-      "link": "https://www.marketwatch.com/story/halle-berry-sells-her-longtime-hollywood-hills-mansion-for-10-5-million-in-just-7-weeks-f96fae15?mod=mw_rss_topstories",
-      "published": "2026-12-07T10:02:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+      "headline": "Stock market today: Nasdaq, S&P 500 futures slide, Dow wavers as chip stocks fall, bitcoin stabilizes",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
-      "published": "2026-12-07T09:54:25Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures trade mixed ahead of busy week, bitcoin stabilizes",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-092820982.html?.tsrc=rss",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html?.tsrc=rss",
       "published": "2026-12-07T09:28:20Z",
-      "sentiment": "neutral"
+      "sentiment": "bearish"
     },
     {
       "category": "federal",
@@ -215,54 +263,6 @@
       "image": null,
       "link": "https://www.fool.com/investing/2026/12/07/buckle-up-heres-how-many-federal-reserve-rate-hikes-are-forecast-for-2027/?.tsrc=rss",
       "published": "2026-12-07T09:26:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/bitcoin-rebounds-ai-encryption.html",
-      "published": "2026-12-07T07:26:07Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/05/china-clean-tech-exports-carbon-emissions.html",
-      "published": "2026-12-07T06:47:44Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Is Welltower Stock Outperforming the Dow?",
-      "image": null,
-      "link": "https://www.barchart.com/story/news/9164507/is-welltower-stock-outperforming-the-dow?.tsrc=rss",
-      "published": "2026-12-07T06:45:56Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "Early markets are mixed, Tesla and SpaceX call of merger talks",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-trade-mixed-caution-050217810.html?.tsrc=rss",
-      "published": "2026-12-07T05:02:17Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Dow Jones Futures Fall As 23-Hour Stock Trading Begins; Nvidia In Focus",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-as.html?.tsrc=rss",
-      "published": "2026-12-07T04:09:17Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Wall St futures slide on Anthropic slowdown call; Fed decision looms",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-index-futures-rise-003006114.html?.tsrc=rss",
-      "published": "2026-12-07T00:30:06Z",
       "sentiment": "neutral"
     },
     {
@@ -322,16 +322,16 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-07T13:09:02Z",
+  "newest_item_published": "2026-12-07T14:10:40Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
-      "contributed": 12,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
-      "fresh": 29,
+      "fresh": 28,
       "label": "CNBC",
-      "newest": "2026-12-07T13:09:02Z",
+      "newest": "2026-12-07T14:10:40Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,11 +340,11 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-07T12:42:00Z",
+      "newest": "2026-12-07T14:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 8,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
       "fresh": 10,
@@ -356,9 +356,9 @@
       "contributed": 10,
       "error": null,
       "fetched": 18,
-      "fresh": 14,
+      "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-07T12:47:07Z",
+      "newest": "2026-12-07T13:54:15Z",
       "ok": true
     }
   }
