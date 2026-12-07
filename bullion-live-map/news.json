@@ -1,6 +1,118 @@
 {
-  "generated_at": "2026-12-07T15:12:04Z",
+  "generated_at": "2026-12-07T16:12:04Z",
   "headlines": [
+    {
+      "category": "international",
+      "headline": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/iran-trump-war-hormuz-oil.html",
+      "published": "2026-12-07T16:11:35Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Uncle Nearest whiskey founders charged in $250M fraud",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+      "published": "2026-12-07T16:07:29Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "DOJ investigates Alice Huang over potential foreign agent violations, CBS says",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/doj-alice-huang-nvidia-ai-security.html",
+      "published": "2026-12-07T16:00:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
+      "image": "news-images/603a9d5443548338eddfb4ef.jpg",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+      "published": "2026-12-07T16:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Mercedes staff agree to work more without extra pay to keep German factories open",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
+      "published": "2026-12-07T15:55:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Michael Jordan donates $20 million to NBA Players Legacy Fund",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/michael-jordan-donates-20-million-to-nba-players-legacy-fund-.html",
+      "published": "2026-12-07T15:52:45Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Buy any dip following the Fed meeting: The market has already done the central bank\u2019s job, analyst says",
+      "image": "news-images/ea8079b7ee7b5ecd5dee7f9b.jpg",
+      "link": "https://www.marketwatch.com/story/buy-any-dip-following-the-fed-meeting-the-market-has-already-done-the-central-banks-job-analyst-says-1104d813?mod=mw_rss_topstories",
+      "published": "2026-12-07T15:51:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Moderate drinkers live longer than people who rarely drink, a new study shows. But it might have more to do with wealth than wine.",
+      "image": "news-images/015bc9eb359470b156603c55.jpg",
+      "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
+      "published": "2026-12-07T15:44:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia\u2019s stock drops as 10-Q delay raises fresh questions for investors",
+      "image": "news-images/215d991f2e6e415f2f7b1151.jpg",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+      "published": "2026-12-07T15:39:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. Were we cheated?",
+      "image": "news-images/78776d592b01decac0924794.jpg",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "published": "2026-12-07T15:35:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Blue Origin's valuation climbs after funding from Nvidia, Amazon, OpenAI",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c4df6c1-0c4e-467e-8759-9157b1bd30ed&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-07T15:32:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "New York City Council to consider prediction market bills at Dec. 14 hearing",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/prediction-markets-regulation-kalshi.html",
+      "published": "2026-12-07T15:32:15Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Dips Amid Tesla Merger Drama; Chips Slide As Nvidia Dives On This Issue (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-dips.html?.tsrc=rss",
+      "published": "2026-12-07T15:31:52Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Coca-Cola Is Up 36%, Making It One of the Best-Performing Dow Jones Stocks This Year. Is There More Room to Run?",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/07/coca-cola-is-up-36-making-it-one-of-the-best-performing-dow-jones-stocks-this-year-is-there-more-room-to-run/?.tsrc=rss",
+      "published": "2026-12-07T15:05:02Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
@@ -16,14 +128,6 @@
       "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
       "published": "2026-12-07T15:01:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Steady, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Slides (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss",
-      "published": "2026-12-07T14:56:31Z",
-      "sentiment": "bearish"
     },
     {
       "category": "consumer",
@@ -66,6 +170,14 @@
       "sentiment": "neutral"
     },
     {
+      "category": "tech",
+      "headline": "Nasdaq Tumbles Again as Nvidia Woes Hit the Market",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/02108e01-a7e5-30c2-a48f-4d9e51fc9807/nasdaq-tumbles-again-as.html?.tsrc=rss",
+      "published": "2026-12-07T14:34:56Z",
+      "sentiment": "bearish"
+    },
+    {
       "category": "other",
       "headline": "Use Warren Buffett\u2019s powerful trick to explain complex ideas and project confidence, says expert",
       "image": null,
@@ -82,14 +194,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "consumer",
-      "headline": "Plus-size clothing sales are falling as GLP-1 use grows: \u2018This is a real turning point.\u2019",
-      "image": "news-images/b604c32d1aaf9928747b5f5f.jpg",
-      "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
-      "published": "2026-12-07T14:30:00Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "New York Times to acquire film review platform Letterboxd",
       "image": null,
@@ -98,27 +202,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-      "published": "2026-12-07T14:22:47Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141801128.html?.tsrc=rss",
       "published": "2026-12-07T14:18:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "We're cutting our position in this embattled stock by more than a third",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/07/were-cutting-our-position-in-this-embattled-stock-by-more-than-a-third.html",
-      "published": "2026-12-07T14:17:32Z",
       "sentiment": "neutral"
     },
     {
@@ -139,22 +227,6 @@
     },
     {
       "category": "other",
-      "headline": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-      "published": "2026-12-07T14:09:44Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Standard of living drops in retirement as emergency savings lag and costs climb",
-      "image": "news-images/7a79358e8dd1836de50e58d5.jpg",
-      "link": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
-      "published": "2026-12-07T14:00:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
       "headline": "Update: US Equity Futures Mostly Lower Pre-Bell as Traders Anticipate Fed Rate Decision This Week",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-135415412.html?.tsrc=rss",
@@ -162,16 +234,8 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Mercedes staff agree to work more without extra pay to keep German factories open",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/mercedes-mbg-deal-autos-germany-volkswagen.html",
-      "published": "2026-12-07T13:49:33Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
-      "headline": "Stock Market Today: Nasdaq, S&P 500 Futures Slide as Nvidia Leads Chip Stock Sell-Off, Tesla Plunges",
+      "headline": "Stock Market Today: Nasdaq, S&P 500 Slide in Early Trading as Nvidia Leads Chip Stock Sell-Off, Tesla Plunges",
       "image": null,
       "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12072026-12351382?.tsrc=rss",
       "published": "2026-12-07T13:36:44Z",
@@ -179,26 +243,10 @@
     },
     {
       "category": "other",
-      "headline": "Musk says SpaceX shares could reach Trump Accounts within a week",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/spacex-shares-trump-accounts.html",
-      "published": "2026-12-07T13:32:35Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Stock Market News for Dec 7, 2026",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html?.tsrc=rss",
       "published": "2026-12-07T13:21:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
-      "published": "2026-12-07T13:20:35Z",
       "sentiment": "neutral"
     },
     {
@@ -211,22 +259,6 @@
     },
     {
       "category": "other",
-      "headline": "Take the Zacks Approach to Beat the Markets: GE, HD & APG",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-approach-beat-markets-ge-125800108.html?.tsrc=rss",
-      "published": "2026-12-07T12:58:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "financials",
-      "headline": "Goldman Sachs Raised Its Dividend 25% This Year and Still Pays Out Less Than a Third of Its Earnings",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/07/eastman-and-ppg-have-72-combined-years-of-consecutive-dividend-growth/?.tsrc=rss",
-      "published": "2026-12-07T12:47:07Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Economic calendar: consumer-credit data today, home-sales data this week",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ed236e35-da73-41ad-8a9c-6f933f2aef3b&amp;mod=mw_rss_bulletins",
@@ -234,35 +266,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Goldman Sachs says the next big AI winners won\u2019t be tech stocks. Look at these sectors instead.",
-      "image": "news-images/e451e68fd3547b8e054036eb.jpg",
-      "link": "https://www.marketwatch.com/story/goldman-sachs-says-the-next-big-ai-winners-wont-be-tech-stocks-look-at-these-sectors-instead-1160b4d6?mod=mw_rss_topstories",
-      "published": "2026-12-07T12:42:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia missed its filing deadline. Its next one falls on the day the Fed decides rates.",
-      "image": "news-images/b824ed2ad58d73fdb27e2497.jpg",
-      "link": "https://www.marketwatch.com/story/nvidia-missed-its-filing-deadline-its-next-one-falls-on-the-day-the-fed-decides-rates-81ecf8ab?mod=mw_rss_topstories",
-      "published": "2026-12-07T12:31:00Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "industrials",
       "headline": "Tesla\u2019s stock slides as SpaceX merger talks are called off",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=688aed83-aa92-4d13-85d2-6d7999f8d33b&amp;mod=mw_rss_bulletins",
       "published": "2026-12-07T12:16:57Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
-      "image": "news-images/ffbe9f6a0d55a84e81fbd00b.jpg",
-      "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
-      "published": "2026-12-07T12:06:00Z",
       "sentiment": "neutral"
     },
     {
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9a82947e-6602-49a3-88a4-2354e4f8d739&amp;mod=mw_rss_bulletins",
       "published": "2026-12-05T19:19:17Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Washington wants Jensen Huang out at Nvidia. Wall Street is betting he survives.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=24c84720-e749-4982-98d6-4b3abd9a51ec&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-05T17:00:17Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-07T15:02:00Z",
+  "newest_item_published": "2026-12-07T16:11:35Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 28,
+      "fresh": 29,
       "label": "CNBC",
-      "newest": "2026-12-07T14:51:53Z",
+      "newest": "2026-12-07T16:11:35Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-07T15:02:00Z",
+      "newest": "2026-12-07T16:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-07T14:30:48Z",
+      "newest": "2026-12-07T15:32:58Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-07T14:56:31Z",
+      "newest": "2026-12-07T15:31:52Z",
       "ok": true
     }
   }
