@@ -1,20 +1,36 @@
 {
-  "generated_at": "2026-12-07T14:12:06Z",
+  "generated_at": "2026-12-07T15:12:04Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
+      "image": "news-images/b4520372fef400b435f1545e.jpg",
+      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+      "published": "2026-12-07T15:02:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "What bitcoin\u2019s worst two-day loss on record signals for the S&P 500\u2019s next move",
+      "image": "news-images/18a25f0600eb00cf27d85463.jpg",
+      "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
+      "published": "2026-12-07T15:01:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Steady, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Slides (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow.html?.tsrc=rss",
+      "published": "2026-12-07T14:56:31Z",
+      "sentiment": "bearish"
+    },
     {
       "category": "consumer",
       "headline": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
-      "published": "2026-12-07T14:10:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-      "published": "2026-12-07T14:09:44Z",
+      "published": "2026-12-07T14:51:53Z",
       "sentiment": "neutral"
     },
     {
@@ -22,7 +38,111 @@
       "headline": "SpaceX and Tesla terminate merger talks after valuation clash",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "published": "2026-12-07T14:01:40Z",
+      "published": "2026-12-07T14:47:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
+      "image": "news-images/d73459b34125b96081b6f6dc.jpg",
+      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+      "published": "2026-12-07T14:40:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
+      "image": "news-images/c629ee145add77baca0dec94.jpg",
+      "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
+      "published": "2026-12-07T14:38:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Blue Origin pulls in over $10 billion from Nvidia, OpenAI and others in bid to challenge SpaceX",
+      "image": "news-images/60e7ef78f0f04ef18538d817.jpg",
+      "link": "https://www.marketwatch.com/story/blue-origin-pulls-in-over-10-billion-from-nvidia-openai-and-others-in-bid-to-challenge-spacex-dcf6285b?mod=mw_rss_topstories",
+      "published": "2026-12-07T14:37:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Use Warren Buffett\u2019s powerful trick to explain complex ideas and project confidence, says expert",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/07/warren-buffett-object-lesson-communication.html",
+      "published": "2026-12-07T14:34:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "S&P 500 and Nasdaq open lower, Dow wavers as Tesla, Nvidia shares decline",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cbb25ed7-bf6a-40a5-a71d-c3801b61e41f&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-07T14:30:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Plus-size clothing sales are falling as GLP-1 use grows: \u2018This is a real turning point.\u2019",
+      "image": "news-images/b604c32d1aaf9928747b5f5f.jpg",
+      "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
+      "published": "2026-12-07T14:30:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "New York Times to acquire film review platform Letterboxd",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/new-york-times-letterboxd-acquisition.html",
+      "published": "2026-12-07T14:28:35Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
+      "published": "2026-12-07T14:22:47Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Delayed Nvidia Filing Adds to AI Concerns",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141801128.html?.tsrc=rss",
+      "published": "2026-12-07T14:18:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "We're cutting our position in this embattled stock by more than a third",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/07/were-cutting-our-position-in-this-embattled-stock-by-more-than-a-third.html",
+      "published": "2026-12-07T14:17:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow Jones, Nasdaq, S&P 500 weekly preview: Fed decision looms after AI-led selloff",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-nasdaq-p-500-141634754.html?.tsrc=rss",
+      "published": "2026-12-07T14:16:34Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Friday Selloff Scrambles Scoreboard While Weekly Index Levels Stay Mixed",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/friday-selloff-scrambles-scoreboard-while-141400031.html?.tsrc=rss",
+      "published": "2026-12-07T14:14:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
+      "published": "2026-12-07T14:09:44Z",
       "sentiment": "neutral"
     },
     {
@@ -42,14 +162,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/090cd144-8c47-3db5-9ba5-d9ee03843c8f/stock-market-today%3A-dow-flat%2C.html?.tsrc=rss",
-      "published": "2026-12-07T13:50:07Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "Mercedes staff agree to work more without extra pay to keep German factories open",
       "image": null,
@@ -58,12 +170,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "industrials",
-      "headline": "Tesla\u2019s stock slides as SpaceX merger talks are called off, but one analyst sees a \u2018silver lining\u2019",
-      "image": "news-images/d73459b34125b96081b6f6dc.jpg",
-      "link": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
-      "published": "2026-12-07T13:49:00Z",
-      "sentiment": "neutral"
+      "category": "tech",
+      "headline": "Stock Market Today: Nasdaq, S&P 500 Futures Slide as Nvidia Leads Chip Stock Sell-Off, Tesla Plunges",
+      "image": null,
+      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12072026-12351382?.tsrc=rss",
+      "published": "2026-12-07T13:36:44Z",
+      "sentiment": "bearish"
     },
     {
       "category": "other",
@@ -75,18 +187,10 @@
     },
     {
       "category": "other",
-      "headline": "Lilly\u2019s newest weight-loss shot helped patients lose more weight than Zepbound",
-      "image": "news-images/c629ee145add77baca0dec94.jpg",
-      "link": "https://www.marketwatch.com/story/lillys-newest-weight-loss-shot-helped-patients-lose-more-weight-than-zepbound-09dd8365?mod=mw_rss_topstories",
-      "published": "2026-12-07T13:28:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for next week\u2019s earnings",
-      "image": "news-images/b4520372fef400b435f1545e.jpg",
-      "link": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
-      "published": "2026-12-07T13:26:00Z",
+      "headline": "Stock Market News for Dec 7, 2026",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-7-132100787.html?.tsrc=rss",
+      "published": "2026-12-07T13:21:00Z",
       "sentiment": "neutral"
     },
     {
@@ -95,22 +199,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/07/putin-ukraine-peace-talks-ratcliffe.html",
       "published": "2026-12-07T13:20:35Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
-      "published": "2026-12-07T13:18:33Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "In a slow job market, here's how volunteering can help you explore a new career",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/volunteer-consulting-career-change.html",
-      "published": "2026-12-07T13:15:01Z",
       "sentiment": "neutral"
     },
     {
@@ -128,14 +216,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/zacks-approach-beat-markets-ge-125800108.html?.tsrc=rss",
       "published": "2026-12-07T12:58:00Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html",
-      "published": "2026-12-07T12:52:19Z",
-      "sentiment": "neutral"
     },
     {
       "category": "financials",
@@ -170,14 +250,6 @@
       "sentiment": "bearish"
     },
     {
-      "category": "crypto",
-      "headline": "What bitcoin\u2019s worst two-day loss on record signals for the S&P 500\u2019s next move",
-      "image": "news-images/18a25f0600eb00cf27d85463.jpg",
-      "link": "https://www.marketwatch.com/story/what-bitcoins-worst-two-day-loss-on-record-signals-for-the-s-p-500s-next-move-d4a43e14?mod=mw_rss_topstories",
-      "published": "2026-12-07T12:23:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "industrials",
       "headline": "Tesla\u2019s stock slides as SpaceX merger talks are called off",
       "image": null,
@@ -187,82 +259,10 @@
     },
     {
       "category": "federal",
-      "headline": "Stocks Mostly Down Pre-Bell as Investors Await Fed Policy Decision, Key Inflation Report",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-mostly-down-pre-bell-120648114.html?.tsrc=rss",
-      "published": "2026-12-07T12:06:48Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
       "headline": "The dollar is breaking out ahead of the Fed and key inflation data. Should the stock market worry?",
       "image": "news-images/ffbe9f6a0d55a84e81fbd00b.jpg",
       "link": "https://www.marketwatch.com/story/u-s-dollar-rally-faces-a-major-test-as-the-fed-and-a-key-inflation-report-loom-ee34db5d?mod=mw_rss_topstories",
       "published": "2026-12-07T12:06:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Plus-size clothing sales are falling as GLP-1 use grows: \u2018This is a real turning point.\u2019",
-      "image": "news-images/b604c32d1aaf9928747b5f5f.jpg",
-      "link": "https://www.marketwatch.com/story/plus-size-clothing-sales-are-falling-as-glp-1-use-grows-this-is-a-real-turning-point-841dbc74?mod=mw_rss_topstories",
-      "published": "2026-12-07T12:00:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "healthcare",
-      "headline": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-      "published": "2026-12-07T11:30:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/space-weapons-china-test-orbit.html",
-      "published": "2026-12-07T11:08:31Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Federal Reserve, Nvidia Pressure Wall Street Pre-Bell; Asia Off, Europe Flat",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/federal-nvidia-pressure-wall-street-110756298.html?.tsrc=rss",
-      "published": "2026-12-07T11:07:56Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Futures Mixed As Investors Brace For Fed Decision \u2014 MSFT, NVDA, ORCL, SOFI In Focus",
-      "image": null,
-      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-as-investors-brace-for-fed-decision-msft-nvda-orcl-sofi-in-focus/cN5WWWKR9MP?.tsrc=rss",
-      "published": "2026-12-07T10:51:17Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Jensen Huang\u2019s Senate performance was revealing \u2014 but not because of his answers",
-      "image": "news-images/603a9d5443548338eddfb4ef.jpg",
-      "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-      "published": "2026-12-07T10:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock market today: Nasdaq, S&P 500 futures slide, Dow wavers as chip stocks fall, bitcoin stabilizes",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html?.tsrc=rss",
-      "published": "2026-12-07T09:28:20Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Buckle Up! Here's How Many Federal Reserve Rate Hikes Are Forecast for 2027.",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/07/buckle-up-heres-how-many-federal-reserve-rate-hikes-are-forecast-for-2027/?.tsrc=rss",
-      "published": "2026-12-07T09:26:02Z",
       "sentiment": "neutral"
     },
     {
@@ -322,16 +322,16 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-07T14:10:40Z",
+  "newest_item_published": "2026-12-07T15:02:00Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 30,
       "fresh": 28,
       "label": "CNBC",
-      "newest": "2026-12-07T14:10:40Z",
+      "newest": "2026-12-07T14:51:53Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,16 +340,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-07T14:00:00Z",
+      "newest": "2026-12-07T15:02:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 9,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-07T12:45:30Z",
+      "newest": "2026-12-07T14:30:48Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-07T13:54:15Z",
+      "newest": "2026-12-07T14:56:31Z",
       "ok": true
     }
   }
