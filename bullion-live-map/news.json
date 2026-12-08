@@ -1,12 +1,68 @@
 {
-  "generated_at": "2026-12-08T16:12:04Z",
+  "generated_at": "2026-12-08T17:12:06Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "published": "2026-12-08T16:59:24Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "international",
       "headline": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
-      "published": "2026-12-08T16:09:45Z",
+      "published": "2026-12-08T16:58:06Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Amazon testing four-legged delivery robots in Austin",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+      "published": "2026-12-08T16:56:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+      "published": "2026-12-08T16:55:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Jim Cramer's advice on AMD shares \u2014 plus, J&J offers upbeat targets at investor day",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
+      "published": "2026-12-08T16:54:37Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "financials",
+      "headline": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+      "published": "2026-12-08T16:48:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "\u2018Take your 5%\u2019: Why the market may keep moving into bonds through the Fed's next rate hike",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
+      "published": "2026-12-08T16:27:27Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
+      "image": "news-images/fab6c680a2140349ce4f5b10.jpg",
+      "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+      "published": "2026-12-08T16:18:00Z",
       "sentiment": "neutral"
     },
     {
@@ -50,6 +106,14 @@
       "sentiment": "neutral"
     },
     {
+      "category": "other",
+      "headline": "DELL & 3 More Stocks With High Interest Coverage Ratios to Buy",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dell-3-more-stocks-high-155200906.html?.tsrc=rss",
+      "published": "2026-12-08T15:52:00Z",
+      "sentiment": "neutral"
+    },
+    {
       "category": "consumer",
       "headline": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
       "image": null,
@@ -58,12 +122,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "consumer",
-      "headline": "Amazon testing four-legged delivery robots in Austin",
+      "category": "other",
+      "headline": "The Stock Market's Feeble Rebound Is Already Fading",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-      "published": "2026-12-08T15:45:06Z",
-      "sentiment": "neutral"
+      "link": "https://finance.yahoo.com/m/ba83d85d-545e-3947-8237-6ed9e5ee0207/the-stock-market%27s-feeble.html?.tsrc=rss",
+      "published": "2026-12-08T15:47:20Z",
+      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -74,51 +138,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
-      "published": "2026-12-08T15:27:32Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "It feels like December 2018 in the stock market ahead of the Fed decision \u2014 and investors should be worried",
       "image": "news-images/606c5bececd0222144757540.jpg",
       "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
       "published": "2026-12-08T15:18:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "We're taking more profits in one of the market's biggest winners this year",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/08/were-taking-more-profits-in-one-of-the-markets-biggest-winners-this-year-.html",
-      "published": "2026-12-08T15:16:54Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-      "published": "2026-12-08T15:16:12Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
-      "image": null,
-      "link": "https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html",
-      "published": "2026-12-08T15:15:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
-      "published": "2026-12-08T15:12:30Z",
       "sentiment": "neutral"
     },
     {
@@ -163,14 +187,6 @@
     },
     {
       "category": "other",
-      "headline": "Stocks Stage Tentative Rebound",
-      "image": null,
-      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
-      "published": "2026-12-08T14:57:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
       "headline": "U.S. Productivity Surges as Small Business Optimism Slips",
       "image": null,
       "link": "https://finance.yahoo.com/economy/articles/u-productivity-surges-small-business-145600502.html?.tsrc=rss",
@@ -186,19 +202,19 @@
       "sentiment": "bearish"
     },
     {
-      "category": "healthcare",
-      "headline": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
-      "image": "news-images/e7317852c4aaef27a0a16b7a.jpg",
-      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "published": "2026-12-08T14:45:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "U.S. stock indexes rise at open as tech-sector selloff abates \u2014 live updates",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f2d38c47-8722-409f-b518-eb83e906b0ec&amp;mod=mw_rss_bulletins",
       "published": "2026-12-08T14:34:47Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Nasdaq Limps Higher After Selloff",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/ebd4c6d1-e345-3c73-8734-8ccc09feeff6/nasdaq-limps-higher-after.html?.tsrc=rss",
+      "published": "2026-12-08T14:33:14Z",
       "sentiment": "bearish"
     },
     {
@@ -247,22 +263,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-131623021.html?.tsrc=rss",
       "published": "2026-12-08T13:16:23Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: S&P 500, Nasdaq Futures Rise as AI Stocks Rebound After Two Days of Losses",
-      "image": null,
-      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12082026-12353945?.tsrc=rss",
-      "published": "2026-12-08T13:13:10Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Dow Jones Futures Rise After Nasdaq Nears Bearish Signal; Tesla, Nvidia, Anthropic, CrowdStrike Lead Big Losers",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-rise-after.html?.tsrc=rss",
-      "published": "2026-12-08T13:05:04Z",
       "sentiment": "neutral"
     },
     {
@@ -322,7 +322,7 @@
       "sentiment": "bearish"
     }
   ],
-  "newest_item_published": "2026-12-08T16:09:45Z",
+  "newest_item_published": "2026-12-08T16:59:24Z",
   "source_item_count": 70,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-08T16:09:45Z",
+      "newest": "2026-12-08T16:59:24Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-08T16:03:00Z",
+      "newest": "2026-12-08T16:18:00Z",
       "ok": true
     },
     "mw_bulletins": {
