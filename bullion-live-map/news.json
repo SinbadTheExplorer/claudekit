@@ -1,12 +1,44 @@
 {
-  "generated_at": "2026-12-08T19:12:05Z",
+  "generated_at": "2026-12-08T20:12:04Z",
   "headlines": [
     {
-      "category": "federal",
-      "headline": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+      "category": "tech",
+      "headline": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-      "published": "2026-12-08T19:01:06Z",
+      "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
+      "published": "2026-12-08T20:09:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "We're buying more shares of this chipmaker ahead of a key catalyst",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
+      "published": "2026-12-08T20:05:20Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow up 300 points in final hour, S&P 500 and Nasdaq climbing as Fed meets",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dc237a9d-61dd-4907-8282-72a453299f08&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-08T20:02:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Stock Market Today: Dow Up 300 Points, But Toll Brothers Slammed; JPMorgan Falls (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-up.html?.tsrc=rss",
+      "published": "2026-12-08T20:02:04Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+      "published": "2026-12-08T19:59:07Z",
       "sentiment": "neutral"
     },
     {
@@ -14,7 +46,87 @@
       "headline": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
       "image": "news-images/bf58234bddef0f3a642c5126.jpg",
       "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-      "published": "2026-12-08T18:58:00Z",
+      "published": "2026-12-08T19:56:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "White House communications director Steven Cheung to step down",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/steven-cheung-trump-white-house.html",
+      "published": "2026-12-08T19:52:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "published": "2026-12-08T19:52:12Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "NYC pied-\u00e0-terre tax: The biggest bills and taxpayers",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
+      "published": "2026-12-08T19:50:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Trump failed to stop rising trade deficits \u2014 but there\u2019s a big silver lining for the U.S. economy",
+      "image": "news-images/74b7b4cfc6c88165239b0deb.jpg",
+      "link": "https://www.marketwatch.com/story/trump-failed-to-stop-rising-trade-deficits-but-theres-a-big-silver-lining-for-the-u-s-economy-91b0938a?mod=mw_rss_topstories",
+      "published": "2026-12-08T19:43:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "published": "2026-12-08T19:42:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Amazon testing four-legged delivery robots in Austin",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+      "published": "2026-12-08T19:33:16Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/bond-investing-treasury-yields.html",
+      "published": "2026-12-08T19:31:25Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: Technology Helps Lift US Equity Indexes as Fed Kicks Off Policy Meeting, Nvidia's Quarterly Filing Deadline Approaches",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/technology-helps-lift-us-equity-191901740.html?.tsrc=rss",
+      "published": "2026-12-08T19:19:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Tired of AI whiplash? Buy these 4 \u2018chokepoint\u2019 stocks instead, according to one fund manager.",
+      "image": "news-images/1fc1c9aba294e4213987818e.jpg",
+      "link": "https://www.marketwatch.com/story/tired-of-ai-whiplash-buy-these-4-chokepoint-stocks-instead-according-to-one-fund-manager-49d48298?mod=mw_rss_topstories",
+      "published": "2026-12-08T19:12:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+      "published": "2026-12-08T19:01:06Z",
       "sentiment": "neutral"
     },
     {
@@ -26,43 +138,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "financials",
-      "headline": "Stock Market Today: Dow Gains Momentum, Anthropic Cuts Its Losses, But JPMorgan Slumps (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-gains.html?.tsrc=rss",
-      "published": "2026-12-08T18:47:37Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Anthropic restricts Claude AI models from being used to break cryptography",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "published": "2026-12-08T18:46:38Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "published": "2026-12-08T18:44:42Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
       "image": "news-images/4c954b47f7902cea09c344c5.jpg",
       "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
       "published": "2026-12-08T18:44:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "NYC pied-\u00e0-terre tax: The biggest bills and taxpayers",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
-      "published": "2026-12-08T18:33:07Z",
       "sentiment": "neutral"
     },
     {
@@ -130,14 +210,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-      "image": "news-images/78776d592b01decac0924794.jpg",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "published": "2026-12-08T17:46:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Update: US Equity Indexes March Higher as Fed Kicks Off Policy Meeting, Rumors Swirl Nvidia Could Delay Filing Second Time",
       "image": null,
@@ -162,14 +234,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Why the risks for a government shutdown this week are rising in Washington",
-      "image": "news-images/cd2c6f85cd475cacc820f8a3.jpg",
-      "link": "https://www.marketwatch.com/story/why-the-risks-for-a-government-shutdown-this-week-are-rising-in-washington-ba7a7864?mod=mw_rss_topstories",
-      "published": "2026-12-08T17:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
       "image": null,
@@ -183,46 +247,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
       "published": "2026-12-08T16:58:06Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Amazon testing four-legged delivery robots in Austin",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
-      "published": "2026-12-08T16:56:42Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
-      "published": "2026-12-08T16:55:04Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Jim Cramer's advice on AMD shares \u2014 plus, J&J offers upbeat targets at investor day",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-advice-on-amd-plus-jjs-upbeat-targets-at-investor-day.html",
-      "published": "2026-12-08T16:54:37Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "financials",
-      "headline": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-      "published": "2026-12-08T16:48:19Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "\u2018Take your 5%\u2019: Why the market may keep moving into bonds through the Fed's next rate hike",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/bonds-federal-reserve-kevin-warsh-rates.html",
-      "published": "2026-12-08T16:27:27Z",
       "sentiment": "neutral"
     },
     {
@@ -248,14 +272,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3870312d-9140-45db-821f-0c871480f369&amp;mod=mw_rss_bulletins",
       "published": "2026-12-08T15:03:52Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "U.S. Productivity Surges as Small Business Optimism Slips",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/articles/u-productivity-surges-small-business-145600502.html?.tsrc=rss",
-      "published": "2026-12-08T14:56:00Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -304,34 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d92c0160-89ef-4619-b49f-82fb2bdbe839&amp;mod=mw_rss_bulletins",
       "published": "2026-12-07T23:10:36Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Is the AI encryption scare just a blip for bitcoin, or something worse?",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=00aa9d8f-ef56-4a77-bb7d-c12bde752c06&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-07T22:14:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Micron is \u2018the canary in the AI coal mine,\u2019 raising the stakes for earnings",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2fcca101-a777-4681-a97e-87f1e51d4b35&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-07T21:34:22Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-08T19:05:00Z",
+  "newest_item_published": "2026-12-08T20:09:30Z",
   "source_item_count": 70,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 12,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-08T19:01:06Z",
+      "newest": "2026-12-08T20:09:30Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,16 +340,16 @@
       "fetched": 10,
       "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2026-12-08T19:05:00Z",
+      "newest": "2026-12-08T19:56:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 10,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-08T17:53:53Z",
+      "newest": "2026-12-08T20:02:30Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 20,
       "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-08T18:49:50Z",
+      "newest": "2026-12-08T20:02:04Z",
       "ok": true
     }
   }
