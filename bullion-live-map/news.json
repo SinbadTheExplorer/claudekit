@@ -1,13 +1,141 @@
 {
-  "generated_at": "2026-12-08T14:12:03Z",
+  "generated_at": "2026-12-08T15:12:04Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "published": "2026-12-08T15:07:35Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+      "published": "2026-12-08T15:03:57Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "An argument that tech stocks have become a \u2018screaming buy\u2019",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3870312d-9140-45db-821f-0c871480f369&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-08T15:03:52Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
+      "image": "news-images/78776d592b01decac0924794.jpg",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "published": "2026-12-08T15:01:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Watch out: That letter warning you\u2019re about to lose Medicare coverage may not be a scam",
+      "image": "news-images/c7bfbee1a455d6cc58ef6c4d.jpg",
+      "link": "https://www.marketwatch.com/story/watch-out-that-letter-warning-youre-about-to-lose-medicare-coverage-may-not-be-a-scam-ddfad3f0?mod=mw_rss_topstories",
+      "published": "2026-12-08T15:01:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "A growing share of retirees say they saved far too little \u2014 and rising costs are hitting hard",
+      "image": "news-images/7a79358e8dd1836de50e58d5.jpg",
+      "link": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
+      "published": "2026-12-08T15:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "I\u2019m 70, on Social Security and working some, but it isn\u2019t enough. What now?",
+      "image": "news-images/e2fee19e05ac4494a3169eec.jpg",
+      "link": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
+      "published": "2026-12-08T15:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why AT&T\u2019s stock is falling in the wake of new financial projections",
+      "image": "news-images/aa733b388a13a13c5f12169c.jpg",
+      "link": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
+      "published": "2026-12-08T14:59:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks Stage Tentative Rebound",
+      "image": null,
+      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
+      "published": "2026-12-08T14:57:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
+      "image": "news-images/5fad961aed50857d466e4b00.jpg",
+      "link": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
+      "published": "2026-12-08T14:53:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "healthcare",
+      "headline": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+      "image": "news-images/e7317852c4aaef27a0a16b7a.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "published": "2026-12-08T14:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Stock Market Today: Dow Rises As Fed Meeting Starts; Tesla Continues To Sell Off (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+      "published": "2026-12-08T14:43:37Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+      "published": "2026-12-08T14:40:10Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "U.S. stock indexes rise at open as tech-sector selloff abates \u2014 live updates",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f2d38c47-8722-409f-b518-eb83e906b0ec&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-08T14:34:47Z",
+      "sentiment": "bearish"
+    },
     {
       "category": "federal",
       "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-      "published": "2026-12-08T14:11:26Z",
+      "published": "2026-12-08T14:32:57Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
+      "published": "2026-12-08T14:24:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Chip Stocks Rebound",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141030673.html?.tsrc=rss",
+      "published": "2026-12-08T14:10:30Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -15,6 +143,14 @@
       "image": null,
       "link": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
       "published": "2026-12-08T14:08:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+      "published": "2026-12-08T14:00:01Z",
       "sentiment": "neutral"
     },
     {
@@ -31,14 +167,6 @@
       "image": "news-images/364397d86a43094532780c7f.jpg",
       "link": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories",
       "published": "2026-12-08T13:55:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Tech Futures Bounce Ahead Of Fed Meet; Tesla Extends Losses (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-tech.html?.tsrc=rss",
-      "published": "2026-12-08T13:54:01Z",
       "sentiment": "neutral"
     },
     {
@@ -74,43 +202,19 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Peterson: Why this could be the last boring Fed meeting",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-      "published": "2026-12-08T13:44:05Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nasdaq Futures Rise as AI Trade Steadies",
-      "image": null,
-      "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
-      "published": "2026-12-08T13:39:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-      "published": "2026-12-08T13:37:21Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/sp-500-on-pace-for-average-2026-return.html",
-      "published": "2026-12-08T13:35:52Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "The U.S. government has aggressively sought rare earths for AI and defense. It\u2019s reportedly now seeking copper.",
       "image": "news-images/8777b06b40d89a06ed8da405.jpg",
       "link": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
       "published": "2026-12-08T13:28:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market News for Dec 8, 2026",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-8-132700991.html?.tsrc=rss",
+      "published": "2026-12-08T13:27:00Z",
       "sentiment": "neutral"
     },
     {
@@ -130,28 +234,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "\u2018We live on a pension and Social Security\u2019: My wife and I are financially secure, but we\u2019re afraid to touch our nest egg. What\u2019s wrong with us?",
-      "image": "news-images/458c1669e0c80cf43fcbfbbb.jpg",
-      "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-      "published": "2026-12-08T13:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+      "category": "tech",
+      "headline": "Stock Market Today: S&P 500, Nasdaq Futures Rise as AI Stocks Rebound After Two Days of Losses",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html",
-      "published": "2026-12-08T13:12:17Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018McMansion\u2019 maker\u2019s surprise earnings miss signals even million-dollar home buyers are pulling back",
-      "image": "news-images/145d69d74d99ee238cf593ff.jpg",
-      "link": "https://www.marketwatch.com/story/mcmansion-makers-surprise-earnings-miss-signals-even-million-dollar-home-buyers-are-pulling-back-89609908?mod=mw_rss_topstories",
-      "published": "2026-12-08T13:06:00Z",
-      "sentiment": "bearish"
+      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12082026-12353945?.tsrc=rss",
+      "published": "2026-12-08T13:13:10Z",
+      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -159,46 +247,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/m/0e6c2df4-708f-335d-98a2-48117c99fe09/dow-jones-futures-rise-after.html?.tsrc=rss",
       "published": "2026-12-08T13:05:04Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "Why one CEO argues that this real estate sector is 'almost immune to the economic cycle'",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/ceo-says-this-real-estate-sector-is-almost-immune-to-economic-cycle.html",
-      "published": "2026-12-08T13:00:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "My adviser wants me to sell my mutual funds before year-end and start tax-loss harvesting. Is that wise?",
-      "image": "news-images/7664f974abffabc7a7c364d5.jpg",
-      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-      "published": "2026-12-08T13:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia\u2019s Jensen Huang will be back in the hot seat on Thursday \u2014 this time, in a classified setting",
-      "image": "news-images/cbb451adaa260f0e57423a4f.jpg",
-      "link": "https://www.marketwatch.com/story/nvidias-jensen-huang-will-be-back-in-the-hot-seat-on-thursday-this-time-in-a-classified-setting-edc853bd?mod=mw_rss_topstories",
-      "published": "2026-12-08T13:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "The U.S. just took a historic step toward greater energy security \u2014 but it\u2019s not enough to beat Russia and China",
-      "image": "news-images/d46fed3ca0941fbcf6e97f78.jpg",
-      "link": "https://www.marketwatch.com/story/the-u-s-just-took-a-historic-step-toward-greater-energy-security-but-its-not-enough-to-beat-russia-and-china-84b99673?mod=mw_rss_topstories",
-      "published": "2026-12-08T13:00:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "industrials",
-      "headline": "Elon Musk\u2019s Tesla-SpaceX merger is dead. A resurrection isn\u2019t off the table.",
-      "image": "news-images/e7693447761007663b6df86e.jpg",
-      "link": "https://www.marketwatch.com/story/elon-musks-tesla-spacex-merger-is-dead-a-resurrection-isnt-off-the-table-2a4a6726?mod=mw_rss_topstories",
-      "published": "2026-12-08T13:00:00Z",
       "sentiment": "neutral"
     },
     {
@@ -218,52 +266,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Tech stocks are a \u2018screaming buy\u2019 right now, says a top Morgan Stanley fund manager. Here\u2019s why.",
-      "image": "news-images/112db4c92610c711c3d61666.jpg",
-      "link": "https://www.marketwatch.com/story/tech-stocks-are-a-screaming-buy-right-now-says-a-top-morgan-stanley-fund-manager-heres-why-f8677d26?mod=mw_rss_topstories",
-      "published": "2026-12-08T12:52:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-      "published": "2026-12-08T12:33:16Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Stock Futures Rebound As Investors Eye Fed Meeting \u2014 NVDA, AVGO, MU, TSLA In Focus",
       "image": null,
       "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4?.tsrc=rss",
       "published": "2026-12-08T11:40:50Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Fed, Tech Outlooks Undergird Wall Street Pre-Bell; Asia, Europe Up",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/articles/fed-tech-outlooks-undergird-wall-113302004.html?.tsrc=rss",
-      "published": "2026-12-08T11:33:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "The Bond Market Appears to Be Foreshadowing the Bursting of the AI Bubble in 2027",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/08/the-bond-market-appears-to-be-foreshadowing-the-bursting-of-the-ai-bubble-in-2027/?.tsrc=rss",
-      "published": "2026-12-08T09:26:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures creep higher as chip stocks recover, Fed meeting looms",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html?.tsrc=rss",
-      "published": "2026-12-08T09:14:31Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b34992b6-1707-4fe0-989f-59678e2af9b8&amp;mod=mw_rss_bulletins",
       "published": "2026-12-07T21:05:59Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=33286239-4538-4e4b-b733-e8154b8a041d&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-07T19:28:10Z",
-      "sentiment": "bearish"
     }
   ],
-  "newest_item_published": "2026-12-08T14:11:26Z",
-  "source_item_count": 68,
+  "newest_item_published": "2026-12-08T15:07:35Z",
+  "source_item_count": 69,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-08T14:11:26Z",
+      "newest": "2026-12-08T15:07:35Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-08T13:55:00Z",
+      "newest": "2026-12-08T15:01:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 9,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-08T13:44:50Z",
+      "newest": "2026-12-08T15:03:52Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 18,
+      "fetched": 19,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-08T13:54:01Z",
+      "newest": "2026-12-08T14:57:00Z",
       "ok": true
     }
   }
