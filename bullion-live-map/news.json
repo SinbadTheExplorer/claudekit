@@ -1,12 +1,76 @@
 {
-  "generated_at": "2026-12-08T15:12:04Z",
+  "generated_at": "2026-12-08T16:12:04Z",
   "headlines": [
     {
-      "category": "tech",
-      "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+      "category": "international",
+      "headline": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-      "published": "2026-12-08T15:07:35Z",
+      "link": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
+      "published": "2026-12-08T16:09:45Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Today: Dow, S&P 500 Fall As Fed Meeting Starts; Anthropic Below Entry, A10 Jams (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow%2C-s%26p.html?.tsrc=rss",
+      "published": "2026-12-08T16:05:31Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Peterson: Why this could be the last boring Fed meeting",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
+      "published": "2026-12-08T16:05:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why AT&T\u2019s stock is falling in the wake of new financial projections",
+      "image": "news-images/aa733b388a13a13c5f12169c.jpg",
+      "link": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
+      "published": "2026-12-08T16:03:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Uncle Nearest whiskey founders charged in $250 million fraud",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
+      "published": "2026-12-08T16:02:36Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Buy and hold stocks for 10 years in the age of AI? OpenAI\u2019s Sam Altman says he\u2019d think twice.",
+      "image": "news-images/a332640b5c9b35078393adbc.jpg",
+      "link": "https://www.marketwatch.com/story/buy-and-hold-stocks-for-10-years-in-the-age-of-ai-openais-sam-altman-says-hed-think-twice-9353c968?mod=mw_rss_topstories",
+      "published": "2026-12-08T15:54:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
+      "published": "2026-12-08T15:48:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Amazon testing four-legged delivery robots in Austin",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+      "published": "2026-12-08T15:45:06Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "\u2018AI is veering off course,\u2019 Microsoft executive says. Why this warning is different.",
+      "image": "news-images/20fb38ea143bfaf17143ba76.jpg",
+      "link": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
+      "published": "2026-12-08T15:37:00Z",
       "sentiment": "neutral"
     },
     {
@@ -14,8 +78,48 @@
       "headline": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
-      "published": "2026-12-08T15:03:57Z",
+      "published": "2026-12-08T15:27:32Z",
       "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "It feels like December 2018 in the stock market ahead of the Fed decision \u2014 and investors should be worried",
+      "image": "news-images/606c5bececd0222144757540.jpg",
+      "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
+      "published": "2026-12-08T15:18:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "We're taking more profits in one of the market's biggest winners this year",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/08/were-taking-more-profits-in-one-of-the-markets-biggest-winners-this-year-.html",
+      "published": "2026-12-08T15:16:54Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+      "published": "2026-12-08T15:16:12Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html",
+      "published": "2026-12-08T15:15:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+      "published": "2026-12-08T15:12:30Z",
+      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -51,7 +155,7 @@
     },
     {
       "category": "federal",
-      "headline": "I\u2019m 70, on Social Security and working some, but it isn\u2019t enough. What now?",
+      "headline": "I\u2019m 70, on Social Security and working, but it isn\u2019t enough. What now?",
       "image": "news-images/e2fee19e05ac4494a3169eec.jpg",
       "link": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
       "published": "2026-12-08T15:00:00Z",
@@ -59,18 +163,18 @@
     },
     {
       "category": "other",
-      "headline": "Why AT&T\u2019s stock is falling in the wake of new financial projections",
-      "image": "news-images/aa733b388a13a13c5f12169c.jpg",
-      "link": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
-      "published": "2026-12-08T14:59:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
       "headline": "Stocks Stage Tentative Rebound",
       "image": null,
       "link": "https://www.wsj.com/finance/stocks/nasdaq-futures-rise-as-ai-trade-steadies-9c00a546?.tsrc=rss",
       "published": "2026-12-08T14:57:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "U.S. Productivity Surges as Small Business Optimism Slips",
+      "image": null,
+      "link": "https://finance.yahoo.com/economy/articles/u-productivity-surges-small-business-145600502.html?.tsrc=rss",
+      "published": "2026-12-08T14:56:00Z",
       "sentiment": "bullish"
     },
     {
@@ -90,22 +194,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "industrials",
-      "headline": "Stock Market Today: Dow Rises As Fed Meeting Starts; Tesla Continues To Sell Off (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-rises.html?.tsrc=rss",
-      "published": "2026-12-08T14:43:37Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
-      "published": "2026-12-08T14:40:10Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "U.S. stock indexes rise at open as tech-sector selloff abates \u2014 live updates",
       "image": null,
@@ -114,19 +202,11 @@
       "sentiment": "bearish"
     },
     {
-      "category": "federal",
-      "headline": "Fed survey: After a December hike, inflation worries point to another one by spring",
+      "category": "other",
+      "headline": "A Busy Pre-Market: Productivity, Trade Deficit, Small-Biz & More",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/fed-survey-rate-hikes-inflation.html",
-      "published": "2026-12-08T14:32:57Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/us-navy-iran-war-death-toll-suicide-.html",
-      "published": "2026-12-08T14:24:05Z",
+      "link": "https://finance.yahoo.com/economy/articles/busy-pre-market-productivity-trade-142900031.html?.tsrc=rss",
+      "published": "2026-12-08T14:29:00Z",
       "sentiment": "neutral"
     },
     {
@@ -138,59 +218,11 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/08/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-      "published": "2026-12-08T14:08:42Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/amazon-kai-cenat-creator-deal.html",
-      "published": "2026-12-08T14:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "KKR's Eric Mogelof: The Blue Wave won't stop the rising tide of alts",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/kkrs-eric-mogelof-the-blue-wave-wont-stop-the-rising-tide-of-alts.html",
-      "published": "2026-12-08T14:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "IBM\u2019s stock is sitting in the sweet spot of Washington\u2019s cybersecurity overhaul, analysts say",
-      "image": "news-images/364397d86a43094532780c7f.jpg",
-      "link": "https://www.marketwatch.com/story/ibms-stock-is-sitting-in-the-sweet-spot-of-washingtons-cybersecurity-overhaul-analysts-say-a604b9c8?mod=mw_rss_topstories",
-      "published": "2026-12-08T13:55:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Congress eyes first farm bill passage since 2018",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/farm-bill-congress-groceries-ethanol.html",
-      "published": "2026-12-08T13:51:48Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Update: US Equity Futures Rise Pre-Bell as AI Stocks Bounce Back",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-135015827.html?.tsrc=rss",
       "published": "2026-12-08T13:50:15Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
-      "published": "2026-12-08T13:47:26Z",
       "sentiment": "neutral"
     },
     {
@@ -202,28 +234,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "The U.S. government has aggressively sought rare earths for AI and defense. It\u2019s reportedly now seeking copper.",
-      "image": "news-images/8777b06b40d89a06ed8da405.jpg",
-      "link": "https://www.marketwatch.com/story/the-u-s-government-has-aggressively-sought-rare-earths-for-ai-and-defense-its-reportedly-now-seeking-copper-199dd80f?mod=mw_rss_topstories",
-      "published": "2026-12-08T13:28:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Stock Market News for Dec 8, 2026",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-8-132700991.html?.tsrc=rss",
       "published": "2026-12-08T13:27:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia\u2019s stock is \u2018a political target,\u2019 claims analyst \u2014 and it\u2019s given back nearly all the gains since Huang\u2019s return",
-      "image": "news-images/7bc7022c1b4289b1b0c8edfa.jpg",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-is-a-political-target-claims-analyst-and-its-given-back-nearly-all-the-gains-since-huangs-return-bf5dd41f?mod=mw_rss_topstories",
-      "published": "2026-12-08T13:19:00Z",
-      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -251,27 +267,11 @@
     },
     {
       "category": "other",
-      "headline": "Stock Futures Rise as Traders Await Fed Rate Decision",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-traders-await-125614133.html?.tsrc=rss",
-      "published": "2026-12-08T12:56:14Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Economic calendar: Trade-balance data due as Fed interest-rate setters gather",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a3836cca-9adf-4082-ba96-18b3fbaa2499&amp;mod=mw_rss_bulletins",
       "published": "2026-12-08T12:52:51Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Futures Rebound As Investors Eye Fed Meeting \u2014 NVDA, AVGO, MU, TSLA In Focus",
-      "image": null,
-      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rebound-as-investors-eye-fed-meeting-nvda-avgo-mu-tsla-in-focus/cN50VvZR9H4?.tsrc=rss",
-      "published": "2026-12-08T11:40:50Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -322,8 +322,8 @@
       "sentiment": "bearish"
     }
   ],
-  "newest_item_published": "2026-12-08T15:07:35Z",
-  "source_item_count": 69,
+  "newest_item_published": "2026-12-08T16:09:45Z",
+  "source_item_count": 70,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-08T15:07:35Z",
+      "newest": "2026-12-08T16:09:45Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-08T15:01:00Z",
+      "newest": "2026-12-08T16:03:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -355,10 +355,10 @@
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 19,
-      "fresh": 18,
+      "fetched": 20,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-08T14:57:00Z",
+      "newest": "2026-12-08T16:05:31Z",
       "ok": true
     }
   }
