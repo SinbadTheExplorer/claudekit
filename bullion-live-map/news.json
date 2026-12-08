@@ -1,20 +1,76 @@
 {
-  "generated_at": "2026-12-08T20:12:04Z",
+  "generated_at": "2026-12-08T21:12:04Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Dow closes 300 points higher, S&P 500 and Nasdaq rise as Fed meeting kicks off",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a0a90fc7-f2c9-46b3-985e-1d71e1207c42&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-08T21:04:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks Break Three-Day Losing Streak as Traders Shift Focus to Fed Rate Decision",
+      "image": null,
+      "link": "https://www.ibtimes.com/stocks-rebound-fed-rate-hike-nvidia-chip-probe-3810662?.tsrc=rss",
+      "published": "2026-12-08T21:02:34Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Rise Late Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-210228926.html?.tsrc=rss",
+      "published": "2026-12-08T21:02:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Rise as Technology Gains Ahead of Nvidia's Quarterly Filing Deadline",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-technology-205332548.html?.tsrc=rss",
+      "published": "2026-12-08T20:53:32Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "How to stop money anxiety from ruining your holidays \u2014 without ignoring your finances",
+      "image": "news-images/2392adc906b6dc6147d9d0dd.jpg",
+      "link": "https://www.marketwatch.com/story/how-to-stop-money-anxiety-from-ruining-your-holidays-without-ignoring-your-finances-b76bae95?mod=mw_rss_topstories",
+      "published": "2026-12-08T20:40:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "A fresh batch of SpaceX shares is about to hit the market after the close",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d6af28f7-0ccf-4a04-9bf0-005248cb53bb&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-08T20:38:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+      "published": "2026-12-08T20:29:54Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Why we're raising our J&J price target \u2014 plus, Boeing's latest deliveries",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/08/were-raising-our-jj-price-target-plus-boeing-deliveries.html",
+      "published": "2026-12-08T20:26:50Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
       "published": "2026-12-08T20:09:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "We're buying more shares of this chipmaker ahead of a key catalyst",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/08/were-buying-more-shares-of-this-chip-stock-ahead-of-a-key-catalyst-.html",
-      "published": "2026-12-08T20:05:20Z",
       "sentiment": "neutral"
     },
     {
@@ -32,6 +88,14 @@
       "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-up.html?.tsrc=rss",
       "published": "2026-12-08T20:02:04Z",
       "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Young people are \u2018hobbymaxxing.\u2019 Financial planners share how much to spend on a new hobby",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
+      "published": "2026-12-08T20:00:01Z",
+      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -122,14 +186,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Congressional Republicans race to pass stock trading ban before Democrats take power",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
-      "published": "2026-12-08T19:01:06Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "energy",
       "headline": "Sector Update: Energy Stocks Rise Tuesday Afternoon",
       "image": null,
@@ -194,14 +250,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "A new batch of SpaceX shares will soon hit the market. Here\u2019s what to know about the next lockup expiration.",
-      "image": "news-images/9d204657e924071c635ab48e.jpg",
-      "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-      "published": "2026-12-08T17:56:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "DOJ charges Chinese executive working for Megaspeed of diverting Nvidia chips",
       "image": null,
@@ -232,38 +280,6 @@
       "link": "https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-midday-dec-8-tesla-extends-10-rout-as-nasdaq-struggles-ahead-of-fed-decision/?.tsrc=rss",
       "published": "2026-12-08T17:30:12Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-      "published": "2026-12-08T17:13:26Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/bessent-iran-depression-economy-war.html",
-      "published": "2026-12-08T16:58:06Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "DELL & 3 More Stocks With High Interest Coverage Ratios to Buy",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dell-3-more-stocks-high-155200906.html?.tsrc=rss",
-      "published": "2026-12-08T15:52:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The Stock Market's Feeble Rebound Is Already Fading",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/ba83d85d-545e-3947-8237-6ed9e5ee0207/the-stock-market%27s-feeble.html?.tsrc=rss",
-      "published": "2026-12-08T15:47:20Z",
-      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -304,34 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=da2b2fe1-6e5f-4c87-a701-8376568bc81f&amp;mod=mw_rss_bulletins",
       "published": "2026-12-08T00:29:50Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "Watch out: Why this scary letter from Medicare may not be a scam",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3de7bb1-619e-458b-9825-5503c27f2e3a&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-07T23:11:31Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d92c0160-89ef-4619-b49f-82fb2bdbe839&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-07T23:10:36Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-08T20:09:30Z",
+  "newest_item_published": "2026-12-08T21:04:43Z",
   "source_item_count": 70,
   "sources": {
     "cnbc": {
-      "contributed": 12,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-08T20:09:30Z",
+      "newest": "2026-12-08T20:29:54Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2026-12-08T19:56:00Z",
+      "newest": "2026-12-08T20:40:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-08T20:02:30Z",
+      "newest": "2026-12-08T21:04:43Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 20,
       "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-08T20:02:04Z",
+      "newest": "2026-12-08T21:02:34Z",
       "ok": true
     }
   }
