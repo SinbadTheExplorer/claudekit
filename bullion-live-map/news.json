@@ -1,6 +1,110 @@
 {
-  "generated_at": "2026-12-08T18:12:08Z",
+  "generated_at": "2026-12-08T19:12:05Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/gop-stock-trading-ban-democrats.html",
+      "published": "2026-12-08T19:01:06Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "image": "news-images/bf58234bddef0f3a642c5126.jpg",
+      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+      "published": "2026-12-08T18:58:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Rise Tuesday Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-tuesday-184950952.html?.tsrc=rss",
+      "published": "2026-12-08T18:49:50Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Stock Market Today: Dow Gains Momentum, Anthropic Cuts Its Losses, But JPMorgan Slumps (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-gains.html?.tsrc=rss",
+      "published": "2026-12-08T18:47:37Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+      "published": "2026-12-08T18:46:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "published": "2026-12-08T18:44:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
+      "image": "news-images/4c954b47f7902cea09c344c5.jpg",
+      "link": "https://www.marketwatch.com/story/fed-likely-to-forge-ahead-with-rate-hikes-despite-warnings-from-wall-street-b21eb808?mod=mw_rss_topstories",
+      "published": "2026-12-08T18:44:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "NYC pied-\u00e0-terre tax: The biggest bills and taxpayers",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/08/nyc-pied-terre-tax-the-biggest-bills-and-taxpayers.html",
+      "published": "2026-12-08T18:33:07Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Update: Equities Drift Higher Intraday as Fed Kicks Off Policy Meeting",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-drift-higher-intraday-fed-183257550.html?.tsrc=rss",
+      "published": "2026-12-08T18:32:57Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "The right \u2014 and wrong \u2014 reasons to buy value stocks in 2027",
+      "image": "news-images/8f5c08e6da0dfca083a7f247.jpg",
+      "link": "https://www.marketwatch.com/story/the-right-and-wrong-reasons-to-buy-value-stocks-in-2027-bef14cc0?mod=mw_rss_topstories",
+      "published": "2026-12-08T18:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "image": "news-images/15b8054fc36953a60001e978.jpg",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "published": "2026-12-08T18:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "This alternative S&P 500 approach has beaten the market as the tech sector has struggled",
+      "image": "news-images/f61b6cb9da6c2e41a10b9825.jpg",
+      "link": "https://www.marketwatch.com/story/this-alternative-s-p-500-approach-has-beaten-the-market-as-the-tech-sector-has-struggled-1d937055?mod=mw_rss_topstories",
+      "published": "2026-12-08T18:29:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Dow Jones Networking Giant Cisco Systems, CrowdStrike Near Buy Points",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/491cf18b-ffd7-34b1-b93e-234819b35bf8/dow-jones-networking-giant.html?.tsrc=rss",
+      "published": "2026-12-08T18:26:23Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "healthcare",
       "headline": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
@@ -23,14 +127,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce351f8e-7e56-4992-bb05-7d599d597ae2&amp;mod=mw_rss_bulletins",
       "published": "2026-12-08T17:53:53Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "DOJ charges Chinese executive working on Megaspeed\u2019s behalf of diverting Nvidia chips, with two others also accused",
-      "image": "news-images/bf58234bddef0f3a642c5126.jpg",
-      "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-      "published": "2026-12-08T17:48:00Z",
       "sentiment": "neutral"
     },
     {
@@ -75,43 +171,11 @@
     },
     {
       "category": "tech",
-      "headline": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-      "published": "2026-12-08T17:20:05Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Charter\u2019s stock is leading S&P 500 gainers, and Comcast\u2019s isn\u2019t far behind. Here\u2019s why.",
-      "image": "news-images/e4a01299c922a481664e731a.jpg",
-      "link": "https://www.marketwatch.com/story/charters-stock-is-leading-s-p-500-gainers-and-comcasts-isnt-far-behind-heres-why-0fd40629?mod=mw_rss_topstories",
-      "published": "2026-12-08T17:19:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
       "headline": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
       "published": "2026-12-08T17:13:26Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-      "image": "news-images/01b430a387d9291fb5024c63.jpg",
-      "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
-      "published": "2026-12-08T17:11:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today: Dow Edges Higher, Anthropic Slips Below Entry; Ulta Rebounds (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-edges.html?.tsrc=rss",
-      "published": "2026-12-08T17:05:50Z",
-      "sentiment": "bullish"
     },
     {
       "category": "international",
@@ -163,46 +227,6 @@
     },
     {
       "category": "other",
-      "headline": "Micron is gearing up for a historic stock-buyback push, \u2018but nobody believes it,\u2019 analyst says",
-      "image": "news-images/fab6c680a2140349ce4f5b10.jpg",
-      "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-      "published": "2026-12-08T16:18:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Peterson: Why this could be the last boring Fed meeting",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/kevin-warsh-fed-transcripts-debate.html",
-      "published": "2026-12-08T16:05:05Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why AT&T\u2019s stock is falling in the wake of new financial projections",
-      "image": "news-images/aa733b388a13a13c5f12169c.jpg",
-      "link": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
-      "published": "2026-12-08T16:03:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Uncle Nearest whiskey founders charged in $250 million fraud",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-      "published": "2026-12-08T16:02:36Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Buy and hold stocks for 10 years in the age of AI? OpenAI\u2019s Sam Altman says he\u2019d think twice.",
-      "image": "news-images/a332640b5c9b35078393adbc.jpg",
-      "link": "https://www.marketwatch.com/story/buy-and-hold-stocks-for-10-years-in-the-age-of-ai-openais-sam-altman-says-hed-think-twice-9353c968?mod=mw_rss_topstories",
-      "published": "2026-12-08T15:54:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "DELL & 3 More Stocks With High Interest Coverage Ratios to Buy",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/dell-3-more-stocks-high-155200906.html?.tsrc=rss",
@@ -240,30 +264,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f2d38c47-8722-409f-b518-eb83e906b0ec&amp;mod=mw_rss_bulletins",
       "published": "2026-12-08T14:34:47Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Nasdaq Limps Higher After Selloff",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/ebd4c6d1-e345-3c73-8734-8ccc09feeff6/nasdaq-limps-higher-after.html?.tsrc=rss",
-      "published": "2026-12-08T14:33:14Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "A Busy Pre-Market: Productivity, Trade Deficit, Small-Biz & More",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/articles/busy-pre-market-productivity-trade-142900031.html?.tsrc=rss",
-      "published": "2026-12-08T14:29:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Chip Stocks Rebound",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141030673.html?.tsrc=rss",
-      "published": "2026-12-08T14:10:30Z",
-      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -322,25 +322,25 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-08T18:00:00Z",
+  "newest_item_published": "2026-12-08T19:05:00Z",
   "source_item_count": 70,
   "sources": {
     "cnbc": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-08T17:20:05Z",
+      "newest": "2026-12-08T19:01:06Z",
       "ok": true
     },
     "marketwatch": {
-      "contributed": 10,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
-      "fresh": 10,
+      "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2026-12-08T18:00:00Z",
+      "newest": "2026-12-08T19:05:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -358,7 +358,7 @@
       "fetched": 20,
       "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-08T17:43:45Z",
+      "newest": "2026-12-08T18:49:50Z",
       "ok": true
     }
   }
