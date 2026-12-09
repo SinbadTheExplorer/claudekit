@@ -1,6 +1,70 @@
 {
-  "generated_at": "2026-12-09T13:12:05Z",
+  "generated_at": "2026-12-09T14:12:07Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-dips.html?.tsrc=rss",
+      "published": "2026-12-09T14:01:46Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "The AI industry\u2019s era of \u2018tremendous self-policing\u2019 is over",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
+      "published": "2026-12-09T13:53:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/09/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "published": "2026-12-09T13:49:41Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+      "image": "news-images/f7d2fd08371a1d52de2eceec.jpg",
+      "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+      "published": "2026-12-09T13:44:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+      "published": "2026-12-09T13:41:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "This biotech\u2019s stock is rallying as rival delays clinical-trial results for liver-disease drug",
+      "image": "news-images/dd0ecf714a9b6064eaa9b5c8.jpg",
+      "link": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
+      "published": "2026-12-09T13:27:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/israel-eisenkot-government-policy.html",
+      "published": "2026-12-09T13:26:27Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "'Machine-speed\u2019 defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
+      "published": "2026-12-09T13:25:39Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Why this investment could be a 'safe harbor'",
@@ -18,12 +82,12 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+      "category": "federal",
+      "headline": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-      "published": "2026-12-09T13:00:01Z",
-      "sentiment": "neutral"
+      "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
+      "published": "2026-12-09T13:09:13Z",
+      "sentiment": "bearish"
     },
     {
       "category": "tech",
@@ -32,14 +96,6 @@
       "link": "https://www.marketwatch.com/story/washington-needs-to-restrict-imports-of-chinese-tech-products-to-help-american-companies-succeed-dfb6f384?mod=mw_rss_topstories",
       "published": "2026-12-09T13:00:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-      "published": "2026-12-09T12:58:59Z",
-      "sentiment": "bearish"
     },
     {
       "category": "tech",
@@ -130,30 +186,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-      "published": "2026-12-09T12:26:13Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
-      "published": "2026-12-09T12:23:48Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Options traders see historic earnings move for this Nvidia-linked giant",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
-      "published": "2026-12-09T12:21:29Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
       "image": "news-images/78776d592b01decac0924794.jpg",
@@ -163,18 +195,10 @@
     },
     {
       "category": "tech",
-      "headline": "The AI industry\u2019s era of \u2018tremendous self-policing\u2019 is over",
+      "headline": "Nvidia\u2019s delayed 10-Q is due today. Here\u2019s what\u2019s at stake.",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html",
-      "published": "2026-12-09T12:00:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
-      "published": "2026-12-09T12:00:02Z",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5b9b06c2-2f3a-4fb9-a956-4842a35bb9be&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-09T11:52:03Z",
       "sentiment": "neutral"
     },
     {
@@ -202,27 +226,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Nvidia\u2019s delayed 10-Q is due today. Here\u2019s what\u2019s at stake.",
-      "image": "news-images/19c97cf85152bc8389977674.jpg",
-      "link": "https://www.marketwatch.com/story/nvidias-delayed-10-q-is-due-today-heres-whats-at-stake-25bea323?mod=mw_rss_topstories",
-      "published": "2026-12-09T11:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
       "image": null,
       "link": "https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
       "published": "2026-12-09T10:17:54Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I\u2019m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-      "image": "news-images/04176c6fba99636f30c199ff.jpg",
-      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-      "published": "2026-12-09T10:15:00Z",
       "sentiment": "neutral"
     },
     {
@@ -247,14 +255,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/world-indices/articles/london-ftse-100-edges-near-085624215.html?.tsrc=rss",
       "published": "2026-12-09T08:56:24Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The Stock Market Is Doing Something For Only the 2nd Time in Over 150 Years, and History Is Clear on What Comes Next",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/09/the-stock-market-is-doing-something-for-only-the-2nd-time-in-over-150-years-and-history-is-clear-on-what-comes-next/?.tsrc=rss",
-      "published": "2026-12-09T08:20:02Z",
       "sentiment": "neutral"
     },
     {
@@ -322,16 +322,16 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-09T13:11:06Z",
+  "newest_item_published": "2026-12-09T14:01:46Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-09T13:11:06Z",
+      "newest": "2026-12-09T13:53:08Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,11 +340,11 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-09T13:00:00Z",
+      "newest": "2026-12-09T13:44:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 9,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
       "fresh": 10,
@@ -358,7 +358,7 @@
       "fetched": 19,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-09T12:58:59Z",
+      "newest": "2026-12-09T14:01:46Z",
       "ok": true
     }
   }
