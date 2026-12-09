@@ -1,12 +1,108 @@
 {
-  "generated_at": "2026-12-09T19:12:19Z",
+  "generated_at": "2026-12-09T20:12:07Z",
   "headlines": [
     {
-      "category": "other",
-      "headline": "Costco has it mojo back. These two metrics will be key to the stock's next move",
+      "category": "consumer",
+      "headline": "The Fed comes out more hawkish \u2014 plus, we're making 2 price target hikes",
       "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/09/these-two-metrics-will-be-key-to-the-costcos-next-move.html",
-      "published": "2026-12-09T19:06:18Z",
+      "link": "https://www.cnbc.com/investingclub/2026/12/09/the-fed-comes-out-more-hawkish-plus-were-making-2-price-target-hikes.html",
+      "published": "2026-12-09T20:11:45Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+      "published": "2026-12-09T20:10:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+      "published": "2026-12-09T20:09:01Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "federal",
+      "headline": "Stocks off lows in final hour, Treasury yields fall after Fed hikes rates \u2014 live",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c20c4e45-393b-4170-8e87-1d13535cfd9d&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-09T20:04:27Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/openai-chatgpt-violence-safeguards.html",
+      "published": "2026-12-09T20:04:11Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia prioritized growth over governance. Now it's paying the price",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+      "published": "2026-12-09T19:51:39Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
+      "published": "2026-12-09T19:41:29Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "published": "2026-12-09T19:38:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Planning to pay off debt and save more in 2027? What more Fed rate hikes mean for your financial resolutions.",
+      "image": "news-images/0284f7b6f3e191cd2b73bd6a.jpg",
+      "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+      "published": "2026-12-09T19:37:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+      "published": "2026-12-09T19:33:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Watch live: Warsh speaks after Fed lifts rates, pencils two more hikes to come",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9a357e61-db1c-45bf-bf85-47e8e81ec3cd&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-09T19:32:59Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "The Fed Signaled Two More Rate Hikes Next Year After the Latest Increase. Stocks Are Falling.",
+      "image": null,
+      "link": "https://www.ibtimes.com/fed-raises-rates-signals-two-more-hikes-next-year-3810708?.tsrc=rss",
+      "published": "2026-12-09T19:27:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Today: Nasdaq Skids After Fed Hikes Rates; Cisco Extending Win Streak (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "published": "2026-12-09T19:18:27Z",
       "sentiment": "neutral"
     },
     {
@@ -34,14 +130,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "financials",
-      "headline": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
-      "published": "2026-12-09T19:01:25Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Update: US Equity Indexes Decline as Investors Await Fed's Policy Projections, Nvidia's Regulatory Filing on Quarterly Results",
       "image": null,
@@ -58,52 +146,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "House advances government shutdown patch, as Senate mulls dueling proposal",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
-      "published": "2026-12-09T18:46:56Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/palo-alto-post-quantum-cryptography.html",
-      "published": "2026-12-09T18:46:44Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "financials",
       "headline": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn\u2019t caught on to yet",
       "image": "news-images/37896f27ce53e1898ef8968d.jpg",
       "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
       "published": "2026-12-09T18:46:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today: Nasdaq Skids Ahead Of Warsh Comments; Cisco Extending Win Streak (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "published": "2026-12-09T18:43:33Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-      "published": "2026-12-09T18:34:12Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "industrials",
-      "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "published": "2026-12-09T18:31:49Z",
-      "sentiment": "bullish"
     },
     {
       "category": "financials",
@@ -115,26 +163,10 @@
     },
     {
       "category": "other",
-      "headline": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
-      "published": "2026-12-09T18:22:10Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "This \u2018mega backdoor\u2019 Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
       "image": "news-images/8b221dfc123534c23b7bb135.jpg",
       "link": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
       "published": "2026-12-09T18:21:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Some students still can\u2019t apply for college financial aid after a cybersecurity incident",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
-      "published": "2026-12-09T18:09:22Z",
       "sentiment": "neutral"
     },
     {
@@ -191,14 +223,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=54ea8280-7cd4-4f00-9a62-5f5e8b74d991&amp;mod=mw_rss_bulletins",
       "published": "2026-12-09T17:34:47Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Planning to pay off debt and save more in 2027? Why Wednesday\u2019s Fed decision is critical for your financial resolutions.",
-      "image": "news-images/0284f7b6f3e191cd2b73bd6a.jpg",
-      "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
-      "published": "2026-12-09T17:24:00Z",
       "sentiment": "neutral"
     },
     {
@@ -267,14 +291,6 @@
     },
     {
       "category": "other",
-      "headline": "The Stock Market Has More Than the Fed to Worry About",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/43331f2e-3553-372f-9829-f75bff41fbe8/the-stock-market-has-more.html?.tsrc=rss",
-      "published": "2026-12-09T14:31:14Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Dow opens lower, S&P 500 and Nasdaq\u2019s brief bounce at risk ahead of Fed decision",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3b14ed2-c200-41f7-81ac-468a181b2940&amp;mod=mw_rss_bulletins",
@@ -304,26 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=42bd52b7-af77-467b-81ea-84fbed8c5829&amp;mod=mw_rss_bulletins",
       "published": "2026-12-09T00:30:11Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Has inflation peaked? This bond giant says yes.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d3731110-f2ba-475d-9221-edd9ed6b77ee&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-08T23:47:45Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "Tesla\u2019s stock could fall another 26% after failed SpaceX merger, analyst says",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=647f7b12-f049-4a7b-a38a-7783db8b08aa&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-08T23:18:50Z",
-      "sentiment": "bearish"
     }
   ],
-  "newest_item_published": "2026-12-09T19:06:18Z",
-  "source_item_count": 69,
+  "newest_item_published": "2026-12-09T20:11:45Z",
+  "source_item_count": 66,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-09T19:06:18Z",
+      "newest": "2026-12-09T20:11:45Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-09T18:46:00Z",
+      "newest": "2026-12-09T19:37:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-09T19:02:24Z",
+      "newest": "2026-12-09T20:04:27Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 19,
-      "fresh": 17,
+      "fetched": 16,
+      "fresh": 15,
       "label": "Yahoo Finance",
-      "newest": "2026-12-09T18:53:36Z",
+      "newest": "2026-12-09T19:27:00Z",
       "ok": true
     }
   }
