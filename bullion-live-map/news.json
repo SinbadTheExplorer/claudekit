@@ -1,6 +1,142 @@
 {
-  "generated_at": "2026-12-09T20:12:07Z",
+  "generated_at": "2026-12-09T21:12:05Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+      "image": "news-images/f7d2fd08371a1d52de2eceec.jpg",
+      "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+      "published": "2026-12-09T21:06:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow, S&P 500 end flat, Nasdaq ekes out gain as stocks stage last-minute comeback",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=82422a79-97b8-40b9-b942-29119efcbf88&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-09T21:04:35Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "financials",
+      "headline": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn\u2019t caught on to yet",
+      "image": "news-images/37896f27ce53e1898ef8968d.jpg",
+      "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
+      "published": "2026-12-09T21:03:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+      "published": "2026-12-09T21:02:07Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
+      "image": "news-images/0f473edc750679b900a4ff61.jpg",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "published": "2026-12-09T21:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "image": "news-images/15b8054fc36953a60001e978.jpg",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "published": "2026-12-09T21:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Softer Late Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-softer-afternoon-205842890.html?.tsrc=rss",
+      "published": "2026-12-09T20:58:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Drop as Fed Guides to Policy Tightening Next Year, Investors Await Nvidia's Regulatory Filing",
+      "image": null,
+      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-drop-fed-205610573.html?.tsrc=rss",
+      "published": "2026-12-09T20:56:10Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "COVID cases are spiking as a new \u2018perijove\u2019 variant looks \u2018primed to infect more people\u2019",
+      "image": "news-images/48eb35f9b516636142f700ce.jpg",
+      "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
+      "published": "2026-12-09T20:55:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Microsoft\u2019s stock is having its worst day since February. Here\u2019s why.",
+      "image": "news-images/831c9f9a7ad54777b7fb24b3.jpg",
+      "link": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories",
+      "published": "2026-12-09T20:53:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "How Lowe's plans to gain more market share in a slow housing market",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/lowes-market-share-home-improvement.html",
+      "published": "2026-12-09T20:48:20Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Micron\u2019s stock is bouncing back from a bruising selloff",
+      "image": "news-images/2b3d797c0640c42c466d2302.jpg",
+      "link": "https://www.marketwatch.com/story/microns-stock-is-bouncing-back-from-a-bruising-selloff-3a6e5089?mod=mw_rss_topstories",
+      "published": "2026-12-09T20:33:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "I\u2019m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "image": "news-images/8921d48254da7eb239293f35.jpg",
+      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+      "published": "2026-12-09T20:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/options-action-live-trading-fed-nvidia-10-q-broadcom-earnings.html",
+      "published": "2026-12-09T20:29:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
+      "published": "2026-12-09T20:26:38Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Nasdaq Slumps On Hawkish Warsh Comments; These Software Stocks Tumble (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "published": "2026-12-09T20:20:05Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+      "published": "2026-12-09T20:15:16Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "consumer",
       "headline": "The Fed comes out more hawkish \u2014 plus, we're making 2 price target hikes",
@@ -18,12 +154,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "energy",
-      "headline": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+      "category": "other",
+      "headline": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/venezuela-oil-machado-rubio-trump-nabep.html",
-      "published": "2026-12-09T20:09:01Z",
-      "sentiment": "bullish"
+      "link": "https://www.cnbc.com/2026/12/09/trump-tariffs-canada-tourism-congress.html",
+      "published": "2026-12-09T20:08:08Z",
+      "sentiment": "neutral"
     },
     {
       "category": "federal",
@@ -50,19 +186,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "financials",
-      "headline": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+      "category": "federal",
+      "headline": "Market Spooked by Central Bank's 2027 Projections",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/fed-december-rate-decision-loans-savings.html",
-      "published": "2026-12-09T19:41:29Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "published": "2026-12-09T19:38:02Z",
+      "link": "https://finance.yahoo.com/m/b74d24b3-8b38-33c9-aba9-3071318390df/market-spooked-by-central.html?.tsrc=rss",
+      "published": "2026-12-09T19:45:48Z",
       "sentiment": "neutral"
     },
     {
@@ -71,14 +199,6 @@
       "image": "news-images/0284f7b6f3e191cd2b73bd6a.jpg",
       "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
       "published": "2026-12-09T19:37:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
-      "published": "2026-12-09T19:33:05Z",
       "sentiment": "neutral"
     },
     {
@@ -96,30 +216,6 @@
       "link": "https://www.ibtimes.com/fed-raises-rates-signals-two-more-hikes-next-year-3810708?.tsrc=rss",
       "published": "2026-12-09T19:27:00Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today: Nasdaq Skids After Fed Hikes Rates; Cisco Extending Win Streak (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "published": "2026-12-09T19:18:27Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
-      "published": "2026-12-09T19:05:14Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
-      "published": "2026-12-09T19:04:42Z",
-      "sentiment": "neutral"
     },
     {
       "category": "federal",
@@ -147,26 +243,10 @@
     },
     {
       "category": "financials",
-      "headline": "Bank stocks are flashing a warning about consumers and the economy that the rest of the market hasn\u2019t caught on to yet",
-      "image": "news-images/37896f27ce53e1898ef8968d.jpg",
-      "link": "https://www.marketwatch.com/story/bank-stocks-are-flashing-a-warning-about-consumers-and-the-economy-that-the-rest-of-market-hasnt-caught-onto-yet-5472515e?mod=mw_rss_topstories",
-      "published": "2026-12-09T18:46:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
       "headline": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
       "image": "news-images/fa6512829e43a42191ff5862.jpg",
       "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
       "published": "2026-12-09T18:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "This \u2018mega backdoor\u2019 Roth strategy lets high earners stash $75,000 in their 401(k) in 2027",
-      "image": "news-images/8b221dfc123534c23b7bb135.jpg",
-      "link": "https://www.marketwatch.com/story/this-mega-backdoor-roth-strategy-lets-high-earners-stash-75-000-in-their-401-k-in-2027-42f9c8df?mod=mw_rss_topstories",
-      "published": "2026-12-09T18:21:00Z",
       "sentiment": "neutral"
     },
     {
@@ -183,22 +263,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/equities-decline-intraday-investors-await-180853960.html?.tsrc=rss",
       "published": "2026-12-09T18:08:53Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "The AI buildout is proving lucrative for SpaceX \u2014 and it shows no signs of slowing down",
-      "image": "news-images/19125263ee40be309830636e.jpg",
-      "link": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
-      "published": "2026-12-09T17:59:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-      "image": "news-images/28434c95017c84abc4c3b7b0.jpg",
-      "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-      "published": "2026-12-09T17:47:00Z",
       "sentiment": "neutral"
     },
     {
@@ -227,66 +291,10 @@
     },
     {
       "category": "other",
-      "headline": "Oracle\u2019s stock sentiment is \u2018near max negative.\u2019 But that could be a good thing for the bulls, analysts say.",
-      "image": "news-images/74b8f57a6a287664b438a5df.jpg",
-      "link": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
-      "published": "2026-12-09T17:23:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stocks Are Beating Their Warsh Fed Day Average. That\u2019s Not Saying Much.",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/9f50965a-9049-37cf-95da-51f56f7d1209/stocks-are-beating-their.html?.tsrc=rss",
-      "published": "2026-12-09T17:15:51Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Top Midday Stories: Nvidia Reportedly on Track to File 10-Q by Wednesday Deadline; Apollo Shuffles Asset Management Leadership",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nvidia-reportedly-170342937.html?.tsrc=rss",
-      "published": "2026-12-09T17:03:42Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "These inflation numbers will be key to the Fed\u2019s interest-rate hikes in 2027. Here\u2019s what to know.",
-      "image": "news-images/2f59d93a8d52c667cbe7587a.jpg",
-      "link": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
-      "published": "2026-12-09T16:58:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I\u2019m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-      "image": "news-images/8921d48254da7eb239293f35.jpg",
-      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-      "published": "2026-12-09T16:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "AI agents are now communicating with each other in a language humans don\u2019t understand, Microsoft executive warns",
-      "image": "news-images/20fb38ea143bfaf17143ba76.jpg",
-      "link": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
-      "published": "2026-12-09T16:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "The Fed's decision is just hours away. Here's what to know.",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e2656dcf-e596-41c0-b4d1-860f20fe82ae&amp;mod=mw_rss_bulletins",
       "published": "2026-12-09T16:06:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stocks Perk Up, but the Real Tests Are Yet to Come",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/9ec34092-627b-36ff-a9ac-16351f402182/stocks-perk-up%2C-but-the-real.html?.tsrc=rss",
-      "published": "2026-12-09T15:05:12Z",
       "sentiment": "neutral"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5b9b06c2-2f3a-4fb9-a956-4842a35bb9be&amp;mod=mw_rss_bulletins",
       "published": "2026-12-09T11:52:03Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=42bd52b7-af77-467b-81ea-84fbed8c5829&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-09T00:30:11Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-09T20:11:45Z",
+  "newest_item_published": "2026-12-09T21:06:00Z",
   "source_item_count": 66,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-09T20:11:45Z",
+      "newest": "2026-12-09T21:02:07Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-09T19:37:00Z",
+      "newest": "2026-12-09T21:06:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-09T20:04:27Z",
+      "newest": "2026-12-09T21:04:35Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
       "fetched": 16,
-      "fresh": 15,
+      "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-09T19:27:00Z",
+      "newest": "2026-12-09T20:58:42Z",
       "ok": true
     }
   }
