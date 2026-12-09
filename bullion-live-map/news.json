@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-09T16:12:05Z",
+  "generated_at": "2026-12-09T17:12:17Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Top Midday Stories: Nvidia Reportedly on Track to File 10-Q by Wednesday Deadline; Apollo Shuffles Asset Management Leadership",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nvidia-reportedly-170342937.html?.tsrc=rss",
+      "published": "2026-12-09T17:03:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "These inflation numbers will be key to the Fed\u2019s interest-rate hikes in 2027. Here\u2019s what to know.",
+      "image": "news-images/2f59d93a8d52c667cbe7587a.jpg",
+      "link": "https://www.marketwatch.com/story/these-inflation-numbers-will-be-key-to-the-feds-interest-rate-hikes-in-2027-heres-what-to-know-4b21761c?mod=mw_rss_topstories",
+      "published": "2026-12-09T16:58:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "What's behind Wednesday's chip rally \u2014 plus, a bad stock, good company debate",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/09/whats-behind-wednesdays-chip-rally-plus-a-bad-stock-good-company-debate.html",
+      "published": "2026-12-09T16:53:48Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "crypto",
+      "headline": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
+      "published": "2026-12-09T16:52:43Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "industrials",
+      "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "published": "2026-12-09T16:47:59Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Nasdaq Rises Ahead Of Fed Decision; Micron Bounces As Software Leaders Lag (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "published": "2026-12-09T16:35:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+      "published": "2026-12-09T16:34:23Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I\u2019m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "image": "news-images/8921d48254da7eb239293f35.jpg",
+      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+      "published": "2026-12-09T16:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "AI agents are now communicating with each other in a language humans don\u2019t understand, Microsoft executive warns",
+      "image": "news-images/20fb38ea143bfaf17143ba76.jpg",
+      "link": "https://www.marketwatch.com/story/ai-is-veering-off-course-microsoft-executive-says-why-this-warning-is-different-8a48f829?mod=mw_rss_topstories",
+      "published": "2026-12-09T16:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Some students still can\u2019t apply for college financial aid after a cybersecurity incident",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
+      "published": "2026-12-09T16:11:40Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "The Fed's decision is just hours away. Here's what to know.",
@@ -39,22 +119,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
       "published": "2026-12-09T15:29:27Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Nasdaq Leads Charge As Fed Decision, Warsh Comments Loom; AI Stock Surges (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "published": "2026-12-09T15:21:59Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "industrials",
-      "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "published": "2026-12-09T15:17:20Z",
       "sentiment": "bullish"
     },
     {
@@ -122,30 +186,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Has inflation peaked? This bond giant says yes.",
-      "image": "news-images/1892926daa342168ad58b23b.jpg",
-      "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-      "published": "2026-12-09T14:41:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "The surprise loser of the Nvidia scandal could be Europe\u2019s most valuable company",
-      "image": "news-images/7765efec4fc0791ee492c9c0.jpg",
-      "link": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
-      "published": "2026-12-09T14:41:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
-      "published": "2026-12-09T14:37:50Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
       "image": null,
@@ -162,14 +202,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-      "published": "2026-12-09T14:35:28Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "The Stock Market Has More Than the Fed to Worry About",
       "image": null,
@@ -178,35 +210,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
-      "published": "2026-12-09T14:31:10Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Dow opens lower, S&P 500 and Nasdaq\u2019s brief bounce at risk ahead of Fed decision",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3b14ed2-c200-41f7-81ac-468a181b2940&amp;mod=mw_rss_bulletins",
       "published": "2026-12-09T14:30:29Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I\u2019m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
-      "image": "news-images/04176c6fba99636f30c199ff.jpg",
-      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-      "published": "2026-12-09T14:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-      "published": "2026-12-09T14:24:02Z",
       "sentiment": "neutral"
     },
     {
@@ -234,14 +242,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
-      "published": "2026-12-09T14:06:17Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "tech",
       "headline": "Update: US Equity Futures Fall Pre-Bell as Traders Await Fed Rate Decision, Nvidia's Delayed Quarterly Report",
       "image": null,
@@ -266,14 +266,6 @@
       "sentiment": "bearish"
     },
     {
-      "category": "tech",
-      "headline": "US Equity Futures Fall Pre-Bell as Traders Await Fed Rate Decision, Nvidia's Delayed Quarterly Report",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-125526306.html?.tsrc=rss",
-      "published": "2026-12-09T12:55:26Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "Economic calendar: It\u2019s the Fed\u2019s big day. Stick around for regular updates.",
       "image": null,
@@ -287,6 +279,14 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5b9b06c2-2f3a-4fb9-a956-4842a35bb9be&amp;mod=mw_rss_bulletins",
       "published": "2026-12-09T11:52:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Has inflation peaked? This bond giant says yes.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d3731110-f2ba-475d-9221-edd9ed6b77ee&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-08T23:47:45Z",
       "sentiment": "neutral"
     },
     {
@@ -322,16 +322,16 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-09T16:06:40Z",
+  "newest_item_published": "2026-12-09T17:03:42Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
-      "contributed": 12,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-09T15:58:44Z",
+      "newest": "2026-12-09T16:53:48Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,11 +340,11 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-09T15:59:00Z",
+      "newest": "2026-12-09T16:58:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 8,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
       "fresh": 10,
@@ -358,7 +358,7 @@
       "fetched": 19,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-09T15:21:59Z",
+      "newest": "2026-12-09T17:03:42Z",
       "ok": true
     }
   }
