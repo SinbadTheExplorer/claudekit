@@ -1,6 +1,158 @@
 {
-  "generated_at": "2026-12-09T17:12:17Z",
+  "generated_at": "2026-12-09T18:12:05Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Some students still can\u2019t apply for college financial aid after a cybersecurity incident",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
+      "published": "2026-12-09T18:09:22Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "These inflation numbers will be key to the Fed\u2019s interest-rate hikes in 2027",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b96e0464-6ccd-4f75-9f90-39c2a89ef533&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-09T18:08:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "published": "2026-12-09T18:05:58Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia prioritized growth over governance. Now it's paying the price",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+      "published": "2026-12-09T18:00:35Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+      "published": "2026-12-09T17:59:12Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "The AI buildout is proving lucrative for SpaceX \u2014 and it shows no signs of slowing down",
+      "image": "news-images/19125263ee40be309830636e.jpg",
+      "link": "https://www.marketwatch.com/story/the-ai-buildout-is-proving-lucrative-for-spacex-and-it-shows-no-signs-of-slowing-down-4d69601f?mod=mw_rss_topstories",
+      "published": "2026-12-09T17:59:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "House, Senate tee up dueling proposals to avert government shutdown",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/house-senate-government-shutdown.html",
+      "published": "2026-12-09T17:55:15Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Nasdaq Turns Red As Fed's Policy Comments Loom; Bitcoin Jumps On Google News (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "published": "2026-12-09T17:50:02Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+      "image": "news-images/28434c95017c84abc4c3b7b0.jpg",
+      "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+      "published": "2026-12-09T17:47:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Retreat Ahead of Fed's Policy Announcements, Nvidia's Quarterly Filing",
+      "image": null,
+      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-retreat-ahead-174421182.html?.tsrc=rss",
+      "published": "2026-12-09T17:44:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/weekly-mortgage-demand-stalls-ahead-of-fed-interest-rate-decision.html",
+      "published": "2026-12-09T17:40:53Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Midday, Dec. 9: Investors Await Fed Rate Decision and Chewy Soars Almost 30%",
+      "image": null,
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-midday-dec-9-investors-await-fed-rate-decision-and-chewy-soars-almost-30/?.tsrc=rss",
+      "published": "2026-12-09T17:36:49Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Planning to pay debt and save more in 2027? Why the Fed's decision is critical.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=54ea8280-7cd4-4f00-9a62-5f5e8b74d991&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-09T17:34:47Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Planning to pay off debt and save more in 2027? Why Wednesday\u2019s Fed decision is critical for your financial resolutions.",
+      "image": "news-images/0284f7b6f3e191cd2b73bd6a.jpg",
+      "link": "https://www.marketwatch.com/story/planning-to-pay-off-debt-and-save-more-in-2027-why-wednesdays-fed-decision-is-critical-for-your-financial-resolutions-76e94eb6?mod=mw_rss_topstories",
+      "published": "2026-12-09T17:24:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Oracle\u2019s stock sentiment is \u2018near max negative.\u2019 But that could be a good thing for the bulls, analysts say.",
+      "image": "news-images/74b8f57a6a287664b438a5df.jpg",
+      "link": "https://www.marketwatch.com/story/oracles-stock-sentiment-is-near-max-negative-but-that-could-be-a-good-thing-for-the-bulls-analysts-say-678659eb?mod=mw_rss_topstories",
+      "published": "2026-12-09T17:23:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
+      "published": "2026-12-09T17:22:45Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks Are Beating Their Warsh Fed Day Average. That\u2019s Not Saying Much.",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/9f50965a-9049-37cf-95da-51f56f7d1209/stocks-are-beating-their.html?.tsrc=rss",
+      "published": "2026-12-09T17:15:51Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+      "published": "2026-12-09T17:13:41Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+      "published": "2026-12-09T17:10:11Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Top Midday Stories: Nvidia Reportedly on Track to File 10-Q by Wednesday Deadline; Apollo Shuffles Asset Management Leadership",
@@ -26,38 +178,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "crypto",
-      "headline": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/crypto-market-today.html",
-      "published": "2026-12-09T16:52:43Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "industrials",
-      "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
-      "published": "2026-12-09T16:47:59Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Nasdaq Rises Ahead Of Fed Decision; Micron Bounces As Software Leaders Lag (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "published": "2026-12-09T16:35:09Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
-      "published": "2026-12-09T16:34:23Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "I\u2019m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
       "image": "news-images/8921d48254da7eb239293f35.jpg",
@@ -74,14 +194,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Some students still can\u2019t apply for college financial aid after a cybersecurity incident",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/css-profile-outage-financial-aid.html",
-      "published": "2026-12-09T16:11:40Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "The Fed's decision is just hours away. Here's what to know.",
       "image": null,
@@ -95,38 +207,6 @@
       "image": "news-images/d21425e3e2741ba1cb948352.jpg",
       "link": "https://www.marketwatch.com/story/the-affordability-crisis-is-barreling-down-on-retirees-heres-what-might-help-2e0c0dc7?mod=mw_rss_topstories",
       "published": "2026-12-09T15:59:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "November home sales plunge nearly 15%, even as prices finally fall",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
-      "published": "2026-12-09T15:58:44Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Options traders see historic earnings move for this Nvidia-linked giant",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/options-traders-see-historic-earnings-move-for-this-nvidia-linked-giant.html",
-      "published": "2026-12-09T15:31:37Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "published": "2026-12-09T15:29:27Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "consumer",
-      "headline": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/southwest-airlines-denver-lounge.html",
-      "published": "2026-12-09T15:16:07Z",
       "sentiment": "neutral"
     },
     {
@@ -151,54 +231,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/m/9ec34092-627b-36ff-a9ac-16351f402182/stocks-perk-up%2C-but-the-real.html?.tsrc=rss",
       "published": "2026-12-09T15:05:12Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-      "image": "news-images/5bad04d78fa681456b155e48.jpg",
-      "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
-      "published": "2026-12-09T14:56:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "This biotech\u2019s stock is rallying as rival delays clinical-trial results for liver-disease drug",
-      "image": "news-images/dd0ecf714a9b6064eaa9b5c8.jpg",
-      "link": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
-      "published": "2026-12-09T14:51:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-      "image": "news-images/0f473edc750679b900a4ff61.jpg",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "published": "2026-12-09T14:50:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-      "image": "news-images/f7d2fd08371a1d52de2eceec.jpg",
-      "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-      "published": "2026-12-09T14:50:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-      "published": "2026-12-09T14:36:38Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
-      "published": "2026-12-09T14:35:51Z",
       "sentiment": "neutral"
     },
     {
@@ -242,30 +274,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Update: US Equity Futures Fall Pre-Bell as Traders Await Fed Rate Decision, Nvidia's Delayed Quarterly Report",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-140017516.html?.tsrc=rss",
-      "published": "2026-12-09T14:00:17Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Stock Market Today: Major Index Futures Tick Lower as Investors Await Fed\u2019s Decision on Interest Rates; Nvidia Shares Rebound",
-      "image": null,
-      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12092026-12359855?.tsrc=rss",
-      "published": "2026-12-09T13:20:57Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "federal",
-      "headline": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-      "published": "2026-12-09T13:10:19Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "Economic calendar: It\u2019s the Fed\u2019s big day. Stick around for regular updates.",
       "image": null,
@@ -279,6 +287,14 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5b9b06c2-2f3a-4fb9-a956-4842a35bb9be&amp;mod=mw_rss_bulletins",
       "published": "2026-12-09T11:52:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=42bd52b7-af77-467b-81ea-84fbed8c5829&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-09T00:30:11Z",
       "sentiment": "neutral"
     },
     {
@@ -304,34 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6b1977d3-5c00-4658-81e1-62913734aed0&amp;mod=mw_rss_bulletins",
       "published": "2026-12-08T22:30:48Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Dow closes 300 points higher, S&P 500 and Nasdaq rise as Fed meeting kicks off",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a0a90fc7-f2c9-46b3-985e-1d71e1207c42&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-08T21:04:43Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "A fresh batch of SpaceX shares is about to hit the market after the close",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d6af28f7-0ccf-4a04-9bf0-005248cb53bb&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-08T20:38:19Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-09T17:03:42Z",
+  "newest_item_published": "2026-12-09T18:09:22Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-09T16:53:48Z",
+      "newest": "2026-12-09T18:09:22Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,16 +340,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-09T16:58:00Z",
+      "newest": "2026-12-09T17:59:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 9,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-09T16:06:40Z",
+      "newest": "2026-12-09T18:08:58Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 19,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-09T17:03:42Z",
+      "newest": "2026-12-09T17:50:02Z",
       "ok": true
     }
   }
