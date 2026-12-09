@@ -1,13 +1,181 @@
 {
-  "generated_at": "2026-12-09T14:12:07Z",
+  "generated_at": "2026-12-09T15:12:04Z",
   "headlines": [
     {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+      "category": "realestate",
+      "headline": "November home sales plunge nearly 15%, even as prices finally fall",
       "image": null,
-      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-dips.html?.tsrc=rss",
-      "published": "2026-12-09T14:01:46Z",
+      "link": "https://www.cnbc.com/2026/12/09/november-home-sales-plunge-even-as-prices-finally-fall.html",
+      "published": "2026-12-09T15:02:52Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+      "image": "news-images/5bad04d78fa681456b155e48.jpg",
+      "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+      "published": "2026-12-09T14:56:00Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "This biotech\u2019s stock is rallying as rival delays clinical-trial results for liver-disease drug",
+      "image": "news-images/dd0ecf714a9b6064eaa9b5c8.jpg",
+      "link": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
+      "published": "2026-12-09T14:51:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
+      "image": "news-images/0f473edc750679b900a4ff61.jpg",
+      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+      "published": "2026-12-09T14:50:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+      "image": "news-images/f7d2fd08371a1d52de2eceec.jpg",
+      "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+      "published": "2026-12-09T14:50:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Ticks Up Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/a2a43f41-6242-376e-8a19-f71f91ed563c/stock-market-today%3A-dow-ticks.html?.tsrc=rss",
+      "published": "2026-12-09T14:44:37Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Has inflation peaked? This bond giant says yes.",
+      "image": "news-images/1892926daa342168ad58b23b.jpg",
+      "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+      "published": "2026-12-09T14:41:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "The surprise loser of the Nvidia scandal could be Europe\u2019s most valuable company",
+      "image": "news-images/7765efec4fc0791ee492c9c0.jpg",
+      "link": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
+      "published": "2026-12-09T14:41:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+      "published": "2026-12-09T14:37:50Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+      "published": "2026-12-09T14:36:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+      "published": "2026-12-09T14:35:51Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+      "published": "2026-12-09T14:35:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+      "published": "2026-12-09T14:31:10Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow opens lower, S&P 500 and Nasdaq\u2019s brief bounce at risk ahead of Fed decision",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3b14ed2-c200-41f7-81ac-468a181b2940&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-09T14:30:29Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I\u2019m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+      "image": "news-images/04176c6fba99636f30c199ff.jpg",
+      "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+      "published": "2026-12-09T14:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+      "published": "2026-12-09T14:24:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-142048229.html?.tsrc=rss",
+      "published": "2026-12-09T14:20:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Lululemon is staring down yet another reset: \u2018Our beloved icons became stale\u2019",
+      "image": "news-images/d65aa5097418c488825b1c38.jpg",
+      "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+      "published": "2026-12-09T14:17:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/rivian-autonomy-ai-day.html",
+      "published": "2026-12-09T14:14:55Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "industrials",
+      "headline": "Boeing Plans To Cut 5% Of Workforce, Which Could Slow Struggling 737 Production",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/f2118470-fd34-32bb-8b95-a875773838fc/boeing-plans-to-cut-5%25-of.html?.tsrc=rss",
+      "published": "2026-12-09T14:14:10Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/09/iran-shutdown-flu-fuel-shortage.html",
+      "published": "2026-12-09T14:06:17Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Futures Fall Pre-Bell as Traders Await Fed Rate Decision, Nvidia's Delayed Quarterly Report",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-140017516.html?.tsrc=rss",
+      "published": "2026-12-09T14:00:17Z",
+      "sentiment": "bearish"
     },
     {
       "category": "tech",
@@ -26,30 +194,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
-      "image": "news-images/f7d2fd08371a1d52de2eceec.jpg",
-      "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-      "published": "2026-12-09T13:44:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-      "published": "2026-12-09T13:41:58Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "This biotech\u2019s stock is rallying as rival delays clinical-trial results for liver-disease drug",
-      "image": "news-images/dd0ecf714a9b6064eaa9b5c8.jpg",
-      "link": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
-      "published": "2026-12-09T13:27:00Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "other",
       "headline": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
       "image": null,
@@ -58,27 +202,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "'Machine-speed\u2019 defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html",
-      "published": "2026-12-09T13:25:39Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why this investment could be a 'safe harbor'",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/why-this-investment-could-be-a-safe-harbor.html",
-      "published": "2026-12-09T13:11:06Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
-      "headline": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+      "headline": "Stock Market Today: Major Index Futures Tick Lower as Investors Await Fed\u2019s Decision on Interest Rates; Nvidia Shares Rebound",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/trump-natalie-harp-fed-interest-rates.html",
-      "published": "2026-12-09T13:10:34Z",
+      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12092026-12359855?.tsrc=rss",
+      "published": "2026-12-09T13:20:57Z",
       "sentiment": "bullish"
     },
     {
@@ -86,7 +214,7 @@
       "headline": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
       "image": null,
       "link": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
-      "published": "2026-12-09T13:09:13Z",
+      "published": "2026-12-09T13:10:19Z",
       "sentiment": "bearish"
     },
     {
@@ -107,14 +235,6 @@
     },
     {
       "category": "tech",
-      "headline": "The surprise loser of the Nvidia scandal could be Europe\u2019s most valuable company",
-      "image": "news-images/7765efec4fc0791ee492c9c0.jpg",
-      "link": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
-      "published": "2026-12-09T12:56:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "US Equity Futures Fall Pre-Bell as Traders Await Fed Rate Decision, Nvidia's Delayed Quarterly Report",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-fall-pre-125526306.html?.tsrc=rss",
@@ -131,22 +251,6 @@
     },
     {
       "category": "other",
-      "headline": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/stellantis-shares-turnaround-plan.html",
-      "published": "2026-12-09T12:52:46Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Lululemon says it will exit footwear category, reports declining sales",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-      "published": "2026-12-09T12:51:21Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Nike Expects to Earn as Little as $1.15 per Share in 2027 but Pays $1.64 in Dividends",
       "image": null,
       "link": "https://247wallst.com/investing/2026/12/09/nike-expects-to-earn-as-little-as-1-15-per-share-in-2027-but-pays-1-64-in-dividends/?.tsrc=rss",
@@ -154,43 +258,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "French biotech Inventiva stock falls 86% after liver disease trial setback",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/inventiva-stock-mash-trial-biotech.html",
-      "published": "2026-12-09T12:44:52Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "Economic calendar: It\u2019s the Fed\u2019s big day. Stick around for regular updates.",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=221a79a2-e094-4546-9577-2e91f171a339&amp;mod=mw_rss_bulletins",
       "published": "2026-12-09T12:36:24Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
-      "image": "news-images/2750c64ea4104565b20776d9.jpg",
-      "link": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5?mod=mw_rss_topstories",
-      "published": "2026-12-09T12:28:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why the Dow and S&P 500 are on \u2018death cross\u2019 watch on Fed decision day",
-      "image": "news-images/1c214b79036a98be33590663.jpg",
-      "link": "https://www.marketwatch.com/story/why-the-dow-and-s-p-500-are-on-death-cross-watch-on-fed-decision-day-8b8a921e?mod=mw_rss_topstories",
-      "published": "2026-12-09T12:27:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-      "image": "news-images/78776d592b01decac0924794.jpg",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "published": "2026-12-09T12:15:00Z",
       "sentiment": "neutral"
     },
     {
@@ -203,74 +275,10 @@
     },
     {
       "category": "tech",
-      "headline": "Cybersecurity stocks are having a banner year. Here\u2019s why Michael Burry is betting against two of the biggest winners.",
-      "image": "news-images/8e49f436a35c2eda5fa2a5f4.jpg",
-      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-are-having-a-banner-year-heres-why-michael-burry-is-betting-against-two-of-the-biggest-winners-92d5b7df?mod=mw_rss_topstories",
-      "published": "2026-12-09T11:24:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "realestate",
-      "headline": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
-      "image": "news-images/15b8054fc36953a60001e978.jpg",
-      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
-      "published": "2026-12-09T11:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Fed, Nvidia Outlooks Blunt Wall Street Pre-Bell; Asia Off, Europe Up",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/fed-nvidia-outlooks-blunt-wall-110955118.html?.tsrc=rss",
       "published": "2026-12-09T11:09:55Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "US Stock Futures Decline Ahead of Nvidia Filing Deadline, Broadcom Earnings and Federal Reserve Decision: Dow Jones, S&P, Nasdaq, Wall Street",
-      "image": null,
-      "link": "https://investorshub.advfn.com/market-news/article/41505/us-stock-futures-decline-ahead-of-nvidia-filing-deadline-broadcom-earnings-and-federal-reserve-decision-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-      "published": "2026-12-09T10:17:54Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "The Fed Is Expected to Raise Interest Rates Today -- but There's Even Worse News for Wall Street",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/09/the-fed-is-expected-to-raise-interest-rates-today-but-theres-even-worse-news-for-wall-street/?.tsrc=rss",
-      "published": "2026-12-09T09:26:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures slump ahead of Fed interest rate decision",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html?.tsrc=rss",
-      "published": "2026-12-09T09:17:41Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "London\u2019s FTSE 100 edges up near record territory ahead of Fed",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/london-ftse-100-edges-near-085624215.html?.tsrc=rss",
-      "published": "2026-12-09T08:56:24Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=42bd52b7-af77-467b-81ea-84fbed8c5829&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-09T00:30:11Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Has inflation peaked? This bond giant says yes.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d3731110-f2ba-475d-9221-edd9ed6b77ee&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-08T23:47:45Z",
       "sentiment": "neutral"
     },
     {
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dc237a9d-61dd-4907-8282-72a453299f08&amp;mod=mw_rss_bulletins",
       "published": "2026-12-08T20:02:30Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Fed likely to forge ahead with rate hikes despite warnings from Wall Street",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1b6f343b-ebf7-4835-b22e-5eb80b425b7d&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-08T19:11:41Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-09T14:01:46Z",
-  "source_item_count": 69,
+  "newest_item_published": "2026-12-09T15:02:52Z",
+  "source_item_count": 68,
   "sources": {
     "cnbc": {
-      "contributed": 10,
+      "contributed": 12,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-09T13:53:08Z",
+      "newest": "2026-12-09T15:02:52Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-09T13:44:00Z",
+      "newest": "2026-12-09T14:56:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 10,
+      "contributed": 8,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-09T12:36:24Z",
+      "newest": "2026-12-09T14:30:29Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 19,
-      "fresh": 18,
+      "fetched": 18,
+      "fresh": 15,
       "label": "Yahoo Finance",
-      "newest": "2026-12-09T14:01:46Z",
+      "newest": "2026-12-09T14:44:37Z",
       "ok": true
     }
   }
