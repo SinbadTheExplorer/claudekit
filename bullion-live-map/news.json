@@ -1,6 +1,110 @@
 {
-  "generated_at": "2026-12-10T13:12:12Z",
+  "generated_at": "2026-12-10T14:12:12Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
+      "published": "2026-12-10T14:08:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+      "published": "2026-12-10T14:05:17Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Update: US Equity Futures Drop Pre-Bell as Traders Assess Fresh Inflation Data, Further Rate Increases in 2027",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-drop-pre-135809790.html?.tsrc=rss",
+      "published": "2026-12-10T13:58:09Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "As Congress grills Nvidia\u2019s CEO, these lawmakers are estimated to be the biggest owners of the company\u2019s stock",
+      "image": "news-images/1e954ad532dbd6c244df166e.jpg",
+      "link": "https://www.marketwatch.com/story/as-congress-grills-nvidias-ceo-these-lawmakers-are-estimated-to-be-the-biggest-owners-of-the-companys-stock-4d8ed832?mod=mw_rss_topstories",
+      "published": "2026-12-10T13:46:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Gold failed as a safe haven in 2026 \u2014 Morgan Stanley still calls it the top commodity pick for 2027",
+      "image": "news-images/d8153ac33fdc268f7db1539b.jpg",
+      "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
+      "published": "2026-12-10T13:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Dow Sells Off 500 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-sells.html?.tsrc=rss",
+      "published": "2026-12-10T13:43:45Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "CPI report showed inflation cooled in November: live updates",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ea8d1107-ec77-4689-976e-e9c3a5a07ba8&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-10T13:32:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+      "image": "news-images/e7317852c4aaef27a0a16b7a.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "published": "2026-12-10T13:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "Scared of getting fired by AI? In Europe, it could soon be banned",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
+      "published": "2026-12-10T13:28:56Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant\u2019s NYC network",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/amazon-nyc-delivery-protection-act-vote.html",
+      "published": "2026-12-10T13:26:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "Five takeaways from Putin\u2019s four-hour press conference. From Ukraine to Coca-Cola",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
+      "published": "2026-12-10T13:25:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018I work full-time\u2019: I\u2019m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
+      "image": "news-images/1d1bb40cf2ca8f3a6c1444cf.jpg",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "published": "2026-12-10T13:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018I\u2019m tired of being gouged\u2019: Buying an SUV could break my \u2018rate lock\u2019 and double my $1,700 car insurance. What can I do?",
+      "image": "news-images/402f8b856518b19fbca93900.jpg",
+      "link": "https://www.marketwatch.com/story/im-tired-of-being-gouged-buying-an-suv-could-break-my-rate-lock-and-double-my-1-700-car-insurance-what-can-i-do-1638e5f8?mod=mw_rss_topstories",
+      "published": "2026-12-10T13:15:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
@@ -50,14 +154,6 @@
       "sentiment": "bearish"
     },
     {
-      "category": "federal",
-      "headline": "Stock Market Today: Dow Falls Ahead Of Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-falls.html?.tsrc=rss",
-      "published": "2026-12-10T12:59:33Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "tech",
       "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
       "image": null,
@@ -82,27 +178,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "Five takeaways from Putin's year-end press conference, from the Ukraine war to Coca-Cola",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
-      "published": "2026-12-10T12:46:25Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures slide ahead of CPI report, Jensen Huang's congressional hearing",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures slide amid persistent inflation, Jensen Huang's congressional hearing",
       "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-slide-ahead-of-cpi-report-jensen-huangs-congressional-hearing-124534215.html?.tsrc=rss",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html?.tsrc=rss",
       "published": "2026-12-10T12:45:34Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Scared of getting fired by AI? In Europe, it could soon be banned",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/eu-ban-ai-algorithm-firing-workers.html",
-      "published": "2026-12-10T12:35:02Z",
       "sentiment": "neutral"
     },
     {
@@ -138,14 +218,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
-      "published": "2026-12-10T12:23:25Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "energy",
       "headline": "'Assassin\u2019s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
       "image": null,
@@ -159,38 +231,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
       "published": "2026-12-10T12:02:22Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "One more rate hike, two or three? Wall Street economists split after Kevin Warsh\u2019s Fed press conference.",
-      "image": "news-images/ab5784816d42e39c2c1c1663.jpg",
-      "link": "https://www.marketwatch.com/story/one-more-rate-hike-two-or-three-wall-street-economists-split-after-kevin-warshs-fed-press-conference-516939e6?mod=mw_rss_topstories",
-      "published": "2026-12-10T12:01:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-      "published": "2026-12-10T12:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "I\u2019m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed",
-      "image": null,
-      "link": "https://www.cnbc.com/make-it/2026/12/10/vibe-coding-family-scheduling-app.html",
-      "published": "2026-12-10T12:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "A $44.6 billion AI deal with Anthropic is on the line as Nvidia-backed Nscale pauses data-center construction",
-      "image": "news-images/620912a6a442a745eb040293.jpg",
-      "link": "https://www.marketwatch.com/story/a-44-6-billion-ai-deal-with-anthropic-is-on-the-line-as-nvidia-backed-nscale-pauses-data-center-construction-b6d114e1?mod=mw_rss_topstories",
-      "published": "2026-12-10T11:50:00Z",
       "sentiment": "neutral"
     },
     {
@@ -210,30 +250,6 @@
       "sentiment": "bearish"
     },
     {
-      "category": "financials",
-      "headline": "Gold has plunged a third from its record high. Why Morgan Stanley and the World Gold Council still see potential for a rebound.",
-      "image": "news-images/d8153ac33fdc268f7db1539b.jpg",
-      "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
-      "published": "2026-12-10T10:42:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018I work full-time\u2019: I\u2019m 69, have a $4,000-a-month income and $146,000 in debt. How do I recover?",
-      "image": "news-images/1d1bb40cf2ca8f3a6c1444cf.jpg",
-      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "published": "2026-12-10T10:16:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Historic Gilded Age mansion on the Upper East Side, once owned by Pierre Cartier, is on the market for $65 million",
-      "image": "news-images/e69583747845dbb999b8a9e6.jpg",
-      "link": "https://www.marketwatch.com/story/historic-gilded-age-mansion-on-the-upper-east-side-once-owned-by-pierre-cartier-is-on-the-market-for-65-million-7d2922f1?mod=mw_rss_topstories",
-      "published": "2026-12-10T10:03:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment",
       "image": null,
@@ -247,14 +263,6 @@
       "image": null,
       "link": "https://investorshub.advfn.com/market-news/article/41600/us-stock-futures-fall-as-nvidia-warns-of-potential-fines-and-investors-await-inflation-data-following-fed-rate-hike-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
       "published": "2026-12-10T09:57:31Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "MARKETS LIVE: US futures fall as funding concerns hit AI stocks",
-      "image": null,
-      "link": "https://www.proactiveinvestors.com/companies/news/1103291/markets-live-metals-one-shares-halted-for-proposed-fundraising-1103291.html?.tsrc=rss",
-      "published": "2026-12-10T06:54:00Z",
       "sentiment": "bearish"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a9814005-ac37-4e67-aa10-284522c5a0ea&amp;mod=mw_rss_bulletins",
       "published": "2026-12-09T21:53:59Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Fed brings a knife to the inflation fight: It sees up to three rate hikes in '27",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b2cacb56-0817-4c9f-846a-5000be36f303&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-09T21:29:36Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-10T13:08:42Z",
+  "newest_item_published": "2026-12-10T14:08:02Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-10T13:08:42Z",
+      "newest": "2026-12-10T14:08:02Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-10T13:07:00Z",
+      "newest": "2026-12-10T13:46:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-10T13:03:40Z",
+      "newest": "2026-12-10T13:32:38Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-10T13:03:27Z",
+      "newest": "2026-12-10T13:58:09Z",
       "ok": true
     }
   }
