@@ -1,12 +1,92 @@
 {
-  "generated_at": "2026-12-10T14:12:12Z",
+  "generated_at": "2026-12-10T15:12:06Z",
   "headlines": [
+    {
+      "category": "international",
+      "headline": "Rubio says Zelenskyy \u2018ungrateful\u2019 to Trump, offers grim view of talks to end Russia-Ukraine war",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html",
+      "published": "2026-12-10T15:06:50Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Trump says Fed Chairman Warsh \u2018doesn\u2019t want to take on the board\u2019",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/trump-warsh-fed-board-interest-rates.html",
+      "published": "2026-12-10T15:03:57Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Millions of taxpayers still haven\u2019t received their refunds this year, just weeks before the new filing season starts",
+      "image": "news-images/b43521995fe56f1bba3d7c2a.jpg",
+      "link": "https://www.marketwatch.com/story/millions-of-taxpayers-still-havent-received-their-refunds-this-year-just-weeks-before-the-new-filing-season-starts-b78fd961?mod=mw_rss_topstories",
+      "published": "2026-12-10T15:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/bitcoin-price-cryptocurrency-investing.html",
+      "published": "2026-12-10T14:47:26Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Dow Slides On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow.html?.tsrc=rss",
+      "published": "2026-12-10T14:46:30Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "U.S. consumer prices dip in November, but annual rate still 3.7%",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-      "published": "2026-12-10T14:08:02Z",
+      "published": "2026-12-10T14:38:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Broadcom and Adobe earnings reveal a striking divide in the AI trade",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/broadcom-adobe-earnings-reveal-striking-143408673.html?.tsrc=rss",
+      "published": "2026-12-10T14:34:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Dow, S&P 500 and Nasdaq open lower after Nvidia filing, inflation data",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=78e7fdca-ec39-4f7d-8b2b-6698c86f9584&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-10T14:31:15Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Jensen Huang\u2019s Nvidia pay is now just $1 \u2014 while his fellow executives get big bonuses if they stay on",
+      "image": "news-images/a100c86309e1410855ac0492.jpg",
+      "link": "https://www.marketwatch.com/story/jensen-huangs-nvidia-pay-is-now-just-1-while-his-fellow-executives-get-big-bonuses-if-they-stay-on-67d227d6?mod=mw_rss_topstories",
+      "published": "2026-12-10T14:17:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Fed's Interest Rate Hike",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141618662.html?.tsrc=rss",
+      "published": "2026-12-10T14:16:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/10/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "published": "2026-12-10T14:16:14Z",
       "sentiment": "neutral"
     },
     {
@@ -39,14 +119,6 @@
       "image": "news-images/d8153ac33fdc268f7db1539b.jpg",
       "link": "https://www.marketwatch.com/story/gold-has-plunged-a-third-from-its-record-high-why-morgan-stanley-and-the-world-gold-council-still-see-potential-for-a-rebound-d8cd1536?mod=mw_rss_topstories",
       "published": "2026-12-10T13:45:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Stock Market Today: Dow Sells Off 500 Points On Inflation Data; Broadcom, Nvidia Are Key Movers (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-sells.html?.tsrc=rss",
-      "published": "2026-12-10T13:43:45Z",
       "sentiment": "neutral"
     },
     {
@@ -87,6 +159,22 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/10/russia-putin-annual-news-conference-ukraine-war.html",
       "published": "2026-12-10T13:25:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market News for Dec 10, 2026",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-10-132300641.html?.tsrc=rss",
+      "published": "2026-12-10T13:23:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Major Indexes Poised to Open Sharply Lower as CPI Report Shows Continued Inflation Pressure",
+      "image": null,
+      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12102026-12363209?.tsrc=rss",
+      "published": "2026-12-10T13:21:13Z",
       "sentiment": "neutral"
     },
     {
@@ -155,22 +243,6 @@
     },
     {
       "category": "tech",
-      "headline": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
-      "published": "2026-12-10T12:55:37Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/november-retail-sales-holiday-spending.html",
-      "published": "2026-12-10T12:52:50Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Is AI finally catching up to Photoshop? Adobe\u2019s weak 2027 revenue outlook sends the stock lower.",
       "image": "news-images/1489834557cffa00199e27c2.jpg",
       "link": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774?mod=mw_rss_topstories",
@@ -179,7 +251,7 @@
     },
     {
       "category": "federal",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures slide amid persistent inflation, Jensen Huang's congressional hearing",
+      "headline": "Stock market today: Dow slides, Nasdaq rises with CPI inflation report, Jensen Huang's congressional hearing in focus",
       "image": null,
       "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html?.tsrc=rss",
       "published": "2026-12-10T12:45:34Z",
@@ -194,76 +266,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "COVID cases are spiking as a new \u2018perijove\u2019 variant looks \u2018primed to infect more people\u2019",
-      "image": "news-images/48eb35f9b516636142f700ce.jpg",
-      "link": "https://www.marketwatch.com/story/covid-cases-are-rising-with-a-new-variant-thats-primed-to-infect-more-people-f2464007?mod=mw_rss_topstories",
-      "published": "2026-12-10T12:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "One more Fed rate hike or three? Today\u2019s inflation report could be the first test.",
-      "image": "news-images/a98d986f25b37505b02fcebd.jpg",
-      "link": "https://www.marketwatch.com/story/one-more-fed-rate-hike-or-three-todays-inflation-report-could-be-the-first-test-2977eb75?mod=mw_rss_topstories",
-      "published": "2026-12-10T12:27:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Economic calendar: CPI data at 8:30 a.m. Eastern",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2b6e2131-66eb-432f-b339-1121e7e86bda&amp;mod=mw_rss_bulletins",
       "published": "2026-12-10T12:24:04Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "'Assassin\u2019s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/assassins-creed-maker-ubisoft.html",
-      "published": "2026-12-10T12:12:44Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
-      "published": "2026-12-10T12:02:22Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "CPI, Fed, Nscale Pressure Wall Street Pre-Bell; Asia Up, Europe Off",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/articles/cpi-fed-nscale-pressure-wall-111110819.html?.tsrc=rss",
-      "published": "2026-12-10T11:11:10Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Futures Fall After Fed Decision \u2014 AAPL, ADBE, AVGO In Focus",
-      "image": null,
-      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-fall-after-fed-decision-apple-adobe-broadcom-in-focus/cN5ZCoTR9xE?.tsrc=rss",
-      "published": "2026-12-10T10:45:27Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Futures Slide as AI Worries, Hawkish Fed Drag on Sentiment",
-      "image": null,
-      "link": "https://www.wsj.com/finance/commodities-futures/stock-futures-slide-as-ai-worries-hawkish-fed-drag-on-sentiment-f81f817b?.tsrc=rss",
-      "published": "2026-12-10T10:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "US Stock Futures Fall as Nvidia Warns of Potential Fines and Investors Await Inflation Data Following Fed Rate Hike: Dow Jones, S&P, Nasdaq, Wall Street",
-      "image": null,
-      "link": "https://investorshub.advfn.com/market-news/article/41600/us-stock-futures-fall-as-nvidia-warns-of-potential-fines-and-investors-await-inflation-data-following-fed-rate-hike-dow-jones-sp-nasdaq-wall-street?.tsrc=rss",
-      "published": "2026-12-10T09:57:31Z",
-      "sentiment": "bearish"
     },
     {
       "category": "other",
@@ -312,18 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=97bd5a18-dfe8-44db-95ce-40b5069e8f48&amp;mod=mw_rss_bulletins",
       "published": "2026-12-09T22:17:07Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Broadcom earnings: Chip maker's stock rises as it expects revenue to double",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a9814005-ac37-4e67-aa10-284522c5a0ea&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-09T21:53:59Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-10T14:08:02Z",
-  "source_item_count": 68,
+  "newest_item_published": "2026-12-10T15:06:50Z",
+  "source_item_count": 67,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-10T14:08:02Z",
+      "newest": "2026-12-10T15:06:50Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-10T13:46:00Z",
+      "newest": "2026-12-10T15:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-10T13:32:38Z",
+      "newest": "2026-12-10T14:31:15Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 18,
-      "fresh": 18,
+      "fetched": 17,
+      "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-10T13:58:09Z",
+      "newest": "2026-12-10T14:46:30Z",
       "ok": true
     }
   }
