@@ -1,84 +1,284 @@
 {
-  "generated_at": "2026-12-10T21:12:08Z",
+  "generated_at": "2026-12-11T06:32:25Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Quantumania: How quantum computers work and why they could threaten digital security",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/11/quantum-computing-digital-security-threat.html",
+      "published": "2026-12-11T06:02:14Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Take-Two Stock Fell 6% Before GTA 6 Won GOTY: Will It Rebound?",
+      "image": null,
+      "link": "https://beincrypto.com/take-two-stock-gta-6-goty/?.tsrc=rss",
+      "published": "2026-12-11T04:48:28Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "international",
+      "headline": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html",
+      "published": "2026-12-11T04:27:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+      "published": "2026-12-11T04:27:10Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Dow Jones Futures Fall After Market Sell-Off; Nvidia Nears Lows As Recent Buys Buckle",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/b19d4e2a-856c-39e3-ac8d-3888c07a4a0b/dow-jones-futures-fall-after.html?.tsrc=rss",
+      "published": "2026-12-11T04:04:11Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "Dow tumbles almost 1,600 points as rate hike reality collides with AI worries",
+      "image": null,
+      "link": "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality?.tsrc=rss",
+      "published": "2026-12-11T03:55:42Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Innio NV (INIO) Suddenly Gets Hammered. What Went Wrong?",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/innio-nv-inio-suddenly-gets-030115900.html?.tsrc=rss",
+      "published": "2026-12-11T03:01:15Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "U.S. stock futures dip as AI, rate jitters persist",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-dip-ai-013650054.html?.tsrc=rss",
+      "published": "2026-12-11T01:36:50Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+      "published": "2026-12-11T01:35:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Costco keeps its comeback alive, and we\u2019re raising our price target after a solid quarter",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+      "published": "2026-12-11T01:16:12Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Is tax-loss harvesting worth it as markets dip? Here's when it makes sense.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e9be6ee7-d18b-488c-a789-3d970bf58b6a&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-11T01:00:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/costco-ceo-says-panic-buying-amid-tech-outages-boosted-sales-including-of-1300-massage-chairs.html",
+      "published": "2026-12-11T00:56:16Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Review & Preview: Wall Street Wipeout",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/85aba919-7fcf-3418-88fb-03ca6c865ebf/review-%26-preview%3A-wall-street.html?.tsrc=rss",
+      "published": "2026-12-11T00:55:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
+      "published": "2026-12-11T00:22:24Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "GameStop\u2019s stock drops 13% after the company proposes more than doubling its share count",
+      "image": "news-images/3d59b7b609691e48b0d204b1.jpg",
+      "link": "https://www.marketwatch.com/story/gamestops-stock-drops-13-after-the-company-floats-more-than-double-its-share-count-430e37df?mod=mw_rss_topstories",
+      "published": "2026-12-11T00:16:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes \u2014 NVDA, AFRM, HIMS, CAT In Focus",
+      "image": null,
+      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua?.tsrc=rss",
+      "published": "2026-12-11T00:12:25Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Time magazine\u2019s person of the year Dario Amodei is now the face of AI",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d12bf4d4-5f92-4919-98e8-9a53cdaab8f1&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-11T00:10:11Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Cramer's lightning round: Buy Nextpower",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/cramers-lightning-round-buy-nextpower.html",
+      "published": "2026-12-10T23:50:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jim Cramer explains what drove Thursday\u2019s sell-off \u2014 and why he sees a buying opportunity",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
+      "published": "2026-12-10T23:43:37Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "Costco says it\u2019s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
+      "image": "news-images/6d8ce341e268df5739d1952b.jpg",
+      "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
+      "published": "2026-12-10T23:32:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
+      "published": "2026-12-10T23:09:59Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stocks tumble as investors fret over inflation and interest rates",
+      "image": null,
+      "link": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/?.tsrc=rss",
+      "published": "2026-12-10T23:05:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "international",
+      "headline": "Iran war is costing U.S. households $2,340 each. Rate hikes could make it worse.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=329915fa-56b3-485f-8498-57d9fb3d327c&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-10T22:55:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "Clearing out my parents\u2019 house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
+      "image": "news-images/30337d1c28855fc80a2a8f5d.jpg",
+      "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
+      "published": "2026-12-10T22:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia has lost nearly $1 trillion in market cap since Jensen Huang\u2019s return",
+      "image": "news-images/f1bef69633731142dd1eebb3.jpg",
+      "link": "https://www.marketwatch.com/story/nvidia-has-lost-nearly-1-trillion-in-market-cap-since-jensen-huangs-return-61f70ce4?mod=mw_rss_topstories",
+      "published": "2026-12-10T22:41:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today, Dec. 10: Stocks Tumble as Hot Inflation Data and AI Spending Doubts Weigh on Markets",
+      "image": null,
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-stocks-tumble-as-hot-inflation-data-and-ai-spending-doubts-weigh-on-markets/?.tsrc=rss",
+      "published": "2026-12-10T22:36:41Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "Update: US Equity Indexes Plunge as Sticky Core Inflation Backs Fed's Hawkish Pivot, Third-Biggest Datacenter Buildout Halted",
+      "image": null,
+      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-plunge-sticky-222700047.html?.tsrc=rss",
+      "published": "2026-12-10T22:27:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "financials",
+      "headline": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
+      "image": "news-images/447ba1f5520acbf499ba5802.jpg",
+      "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
+      "published": "2026-12-10T22:26:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
+      "image": "news-images/74af7df9bed2c47e07a38061.jpg",
+      "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
+      "published": "2026-12-10T22:25:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+      "image": "news-images/e7317852c4aaef27a0a16b7a.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "published": "2026-12-10T22:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "These investors didn\u2019t blink when their retirement accounts fell 30%",
+      "image": "news-images/587f3b155ab77c2600553542.jpg",
+      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
+      "published": "2026-12-10T22:13:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "I\u2019m 55, inherited an $850,000 IRA and owe $300,000 on my house at 5.5%. Should I pay off my mortgage?",
+      "image": "news-images/15b8054fc36953a60001e978.jpg",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "published": "2026-12-10T22:01:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Did the Fed go too far in hiking rates? Cracks in AI debt, riskier credit say so",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95793b10-bbf1-4d14-bd1e-c3cce43f38d2&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-10T21:50:24Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+      "image": "news-images/c63baf9fb872ebfaf7450efa.jpg",
+      "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+      "published": "2026-12-10T21:39:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "federal",
       "headline": "Dow closes nearly 1,600 points lower as U.S. stocks plummet after inflation data",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f1955bab-f0c3-4439-a705-92b29c3d9995&amp;mod=mw_rss_bulletins",
       "published": "2026-12-10T21:04:06Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Trump Media\u2019s shareholders are about to vote on its fusion merger. Democrats are gearing up to scrutinize the deal.",
-      "image": "news-images/eb97f02f108d67ec9edea0d9.jpg",
-      "link": "https://www.marketwatch.com/story/trump-medias-shareholders-are-about-to-vote-on-its-fusion-merger-democrats-are-gearing-up-to-scrutinize-the-deal-a153f104?mod=mw_rss_topstories",
-      "published": "2026-12-10T21:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Nasdaq, Cboe accelerate Wall Street\u2019s push into tokenized securities",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/nasdaq-cboe-tokenized-securities.html",
-      "published": "2026-12-10T20:59:16Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Update: US Equity Indexes Plunge as Sticky Core Inflation Backs Fed's Hawkish Pivot for 2027, Nscale Datacenter Buildout Pauses",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-plunge-sticky-205648960.html?.tsrc=rss",
-      "published": "2026-12-10T20:56:48Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "energy",
-      "headline": "Sector Update: Energy Stocks Lower in Late Afternoon Trading",
-      "image": null,
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-lower-afternoon-205431462.html?.tsrc=rss",
-      "published": "2026-12-10T20:54:31Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Stock Market Today: Dow Tanks By 1,500 Points On Inflation, AI Woes; Caterpillar, Banks Drop (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-tanks.html?.tsrc=rss",
-      "published": "2026-12-10T20:49:03Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Skydance strikes exclusive partnership with James Cameron\u2019s Lightstorm",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/skydance-james-cameron-lightstorm-deal.html",
-      "published": "2026-12-10T20:48:22Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Defense act containing chip export controls fails to advance in House vote",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/congress-tries-to-squeeze-chip-export-controls-through-year-end-logjam.html",
-      "published": "2026-12-10T20:42:26Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/ibm-quantum-revenue-projection.html",
-      "published": "2026-12-10T20:37:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-      "published": "2026-12-10T20:34:31Z",
       "sentiment": "neutral"
     },
     {
@@ -90,30 +290,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "Prediction markets whiff on Time \u2018Person of the Year\u2019 after Dario Amodei revealed as winner",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-      "published": "2026-12-10T20:22:29Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Jensen Huang outlines new plan to stop Nvidia chip smuggling as he appears before Congress once more",
-      "image": "news-images/74af7df9bed2c47e07a38061.jpg",
-      "link": "https://www.marketwatch.com/story/jensen-huang-outlines-new-plan-to-stop-nvidia-chip-smuggling-as-he-appears-before-congress-once-more-3dfd17f4?mod=mw_rss_topstories",
-      "published": "2026-12-10T20:19:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/new-maserati-plan-includes-chinese-tie-ups-and-an-island-in-dubai.html",
-      "published": "2026-12-10T20:17:50Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Dow down 1,400 in final hour as stocks plummet after CPI inflation data \u2014 live",
       "image": null,
@@ -122,155 +298,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Art Basel Miami Beach sales signal a top-heavy art market",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/art-basel-miami-beach-sales-signal-a-top-heavy-art-market.html",
-      "published": "2026-12-10T20:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Trump blames Fed board for painful stock market losses: \u2018INSANE!\u2019",
-      "image": null,
-      "link": "https://nypost.com/2026/12/10/business/trump-blames-fed-board-for-painful-stock-market-losses-insane/?.tsrc=rss",
-      "published": "2026-12-10T19:54:58Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/us-budget-deficit-jumped-in-november-now-up-28percent-from-a-year-ago-on-debt-financing-burden.html",
-      "published": "2026-12-10T19:51:51Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "federal",
-      "headline": "Stocks slide as investors face concerns about the sustainability of the AI buildout and brace for prolonged-rate hike cycle",
-      "image": null,
-      "link": "https://www.cnn.com/2026/12/10/business/video/cncpm-wall-street-stocks-slide-artificial-intelligence-investment-boom-federal-reserve-rate-hike?cid=external-feeds_iluminar_yahoo&amp;.tsrc=rss",
-      "published": "2026-12-10T19:50:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
-      "published": "2026-12-10T19:47:19Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I used to avoid returning things. These 3 tips helped me get $135 back this fall.",
-      "image": "news-images/5fad961aed50857d466e4b00.jpg",
-      "link": "https://www.marketwatch.com/story/i-used-to-avoid-returning-things-these-3-tips-helped-me-get-135-back-this-fall-3593c578?mod=mw_rss_topstories",
-      "published": "2026-12-10T19:40:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Stocks tumble as investors fret over inflation and interest rates",
-      "image": null,
-      "link": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/?.tsrc=rss",
-      "published": "2026-12-10T19:36:28Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "tech",
       "headline": "Anthropic's Dario Amodei is Time\u2019s \u2018Person of the Year\u2019 \u2014 and now the face of AI",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=942e6509-b7dc-4c11-979e-e745180ab55c&amp;mod=mw_rss_bulletins",
       "published": "2026-12-10T19:33:21Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Update: US Equity Indexes Sink as Core Inflation Supports Fed's Hawkish Thesis While West Virginia Datacenter Buildout Halted",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-sink-core-192646839.html?.tsrc=rss",
-      "published": "2026-12-10T19:26:46Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Time magazine\u2019s person of the year Dario Amodei is now the face of AI",
-      "image": "news-images/bbc8bde50ed9780798d4ef3e.jpg",
-      "link": "https://www.marketwatch.com/story/times-person-of-the-year-dario-amodei-is-now-the-face-of-ai-8a904b1e?mod=mw_rss_topstories",
-      "published": "2026-12-10T19:25:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The Dogs of the Dow Are Crushing the S&P 500 This Year. Can They Do It Again in 2027?",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/10/the-dogs-of-the-dow-are-crushing-the-s-and-p-500-this-year-can-they-do-it-again-in-2027/?.tsrc=rss",
-      "published": "2026-12-10T19:22:02Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "international",
-      "headline": "The Iran war is costing American families $2,340 each. The Fed\u2019s rate hikes could make things worse.",
-      "image": "news-images/dce1a2a7ede1f3bc23344742.jpg",
-      "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
-      "published": "2026-12-10T19:21:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-      "image": "news-images/19d54f89e4ba72c1279f6c41.jpg",
-      "link": "https://www.marketwatch.com/story/fed-rate-hikes-are-flattening-the-yield-curve-again-could-a-recession-warning-be-next-e8532034?mod=mw_rss_topstories",
-      "published": "2026-12-10T19:03:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Sector Update: Energy Stocks Lower Thursday Afternoon",
-      "image": null,
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-lower-thursday-184717050.html?.tsrc=rss",
-      "published": "2026-12-10T18:47:17Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
-      "image": "news-images/28434c95017c84abc4c3b7b0.jpg",
-      "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
-      "published": "2026-12-10T18:47:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Caterpillar\u2019s stock weighs down the Dow and shows that AI pressures extend far beyond tech",
-      "image": "news-images/b0e568a673faa3371757ce7d.jpg",
-      "link": "https://www.marketwatch.com/story/caterpillars-stock-weighs-down-the-dow-and-shows-that-ai-pressures-now-extend-far-beyond-tech-64977bc6?mod=mw_rss_topstories",
-      "published": "2026-12-10T18:41:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Stocks slide as rate hike reality collides with AI worries",
-      "image": null,
-      "link": "https://www.cnn.com/2026/12/10/investing/wall-street-faces-rate-hike-reality?.tsrc=rss",
-      "published": "2026-12-10T18:33:44Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Could you stomach a bitcoin-funded retirement right now?",
-      "image": "news-images/587f3b155ab77c2600553542.jpg",
-      "link": "https://www.marketwatch.com/story/could-you-stomach-a-bitcoin-funded-retirement-right-now-b555c08f?mod=mw_rss_topstories",
-      "published": "2026-12-10T18:21:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Private equity in your 401(k)? Trump says yes. Warren Buffett said no.",
-      "image": "news-images/fa6512829e43a42191ff5862.jpg",
-      "link": "https://www.marketwatch.com/story/private-equity-in-your-401-k-trump-says-yes-warren-buffett-said-no-e6565327?mod=mw_rss_topstories",
-      "published": "2026-12-10T18:20:00Z",
       "sentiment": "neutral"
     },
     {
@@ -288,42 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5f955e1d-2f4c-4b31-9b82-94a15a8092a4&amp;mod=mw_rss_bulletins",
       "published": "2026-12-10T16:34:59Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Dow, S&P 500 and Nasdaq open lower after Nvidia filing, inflation data",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=78e7fdca-ec39-4f7d-8b2b-6698c86f9584&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-10T14:31:15Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "CPI report showed inflation cooled in November: live updates",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ea8d1107-ec77-4689-976e-e9c3a5a07ba8&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-10T13:32:38Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "All-important inflation report just minutes away \u2014 see it here first",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c95ba703-6f6f-4975-8267-0f4923130106&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-10T13:03:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Economic calendar: CPI data at 8:30 a.m. Eastern",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2b6e2131-66eb-432f-b339-1121e7e86bda&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-10T12:24:04Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-10T21:04:06Z",
-  "source_item_count": 67,
+  "newest_item_published": "2026-12-11T06:02:14Z",
+  "source_item_count": 66,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-10T20:59:16Z",
+      "newest": "2026-12-11T06:02:14Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-10T21:00:00Z",
+      "newest": "2026-12-11T00:16:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-10T21:04:06Z",
+      "newest": "2026-12-11T01:00:48Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 17,
-      "fresh": 17,
+      "fetched": 16,
+      "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-10T20:56:48Z",
+      "newest": "2026-12-11T04:48:28Z",
       "ok": true
     }
   }
