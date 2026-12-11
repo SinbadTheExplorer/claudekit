@@ -1,6 +1,102 @@
 {
-  "generated_at": "2026-12-11T18:12:10Z",
+  "generated_at": "2026-12-11T19:12:15Z",
   "headlines": [
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Fall Friday Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-fall-friday-190031893.html?.tsrc=rss",
+      "published": "2026-12-11T19:00:31Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "published": "2026-12-11T19:00:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Congress looks poised to avert a government shutdown \u2014 but get ready for more budget battles next year",
+      "image": "news-images/a2ea3af5332e45273c45964b.jpg",
+      "link": "https://www.marketwatch.com/story/congress-looks-poised-to-avert-a-government-shutdown-but-get-ready-for-more-budget-battles-next-year-d05192e5?mod=mw_rss_topstories",
+      "published": "2026-12-11T18:56:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
+      "published": "2026-12-11T18:52:51Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Today: Nasdaq Jumps After Sell-Off; Cisco Leads Dow, Alkermes Approaches Entry (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "published": "2026-12-11T18:39:34Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "TikTok\u2019s Tyler Gardner shares the key to rebalancing your portfolio \u2014 and it takes as little as 60 seconds",
+      "image": "news-images/a4f59c95cbfe9a6f9884029d.jpg",
+      "link": "https://www.marketwatch.com/story/tiktoks-tyler-gardner-shares-the-key-to-rebalancing-your-portfolio-and-it-takes-as-little-as-60-seconds-1bcd44fd?mod=mw_rss_topstories",
+      "published": "2026-12-11T18:35:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Is it time to take Buffett\u2019s advice to \u2018be greedy\u2019 while tech and AI fears run high?",
+      "image": "news-images/28c907b315d3548cfbcc9f14.jpg",
+      "link": "https://www.marketwatch.com/story/is-it-time-to-take-buffetts-advice-to-be-greedy-while-tech-and-ai-fears-run-high-2c37e412?mod=mw_rss_topstories",
+      "published": "2026-12-11T18:34:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-181843624.html?.tsrc=rss",
+      "published": "2026-12-11T18:18:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Trump blames the Federal Reserve for stocks slumping. Is he right?",
+      "image": null,
+      "link": "https://www.cbsnews.com/news/trump-stock-market-selloff-federal-reserve-warsh/?.tsrc=rss",
+      "published": "2026-12-11T18:17:28Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "international",
+      "headline": "Gadi Eisenkot\u2019s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war",
+      "image": "news-images/4c6c72fbc2ded0d57f27590d.jpg",
+      "link": "https://www.marketwatch.com/story/gadi-eisenkots-rise-to-power-in-israel-is-sending-oil-prices-tumbling-as-traders-hedge-bets-on-end-to-iran-war-2581a839?mod=mw_rss_topstories",
+      "published": "2026-12-11T18:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Why the Fed changed its tune on inflation and started talking tough on rates",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7a3ebab1-e530-4aa2-ae90-fd96edd14aac&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-11T18:10:26Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Indexes Bounce Midday Friday After Steep Weekly Declines, Oil Slides Further",
+      "image": null,
+      "link": "https://finance.yahoo.com/news/indexes-bounce-midday-friday-steep-180800056.html?.tsrc=rss",
+      "published": "2026-12-11T18:08:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "international",
       "headline": "Trump says Putin agreed to \u2018Holiday Ceasefire\u2019 in war on Ukraine",
@@ -123,34 +219,10 @@
     },
     {
       "category": "other",
-      "headline": "I\u2019m 68 and giving my grandkids money when they turn 25 \u2014 and the rest when I die. Here\u2019s why.",
-      "image": "news-images/0b3a321ccebd2aa1b5d31bc0.jpg",
-      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
-      "published": "2026-12-11T17:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Millions of Anthropic shares will land in \u2018Trump accounts,\u2019 co-founder says",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=913d4681-a669-4a9f-a2a8-ea598a9549c5&amp;mod=mw_rss_bulletins",
       "published": "2026-12-11T17:28:15Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "Medicaid work-rule \u2018grace period\u2019 allows millions to keep health insurance for now",
-      "image": "news-images/63742bc29a2990a93793339f.jpg",
-      "link": "https://www.marketwatch.com/story/medicaid-work-rule-grace-period-allows-millions-to-keep-health-insurance-for-now-bb24b5e4?mod=mw_rss_topstories",
-      "published": "2026-12-11T17:24:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Millions of Anthropic shares are set to land in \u2018Trump accounts,\u2019 following SpaceX\u2019s lead",
-      "image": "news-images/0e5140596cfa2a742856256d.jpg",
-      "link": "https://www.marketwatch.com/story/millions-of-anthropic-shares-are-set-to-land-in-trump-accounts-following-spacexs-lead-d9a58258?mod=mw_rss_topstories",
-      "published": "2026-12-11T17:24:00Z",
       "sentiment": "neutral"
     },
     {
@@ -170,28 +242,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-      "image": "news-images/de429afe387cd56672fad7c1.jpg",
-      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "published": "2026-12-11T17:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Samsung and SK Hynix Shares Tumble After Wall Street\u2019s Tech Selloff on AI Financing Concerns",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/samsung-sk-hynix-shares-tumble-171330809.html?.tsrc=rss",
       "published": "2026-12-11T17:13:30Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Update: US Equity Indexes Rebound Following Thursday's Brutal Sell-Off as Consumer Discretionary Jumps",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rebound-following-171104416.html?.tsrc=rss",
-      "published": "2026-12-11T17:11:04Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -203,58 +259,10 @@
     },
     {
       "category": "tech",
-      "headline": "Stock Market Today: Nasdaq Jumps After Sell-Off; Broadcom, Shopify, Meta Lead Nasdaq-100 (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/a26165e1-cc34-38e9-b6f2-cf2bfe478853/stock-market-today%3A-nasdaq.html?.tsrc=rss",
-      "published": "2026-12-11T17:03:12Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Dow Jones Today: What Investors Should Watch Before the Closing Bell Today",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/11/dow-jones-today-what-investors-should-watch-before-the-closing-bell-today/?.tsrc=rss",
-      "published": "2026-12-11T16:52:31Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus Heading Into Noon Trading",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/11/stock-market-today-dow-sp-500-and-nasdaq-in-focus-heading-into-noon-trading/?.tsrc=rss",
-      "published": "2026-12-11T16:48:59Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Is it rude to skip your work holiday party? Etiquette experts say it\u2019s \u2018mandatory fun\u2019",
-      "image": null,
-      "link": "https://www.cnbc.com/make-it/2026/12/11/skip-company-holiday-party-etiquette.html",
-      "published": "2026-12-11T16:45:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "A tweak in Nvidia\u2019s supply model could mean a decrease in revenue",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dd253ef0-ea14-4698-9789-5f35c5ba0c4f&amp;mod=mw_rss_bulletins",
       "published": "2026-12-11T16:42:20Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-plunges-5-175-164057460.html?.tsrc=rss",
-      "published": "2026-12-11T16:40:57Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
-      "published": "2026-12-11T16:39:10Z",
       "sentiment": "neutral"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=95793b10-bbf1-4d14-bd1e-c3cce43f38d2&amp;mod=mw_rss_bulletins",
       "published": "2026-12-10T21:50:24Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Dow closes nearly 1,600 points lower as U.S. stocks plummet after inflation data",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f1955bab-f0c3-4439-a705-92b29c3d9995&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-10T21:04:06Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-11T18:05:32Z",
+  "newest_item_published": "2026-12-11T19:00:31Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-11T18:05:32Z",
+      "newest": "2026-12-11T19:00:01Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-11T18:01:00Z",
+      "newest": "2026-12-11T18:56:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-11T17:28:15Z",
+      "newest": "2026-12-11T18:10:26Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-11T17:54:45Z",
+      "newest": "2026-12-11T19:00:31Z",
       "ok": true
     }
   }
