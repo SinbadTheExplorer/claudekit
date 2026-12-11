@@ -11,48 +11,48 @@
     "cpi_yoy": {
       "cadence": "monthly",
       "class": "measured",
-      "published": null,
-      "ref_date": "2026-09-01",
+      "published": "2026-12-10",
+      "ref_date": "2026-11-01",
       "source": "FRED CPILFESL",
-      "value": 2.6
+      "value": 2.9
     },
     "dow": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-09",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-10",
       "source": "Yahoo ^DJI",
-      "value": 50735.17
+      "value": 49148.59
     },
     "dxy": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-09",
+      "published": "2026-12-11",
+      "ref_date": "2026-12-11",
       "source": "Yahoo DX-Y.NYB",
-      "value": 104.58
+      "value": 105.62
     },
     "fed_bs": {
       "cadence": "weekly",
       "class": "measured",
-      "published": "2026-12-03",
-      "ref_date": "2026-12-02",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-09",
       "source": "FRED WALCL",
-      "value": 6737773.0
+      "value": 6743107.0
     },
     "fed_decision_kalshi": {
       "cadence": "fomc",
       "class": "measured",
-      "published": "2026-12-10",
-      "ref_date": "2026-12-10",
+      "published": "2026-12-11",
+      "ref_date": "2026-12-11",
       "source": "Kalshi KXFED ladder, bucketed against FRED DFEDTARU",
       "value": {
         "buckets": {
           "cut25": 0.0,
-          "cut50plus": 0.03,
+          "cut50plus": 0.02,
           "hike25": 0.28,
-          "hike50plus": 0.695,
-          "hold": 0.005
+          "hike50plus": 0.705,
+          "hold": 0.0
         },
         "current_upper": 4.0,
         "event": "KXFED-27JAN",
@@ -62,32 +62,32 @@
     "ffr": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-08",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-09",
       "source": "FRED DFF",
       "value": 3.89
     },
     "gold_px": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-10",
-      "ref_date": "2026-12-10",
+      "published": "2026-12-11",
+      "ref_date": "2026-12-11",
       "source": "Yahoo GC=F",
-      "value": 3846.2
+      "value": 3668.3
     },
     "hy_oas": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-08",
-      "ref_date": "2026-12-08",
+      "published": "2026-12-09",
+      "ref_date": "2026-12-09",
       "source": "FRED BAMLH0A0HYM2",
-      "value": 3.6
+      "value": 3.65
     },
     "ig_oas": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-08",
-      "ref_date": "2026-12-08",
+      "published": "2026-12-09",
+      "ref_date": "2026-12-09",
       "source": "FRED BAMLC0A0CM",
       "value": 0.95
     },
@@ -102,18 +102,18 @@
     "mortgage_30y": {
       "cadence": "weekly",
       "class": "measured",
-      "published": "2026-12-03",
-      "ref_date": "2026-12-03",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-10",
       "source": "FRED MORTGAGE30US",
-      "value": 7.21
+      "value": 7.23
     },
     "nasdaq": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-09",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-10",
       "source": "Yahoo ^IXIC",
-      "value": 24063.38
+      "value": 23334.34
     },
     "nfci": {
       "cadence": "weekly",
@@ -134,50 +134,50 @@
     "rrp": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-09",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-10",
       "source": "FRED RRPONTSYD",
-      "value": 0.3
+      "value": 2.6
     },
     "sofr": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-08",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-09",
       "source": "FRED SOFR",
       "value": 3.91
     },
     "spx": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-09",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-10",
       "source": "Yahoo ^GSPC",
-      "value": 7258.07
+      "value": 7046.57
     },
     "tbill_3m": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-08",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-09",
       "source": "FRED DTB3",
       "value": 4.26
     },
     "us10y": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-08",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-09",
       "source": "FRED DGS10",
-      "value": 5.01
+      "value": 4.92
     },
     "us2y": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-08",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-09",
       "source": "FRED DGS2",
-      "value": 4.83
+      "value": 4.78
     },
     "usd_reserve_share": {
       "cadence": "quarterly",
@@ -190,10 +190,10 @@
     "vix": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-08",
-      "ref_date": "2026-12-08",
+      "published": "2026-12-09",
+      "ref_date": "2026-12-09",
       "source": "FRED VIXCLS",
-      "value": 21.8
+      "value": 20.7
     },
     "wti_px": {
       "cadence": "daily",
@@ -206,68 +206,46 @@
     "xle": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-09",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-10",
       "source": "Yahoo XLE",
-      "value": 62.82
+      "value": 61.79
     },
     "xlf": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-09",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-10",
       "source": "Yahoo XLF",
-      "value": 56.2
+      "value": 54.67
     },
     "xlk": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-09",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-10",
       "source": "Yahoo XLK",
-      "value": 160.87
+      "value": 154.2
     },
     "xlp": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-09",
-      "ref_date": "2026-12-09",
+      "published": "2026-12-10",
+      "ref_date": "2026-12-10",
       "source": "Yahoo XLP",
-      "value": 91.39
+      "value": 89.91
     }
   },
-  "generated_at": "2026-12-10T00:45:16Z",
+  "generated_at": "2026-12-11T03:14:44Z",
   "history": {
     "2025-12-01": {
       "cpi_yoy": 2.6,
       "m2": 22328.8,
       "nfp_mom": -17.0
     },
-    "2025-12-09": {
-      "dxy": 99.22,
-      "gold_px": 4236.2
-    },
     "2025-12-10": {
-      "dow": 48057.75,
       "dxy": 98.79,
-      "fed_bs": 6539303.0,
-      "ffr": 3.89,
-      "gold_px": 4224.7,
-      "hy_oas": 2.91,
-      "ig_oas": 0.78,
-      "nasdaq": 23654.15,
-      "rrp": 5.0,
-      "sofr": 3.9,
-      "spx": 6886.68,
-      "tbill_3m": 3.6,
-      "us10y": 4.13,
-      "us2y": 3.54,
-      "vix": 15.8,
-      "wti_px": 58.67,
-      "xle": 46.18,
-      "xlf": 53.89,
-      "xlk": 148.73,
-      "xlp": 78.22
+      "gold_px": 4224.7
     },
     "2025-12-11": {
       "dow": 48704.01,
@@ -5463,6 +5441,7 @@
       "ffr": 3.88
     },
     "2026-11-01": {
+      "cpi_yoy": 2.9,
       "ffr": 3.88,
       "nfp_mom": -6.0
     },
@@ -6060,17 +6039,41 @@
     },
     "2026-12-09": {
       "dow": 50735.17,
-      "dxy": 104.58,
+      "dxy": 104.65,
+      "fed_bs": 6743107.0,
+      "ffr": 3.89,
+      "gold_px": 3801.8,
+      "hy_oas": 3.65,
+      "ig_oas": 0.95,
       "nasdaq": 24063.38,
       "rrp": 0.3,
+      "sofr": 3.91,
       "spx": 7258.07,
+      "tbill_3m": 4.26,
+      "us10y": 4.92,
+      "us2y": 4.78,
+      "vix": 20.7,
       "xle": 62.82,
       "xlf": 56.2,
       "xlk": 160.87,
       "xlp": 91.39
     },
     "2026-12-10": {
-      "gold_px": 3846.2
+      "dow": 49148.59,
+      "dxy": 105.67,
+      "gold_px": 3745.8,
+      "mortgage_30y": 7.23,
+      "nasdaq": 23334.34,
+      "rrp": 2.6,
+      "spx": 7046.57,
+      "xle": 61.79,
+      "xlf": 54.67,
+      "xlk": 154.2,
+      "xlp": 89.91
+    },
+    "2026-12-11": {
+      "dxy": 105.62,
+      "gold_px": 3668.3
     }
   },
   "schema": 2
