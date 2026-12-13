@@ -3,10 +3,10 @@
     "cb_gold_reserves": {
       "cadence": "monthly",
       "class": "measured",
-      "published": "2026-07-31",
-      "ref_date": "2026-07-31",
+      "published": "2026-10-31",
+      "ref_date": "2026-10-31",
       "source": "IMF IRFCL (top-11 public holders, summed)",
-      "value": 25166.2
+      "value": 25237.9
     },
     "cpi_yoy": {
       "cadence": "monthly",
@@ -43,16 +43,16 @@
     "fed_decision_kalshi": {
       "cadence": "fomc",
       "class": "measured",
-      "published": "2026-12-12",
-      "ref_date": "2026-12-12",
+      "published": "2026-12-13",
+      "ref_date": "2026-12-13",
       "source": "Kalshi KXFED ladder, bucketed against FRED DFEDTARU",
       "value": {
         "buckets": {
           "cut25": 0.0,
           "cut50plus": 0.025,
-          "hike25": 0.72,
+          "hike25": 0.74,
           "hike50plus": 0.025,
-          "hold": 0.24
+          "hold": 0.22
         },
         "current_upper": 4.25,
         "event": "KXFED-27JAN",
@@ -73,7 +73,7 @@
       "published": "2026-12-11",
       "ref_date": "2026-12-11",
       "source": "Yahoo GC=F",
-      "value": 3753.4
+      "value": 3743.7
     },
     "hy_oas": {
       "cadence": "daily",
@@ -236,34 +236,19 @@
       "value": 89.28
     }
   },
-  "generated_at": "2026-12-12T03:10:28Z",
+  "generated_at": "2026-12-13T01:56:26Z",
   "history": {
     "2025-12-01": {
       "cpi_yoy": 2.6,
       "m2": 22328.8,
       "nfp_mom": -17.0
     },
-    "2025-12-11": {
-      "dxy": 98.35,
-      "gold_px": 4313.0
-    },
     "2025-12-12": {
       "dow": 48458.05,
       "dxy": 98.4,
-      "ffr": 3.64,
       "gold_px": 4328.3,
-      "hy_oas": 2.91,
-      "ig_oas": 0.8,
       "nasdaq": 23195.17,
-      "nfci": -0.52,
-      "rrp": 0.8,
-      "sofr": 3.67,
       "spx": 6827.41,
-      "tbill_3m": 3.54,
-      "us10y": 4.19,
-      "us2y": 3.52,
-      "vix": 15.7,
-      "wti_px": 57.61,
       "xle": 45.51,
       "xlf": 54.95,
       "xlk": 143.69,
@@ -4411,6 +4396,7 @@
       "ffr": 3.63
     },
     "2026-08-31": {
+      "cb_gold_reserves": 25198.9,
       "dow": 53185.9,
       "dxy": 99.43,
       "ffr": 3.63,
@@ -4897,6 +4883,7 @@
       "xlp": 81.85
     },
     "2026-09-30": {
+      "cb_gold_reserves": 25219.6,
       "dow": 50906.05,
       "dxy": 101.45,
       "fed_bs": 6743031.0,
@@ -5416,6 +5403,7 @@
       "xlp": 89.42
     },
     "2026-10-31": {
+      "cb_gold_reserves": 25237.9,
       "ffr": 3.88
     },
     "2026-11-01": {
@@ -6059,8 +6047,8 @@
     },
     "2026-12-11": {
       "dow": 48993.88,
-      "dxy": 105.49,
-      "gold_px": 3753.4,
+      "dxy": 105.51,
+      "gold_px": 3743.7,
       "nasdaq": 23587.96,
       "rrp": 0.4,
       "spx": 7066.17,
