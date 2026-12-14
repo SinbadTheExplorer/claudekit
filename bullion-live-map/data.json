@@ -27,10 +27,10 @@
     "dxy": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-11",
-      "ref_date": "2026-12-11",
+      "published": "2026-12-14",
+      "ref_date": "2026-12-14",
       "source": "Yahoo DX-Y.NYB",
-      "value": 105.49
+      "value": 105.53
     },
     "fed_bs": {
       "cadence": "weekly",
@@ -43,16 +43,16 @@
     "fed_decision_kalshi": {
       "cadence": "fomc",
       "class": "measured",
-      "published": "2026-12-13",
-      "ref_date": "2026-12-13",
+      "published": "2026-12-14",
+      "ref_date": "2026-12-14",
       "source": "Kalshi KXFED ladder, bucketed against FRED DFEDTARU",
       "value": {
         "buckets": {
-          "cut25": 0.0,
+          "cut25": 0.005,
           "cut50plus": 0.025,
-          "hike25": 0.74,
-          "hike50plus": 0.025,
-          "hold": 0.22
+          "hike25": 0.75,
+          "hike50plus": 0.03,
+          "hold": 0.21
         },
         "current_upper": 4.25,
         "event": "KXFED-27JAN",
@@ -70,10 +70,10 @@
     "gold_px": {
       "cadence": "daily",
       "class": "measured",
-      "published": "2026-12-11",
-      "ref_date": "2026-12-11",
+      "published": "2026-12-14",
+      "ref_date": "2026-12-14",
       "source": "Yahoo GC=F",
-      "value": 3743.7
+      "value": 3744.7
     },
     "hy_oas": {
       "cadence": "daily",
@@ -236,7 +236,7 @@
       "value": 89.28
     }
   },
-  "generated_at": "2026-12-13T01:56:26Z",
+  "generated_at": "2026-12-14T01:43:37Z",
   "history": {
     "2025-12-01": {
       "cpi_yoy": 2.6,
@@ -245,17 +245,12 @@
     },
     "2025-12-12": {
       "dow": 48458.05,
-      "dxy": 98.4,
-      "gold_px": 4328.3,
       "nasdaq": 23195.17,
       "spx": 6827.41,
       "xle": 45.51,
       "xlf": 54.95,
       "xlk": 143.69,
       "xlp": 79.42
-    },
-    "2025-12-13": {
-      "ffr": 3.64
     },
     "2025-12-14": {
       "ffr": 3.64
@@ -6056,6 +6051,10 @@
       "xlf": 54.31,
       "xlk": 156.07,
       "xlp": 89.28
+    },
+    "2026-12-14": {
+      "dxy": 105.53,
+      "gold_px": 3744.7
     }
   },
   "schema": 2
