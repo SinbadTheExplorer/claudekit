@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-14T18:12:06Z",
+  "generated_at": "2026-12-14T19:12:16Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
+      "image": "news-images/23164def01121635fb72b80e.jpg",
+      "link": "https://www.marketwatch.com/story/retirement-services-company-athene-is-latest-victim-of-sweeping-cyberattacks-compromising-personal-data-99e1c6d1?mod=mw_rss_topstories",
+      "published": "2026-12-14T19:07:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Decline as Communication Services, Technology Weigh on Investor Sentiment",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-decline-communication-185814069.html?.tsrc=rss",
+      "published": "2026-12-14T18:58:14Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Softer Monday Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-softer-monday-185712423.html?.tsrc=rss",
+      "published": "2026-12-14T18:57:12Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Boeing to cut more than 800 workers in Washington state",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+      "published": "2026-12-14T18:56:51Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/texas-ai-articial-intelligence-data-center-electric-grid-demand.html",
+      "published": "2026-12-14T18:48:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Skids As Boeing Dives; This Chip Leader, Pharma Play Test Entries (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-skids.html?.tsrc=rss",
+      "published": "2026-12-14T18:47:57Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+      "published": "2026-12-14T18:46:10Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Why value investor Bill Nygren says the S&P 500 should not be your only investment",
+      "image": "news-images/1fe7474ec4543c6c446e5152.jpg",
+      "link": "https://www.marketwatch.com/story/why-bill-nygren-says-the-s-p-500-should-not-be-your-only-stock-holding-5da57ab2?mod=mw_rss_topstories",
+      "published": "2026-12-14T18:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "They landed jobs in one of the worst markets for new grads in years. Here\u2019s how.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f73c703a-ff37-4921-b292-a9327e151db0&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-14T18:33:10Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "What is P-256 \u2014 and why are banks, governments and Big Tech on high alert",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
+      "published": "2026-12-14T18:18:13Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Update: US Equity Indexes Retreat in Midday Trading",
@@ -24,14 +104,6 @@
       "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
       "published": "2026-12-14T17:51:44Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "industrials",
-      "headline": "Stock Market Today: Dow Turns Lower As Boeing Dives; This 'Top Pick' Clears Entry (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-turns.html?.tsrc=rss",
-      "published": "2026-12-14T17:50:16Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -70,7 +142,7 @@
       "headline": "Where Are the Dip Buyers When You Need Them?",
       "image": null,
       "link": "https://finance.yahoo.com/m/f0373c3d-a83b-3ae1-a662-7758d3c36495/where-are-the-dip-buyers-when.html?.tsrc=rss",
-      "published": "2026-12-14T17:15:10Z",
+      "published": "2026-12-14T17:19:18Z",
       "sentiment": "neutral"
     },
     {
@@ -83,18 +155,10 @@
     },
     {
       "category": "other",
-      "headline": "My mother left me her jewelry 10 years ago. My sister now wants proof it\u2019s mine. How can I fight back?",
+      "headline": "My late mother promised me her jewelry 10 years ago \u2014 now my sister wants \u2018proof.\u2019 What can I do?",
       "image": "news-images/5a28cff8760de6cceb318bd8.jpg",
       "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
       "published": "2026-12-14T17:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Jim Cramer says these are two stocks to buy for your kids",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
-      "published": "2026-12-14T16:57:26Z",
       "sentiment": "neutral"
     },
     {
@@ -210,76 +274,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Inside Marc Benioff\u2019s race to save Salesforce from existential software doom",
-      "image": "news-images/0ae1c4ad343bb92d3d82b494.jpg",
-      "link": "https://www.marketwatch.com/story/inside-marc-benioffs-race-to-save-salesforce-from-existential-software-doom-822cb488?mod=mw_rss_topstories",
-      "published": "2026-12-14T14:55:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "It's a Busy Week on Wall Street. Any Surprises Could Threaten a Santa Rally.",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/faf090cf-8bf5-33c1-b293-88c4757043e4/it%27s-a-busy-week-on-wall.html?.tsrc=rss",
-      "published": "2026-12-14T14:43:03Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
-      "published": "2026-12-14T14:40:55Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 \u2014 and now even Apple is showing signs of breakdown",
-      "image": "news-images/ef14903b358130c56919345a.jpg",
-      "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
-      "published": "2026-12-14T14:38:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
-      "published": "2026-12-14T14:35:08Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Big Week of Data and G20 News, but Starting Quietly",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/policy/articles/big-week-data-g20-news-143500223.html?.tsrc=rss",
-      "published": "2026-12-14T14:35:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump\u2019s G20",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
-      "published": "2026-12-14T14:32:45Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Dow, S&P 500 and Nasdaq open modestly higher after weekly losses",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e679e5f2-5bfd-4a95-bedf-addfbf50b1fe&amp;mod=mw_rss_bulletins",
       "published": "2026-12-14T14:31:21Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Beat the Market the Zacks Way: WTRG, BIP, ACN in Focus",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-wtrg-142500411.html?.tsrc=rss",
-      "published": "2026-12-14T14:25:00Z",
-      "sentiment": "bullish"
     },
     {
       "category": "consumer",
@@ -322,16 +322,16 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-14T18:01:56Z",
+  "newest_item_published": "2026-12-14T19:07:00Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 12,
       "error": null,
       "fetched": 30,
-      "fresh": 27,
+      "fresh": 28,
       "label": "CNBC",
-      "newest": "2026-12-14T17:51:44Z",
+      "newest": "2026-12-14T18:56:51Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-14T18:00:00Z",
+      "newest": "2026-12-14T19:07:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 7,
+      "contributed": 8,
       "error": null,
       "fetched": 10,
-      "fresh": 7,
+      "fresh": 8,
       "label": "MW Bulletins",
-      "newest": "2026-12-14T16:18:40Z",
+      "newest": "2026-12-14T18:33:10Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 19,
       "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-14T18:01:56Z",
+      "newest": "2026-12-14T18:58:14Z",
       "ok": true
     }
   }
