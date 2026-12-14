@@ -1,12 +1,76 @@
 {
-  "generated_at": "2026-12-14T17:12:04Z",
+  "generated_at": "2026-12-14T18:12:06Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Update: US Equity Indexes Retreat in Midday Trading",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-retreat-midday-180156281.html?.tsrc=rss",
+      "published": "2026-12-14T18:01:56Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I\u2019m giving my grandkids money when they turn 25 \u2014 and the rest when I die. Is that wise?",
+      "image": "news-images/0b3a321ccebd2aa1b5d31bc0.jpg",
+      "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
+      "published": "2026-12-14T18:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
+      "published": "2026-12-14T17:51:44Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "industrials",
+      "headline": "Stock Market Today: Dow Turns Lower As Boeing Dives; This 'Top Pick' Clears Entry (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-turns.html?.tsrc=rss",
+      "published": "2026-12-14T17:50:16Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-      "published": "2026-12-14T17:05:43Z",
+      "published": "2026-12-14T17:48:53Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Equities Fall Intraday; Boeing Declines Amid Fresh 777X Delay Fears",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-boeing-declines-174458456.html?.tsrc=rss",
+      "published": "2026-12-14T17:44:58Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Midday, Dec. 14: Markets Edge Higher as Tech Steadies, Oracle Gains Ahead of Earnings",
+      "image": null,
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-midday-dec-14-markets-edge-higher-as-tech-steadies-oracle-gains-ahead-of-earnings/?.tsrc=rss",
+      "published": "2026-12-14T17:34:25Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+      "image": "news-images/de429afe387cd56672fad7c1.jpg",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "published": "2026-12-14T17:31:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Where Are the Dip Buyers When You Need Them?",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/f0373c3d-a83b-3ae1-a662-7758d3c36495/where-are-the-dip-buyers-when.html?.tsrc=rss",
+      "published": "2026-12-14T17:15:10Z",
       "sentiment": "neutral"
     },
     {
@@ -39,14 +103,6 @@
       "image": "news-images/694ee9c73b1d1d35f0c1c8be.jpg",
       "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
       "published": "2026-12-14T16:46:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Up, Anthropic Reverses Higher; This 'Top Pick' Chip Stock Clears Entry (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
-      "published": "2026-12-14T16:27:39Z",
       "sentiment": "neutral"
     },
     {
@@ -98,14 +154,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Stellantis plans to idle nine North American plants to cut inventories, costs",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-      "published": "2026-12-14T15:30:36Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "financials",
       "headline": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
       "image": null,
@@ -120,6 +168,14 @@
       "link": "https://finance.yahoo.com/video/anthropic-is-joining-the-nasdaq-100-and-coreweave-is-getting-kicked-out-151705858.html?.tsrc=rss",
       "published": "2026-12-14T15:17:05Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stocks rebound ahead of busy week, Anthropic sees new wave of buy ratings, outages for META & MSFT",
+      "image": null,
+      "link": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html?.tsrc=rss",
+      "published": "2026-12-14T15:14:21Z",
+      "sentiment": "bullish"
     },
     {
       "category": "federal",
@@ -226,67 +282,11 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
-      "published": "2026-12-14T14:21:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/14/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-8/?.tsrc=rss",
-      "published": "2026-12-14T14:15:46Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Wall Street Futures Edge Higher as Technology Stocks Recover and Investors Await Economic Data: Dow Jones, S&P, Nasdaq",
-      "image": null,
-      "link": "https://investorshub.advfn.com/market-news/article/41760/wall-street-futures-edge-higher-as-technology-stocks-recover-and-investors-await-economic-data-dow-jones-sp-nasdaq?.tsrc=rss",
-      "published": "2026-12-14T14:11:33Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Dow Jones, Nasdaq, S&P 500 preview: Unsettled investors eye Micron, Oracle results",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-nasdaq-p-500-141031415.html?.tsrc=rss",
-      "published": "2026-12-14T14:10:31Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Update: US Equity Futures Rise Slightly Pre-Bell as Traders Assess Last Week's AI-Related Selloff",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-slightly-135249790.html?.tsrc=rss",
-      "published": "2026-12-14T13:52:49Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "The S&P 500 will rise 21% next year, according to these strategists. Here\u2019s what investors are getting wrong about tech stocks.",
-      "image": "news-images/bd0955e7e3399f0f1d27bb4f.jpg",
-      "link": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
-      "published": "2026-12-14T13:11:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "consumer",
       "headline": "Economic calendar: Manufacturing, retail-sales, housing data this week",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=027aa6f2-f3f8-405c-9c9a-c761d6fb670c&amp;mod=mw_rss_bulletins",
       "published": "2026-12-14T13:00:43Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
-      "image": "news-images/ebdf59950c77fa87f1d77ab2.jpg",
-      "link": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
-      "published": "2026-12-14T12:15:00Z",
       "sentiment": "neutral"
     },
     {
@@ -322,16 +322,16 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-14T17:05:43Z",
+  "newest_item_published": "2026-12-14T18:01:56Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
-      "contributed": 13,
+      "contributed": 12,
       "error": null,
       "fetched": 30,
       "fresh": 27,
       "label": "CNBC",
-      "newest": "2026-12-14T17:05:43Z",
+      "newest": "2026-12-14T17:51:44Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-14T17:00:00Z",
+      "newest": "2026-12-14T18:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -353,12 +353,12 @@
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 19,
       "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-14T16:27:39Z",
+      "newest": "2026-12-14T18:01:56Z",
       "ok": true
     }
   }
