@@ -1,28 +1,268 @@
 {
-  "generated_at": "2026-12-12T06:29:40Z",
+  "generated_at": "2026-12-14T13:12:06Z",
   "headlines": [
     {
-      "category": "healthcare",
-      "headline": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
-      "image": "news-images/e7317852c4aaef27a0a16b7a.jpg",
-      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-      "published": "2026-12-12T02:30:00Z",
-      "sentiment": "neutral"
+      "category": "other",
+      "headline": "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/lisa-cook-kevin-hassett-doj-investigation-fed.html",
+      "published": "2026-12-14T13:10:49Z",
+      "sentiment": "bullish"
     },
     {
-      "category": "federal",
-      "headline": "Senate passes funding bill, averting government shutdown with hours to spare",
+      "category": "tech",
+      "headline": "Meta outage disrupts Instagram, Facebook and WhatsApp",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-      "published": "2026-12-12T02:05:02Z",
+      "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
+      "published": "2026-12-14T13:08:19Z",
       "sentiment": "neutral"
     },
     {
       "category": "other",
-      "headline": "Jim Cramer gives Costco investors blunt advice after $30 payout",
+      "headline": "Stock Market Today: Dow Rises But Anthropic Tumbles Ahead Of Firm's IPO Lockup Expiration (Live Coverage)",
       "image": null,
-      "link": "https://www.thestreet.com/investing/stocks/jim-cramer-gives-costco-investors-blunt-advice-after-30-payout?.tsrc=rss",
-      "published": "2026-12-12T02:03:00Z",
+      "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+      "published": "2026-12-14T13:07:16Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+      "published": "2026-12-14T13:01:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Economic calendar: Manufacturing, retail-sales, housing data this week",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=027aa6f2-f3f8-405c-9c9a-c761d6fb670c&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-14T13:00:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "US Equity Futures Rise Slightly Pre-Bell as Traders Assess Last Week's AI-Related Selloff",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-slightly-125739107.html?.tsrc=rss",
+      "published": "2026-12-14T12:57:39Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Equity Futures Mostly Higher as Investors Assess AI Trade, Await Commerce Secretary's Nvidia Testimony",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-futures-mostly-higher-investors-125720000.html?.tsrc=rss",
+      "published": "2026-12-14T12:57:20Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "US Futures Advance Premarket Monday as AI Stocks Stabilize, Investors Brace for Central Bank Decisions",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-futures-advance-premarket-monday-121909404.html?.tsrc=rss",
+      "published": "2026-12-14T12:19:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks are off to their worst December start since 2018. Now comes Oracle.",
+      "image": "news-images/ebdf59950c77fa87f1d77ab2.jpg",
+      "link": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
+      "published": "2026-12-14T12:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html",
+      "published": "2026-12-14T12:13:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
+      "image": "news-images/c920483b84a0151d3fcd5944.jpg",
+      "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+      "published": "2026-12-14T12:07:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html",
+      "published": "2026-12-14T11:57:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "The Triple-A slice of a bond is supposed to be Wall Street\u2019s safest bet. A struggling Syracuse mall proves otherwise.",
+      "image": "news-images/754bb8ef6782afa55d40866f.jpg",
+      "link": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
+      "published": "2026-12-14T11:57:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+      "image": "news-images/8d8c398d535e8fbccd069318.jpg",
+      "link": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
+      "published": "2026-12-14T11:22:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My mother left me her jewelry 10 years ago. My sister now wants proof it\u2019s mine. How can I fight back?",
+      "image": "news-images/5a28cff8760de6cceb318bd8.jpg",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "published": "2026-12-14T11:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Bill Ackman is steering clear of Nvidia\u2019s stock \u2014 and says these three tech giants are much easier to bet on",
+      "image": "news-images/08d332294b93b3db8ad6b903.jpg",
+      "link": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
+      "published": "2026-12-14T11:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Morgan Stanley strategist says peak hawkishness is serving up a second \u2018fat pitch\u2019 for stocks",
+      "image": "news-images/a33c6f77ddfb3695ca987cde.jpg",
+      "link": "https://www.marketwatch.com/story/morgan-stanley-strategist-says-peak-hawkishness-is-serving-up-a-second-fat-pitch-for-stocks-e6f6bc9e?mod=mw_rss_topstories",
+      "published": "2026-12-14T11:04:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers\u2019 private credit bets",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/private-credit-life-insurance-hedge-fund.html",
+      "published": "2026-12-14T10:45:51Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+      "image": "news-images/694ee9c73b1d1d35f0c1c8be.jpg",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "published": "2026-12-14T10:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "UK says Russia \u2018almost certainly\u2019 behind energy cyberattack",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
+      "published": "2026-12-14T10:08:57Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 \u2014 and now even Apple is showing signs of breakdown",
+      "image": "news-images/ef14903b358130c56919345a.jpg",
+      "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
+      "published": "2026-12-14T10:04:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Fed Chair Kevin Warsh Just Put Wall Street on Notice, and Things May Get Ugly for the Stock Market in 2027",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/14/fed-chair-kevin-warsh-just-put-wall-street-on-notice-things-get-ugly-for-stock-market-in-2027/?.tsrc=rss",
+      "published": "2026-12-14T09:26:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher with Oracle earnings, AI trade in focus",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-ai-trade-jitters-linger-090000368.html?.tsrc=rss",
+      "published": "2026-12-14T09:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html",
+      "published": "2026-12-14T08:57:27Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Microsoft president warns lack of public trust could hold back AI innovation",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/microsoft-ai-safety-public-trust.html",
+      "published": "2026-12-14T07:36:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "published": "2026-12-14T06:49:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
+      "published": "2026-12-14T06:27:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
+      "published": "2026-12-14T04:25:20Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "financials",
+      "headline": "US futures tick higher ahead of busy week for Wall Street",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-gain-wall-041905718.html?.tsrc=rss",
+      "published": "2026-12-14T04:19:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html?.tsrc=rss",
+      "published": "2026-12-14T04:05:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data \u2014 VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
+      "image": null,
+      "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-weekly-loss-markets-await-key-inflation-data-vktx-pfg-ccmp-arm-flut-stocks-in-focus/cN5v0SAR9C4?.tsrc=rss",
+      "published": "2026-12-14T03:24:56Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
+      "published": "2026-12-14T03:13:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
+      "image": null,
+      "link": "https://beincrypto.com/stock-futures-rise-oracle-earnings/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
+      "published": "2026-12-14T01:13:04Z",
       "sentiment": "neutral"
     },
     {
@@ -30,335 +270,95 @@
       "headline": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
       "image": "news-images/1d1bb40cf2ca8f3a6c1444cf.jpg",
       "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "published": "2026-12-12T02:01:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
-      "image": "news-images/de429afe387cd56672fad7c1.jpg",
-      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-      "published": "2026-12-12T01:31:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Netflix\u2019s World Cup deal shows it\u2019s getting serious about sports, but analysts question the payoff",
-      "image": "news-images/1cd5b636a55ec5ea40b44047.jpg",
-      "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-      "published": "2026-12-12T01:02:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Review & Preview: Baby Bounce",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/4ece2b20-e605-3106-be9d-2ddda54a8dc9/review-%26-preview%3A-baby-bounce.html?.tsrc=rss",
-      "published": "2026-12-12T00:55:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-      "published": "2026-12-12T00:45:12Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures%3A-market.html?.tsrc=rss",
-      "published": "2026-12-11T23:52:32Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html",
-      "published": "2026-12-11T23:39:15Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "World Cup deal shows Netflix is serious about sports. But is it worth the cost?",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=20fee33d-a1bc-493a-9e41-30291b40a1c4&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-11T23:32:48Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Is the money in my 401(k) safe? What to know about Principal Financial lockdown.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=83670c7f-2a90-4523-983e-ce0a2b36efc0&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-11T23:25:11Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Perimeter Group Set to Join S&P SmallCap 600",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/perimeter-group-set-join-p-231300484.html?.tsrc=rss",
-      "published": "2026-12-11T23:13:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Trump\u2019s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/11/nvidia-10-q-jensen-huang-reinstatement-trump-sec.html",
-      "published": "2026-12-11T22:29:18Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia is changing the way it supplies its new chips. Here\u2019s what that could mean for revenue.",
-      "image": "news-images/dbae50606d1a646f00f95b36.jpg",
-      "link": "https://www.marketwatch.com/story/nvidia-is-changing-the-way-it-supplies-its-new-chips-heres-what-that-could-mean-for-revenue-08c2ddaa?mod=mw_rss_topstories",
-      "published": "2026-12-11T22:27:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today, Dec. 11: Broadcom Jumps Nearly 9% as Nasdaq Bounces, but Dow Slips",
-      "image": null,
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/11/stock-market-today-dec-11-broadcom-jumps-nearly-9-as-nasdaq-bounces-but-dow-slips/?.tsrc=rss",
-      "published": "2026-12-11T22:25:17Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Principal Financial\u2019s stock tumbles as Wall Street wakes up to cyber incident locking thousands of employees from their 401(k) plans",
-      "image": "news-images/315296d9194d274a9873e0ad.jpg",
-      "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
-      "published": "2026-12-11T22:23:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Ralph Lauren (RL) Beats Stock Market Upswing: What Investors Need to Know",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ralph-lauren-rl-beats-stock-221503920.html?.tsrc=rss",
-      "published": "2026-12-11T22:15:03Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Griffon (GFF) Outpaces Stock Market Gains: What You Should Know",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/griffon-gff-outpaces-stock-market-221503270.html?.tsrc=rss",
-      "published": "2026-12-11T22:15:03Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Dow Inc. (DOW) Stock Falls Amid Market Uptick: What Investors Need to Know",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-inc-dow-stock-falls-221502797.html?.tsrc=rss",
-      "published": "2026-12-11T22:15:02Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Sirius XM (SIRI) Stock Dips While Market Gains: Key Facts",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/sirius-xm-siri-stock-dips-221502592.html?.tsrc=rss",
-      "published": "2026-12-11T22:15:02Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Honeywell International Inc. (HON) Exceeds Market Returns: Some Facts to Consider",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/honeywell-international-inc-hon-exceeds-221502090.html?.tsrc=rss",
-      "published": "2026-12-11T22:15:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The 5 most-traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "image": "news-images/a79054bb71178d3d6d431b9d.jpg",
-      "link": "https://www.marketwatch.com/story/the-5-most-traded-s-p-500-stocks-during-overnight-hours-since-23-5-trading-began-8f11cc07?mod=mw_rss_topstories",
-      "published": "2026-12-11T22:08:00Z",
+      "published": "2026-12-13T18:15:00Z",
       "sentiment": "neutral"
     },
     {
       "category": "federal",
-      "headline": "10-year Treasury yield is falling fast as investors flip between relief and fear",
+      "headline": "The Fed has suddenly started talking tough on inflation. And here\u2019s why.",
       "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f16e096b-e957-4ea4-a4a6-71b5f109bacd&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-11T22:05:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "ConocoPhillips (COP) Stock Sinks As Market Gains: What You Should Know",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/conocophillips-cop-stock-sinks-market-220002948.html?.tsrc=rss",
-      "published": "2026-12-11T22:00:02Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "AppFolio (APPF) Stock Slides as Market Rises: Facts to Know Before You Trade",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/appfolio-appf-stock-slides-market-220002902.html?.tsrc=rss",
-      "published": "2026-12-11T22:00:02Z",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a969390b-1844-4ac9-a703-3bd818cfcfde&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-13T15:58:38Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "My husband\u2019s family cut us out of his grandmother\u2019s will and ghosted us. How can we get justice?",
-      "image": "news-images/0f473edc750679b900a4ff61.jpg",
-      "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-      "published": "2026-12-11T22:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
-      "published": "2026-12-11T21:43:24Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Principal outage: What to know as millions of customers can\u2019t access 401(k)s",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/09/principal-outage-account-access.html",
-      "published": "2026-12-11T21:42:31Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/11/principal-401k-outage-company-notices.html",
-      "published": "2026-12-11T21:41:41Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "The 10-year Treasury yield is falling fast in December as investors flip between relief and fear",
-      "image": "news-images/6887269bf91087fab554d7bd.jpg",
-      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-falling-fast-in-december-as-investors-flip-between-relief-and-fear-c25de9fb?mod=mw_rss_topstories",
-      "published": "2026-12-11T21:41:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "The 5 most traded S&P 500 stocks during overnight hours since 23/5 trading began",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=aba39e6b-dc6f-4859-975d-34f37a4948fb&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-11T21:34:37Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Nasdaq ends sharply higher, Dow sheds 150 points as stocks cap off volatile week",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=69088353-7676-4c75-baa4-802d0eedbe06&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-11T21:03:42Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Nvidia\u2019s Jensen Huang frustrates Congress again. Could Washington oust him?",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0f13bfc7-fe72-4225-8c28-ca68d4071f33&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-11T20:39:31Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Government stock-trading ban tops voters\u2019 priorities as corruption concerns grip U.S.: CNBC survey",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
-      "published": "2026-12-11T20:37:45Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/11/iran-oil-trump-blockade-strait-hormuz.html",
-      "published": "2026-12-11T20:23:20Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Nasdaq up sharply, Dow gives up gains as stocks aim to end rough week higher",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=708f3cc9-a307-4573-a564-c287d7c3898f&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-11T20:04:29Z",
-      "sentiment": "bullish"
     },
     {
       "category": "international",
-      "headline": "Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+      "headline": "The Iran war has cost the typical American family $2,337, says top economist",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
-      "published": "2026-12-11T19:58:33Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Why the Fed changed its tune on inflation and started talking tough on rates",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7a3ebab1-e530-4aa2-ae90-fd96edd14aac&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-11T18:10:26Z",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9cc08a64-54de-4f22-8887-482c2f057515&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-13T15:35:35Z",
       "sentiment": "neutral"
     },
     {
       "category": "other",
-      "headline": "Millions of Anthropic shares will land in \u2018Trump accounts,\u2019 co-founder says",
+      "headline": "Indications that Fed interest-rate policy is already choking off economic growth",
       "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=913d4681-a669-4a9f-a2a8-ea598a9549c5&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-11T17:28:15Z",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=81cd7fc8-e714-4d91-a2d6-95f00de92919&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-13T15:23:37Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Micron may be set to supplant Nvidia as top profit grower among S&P 500",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c3ea929b-429b-4cd1-9034-83a4dd176ac4&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-13T15:09:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Government shutdown averted, but new budget battles loom in new year",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7e224146-ccfd-4bc2-893b-6d13781cf9b9&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-12T14:59:17Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "The next stock-market winners are revealing themselves. Here\u2019s where to look.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d6d7b2e2-6b39-413f-8dc4-b04a93cecb78&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-12T14:07:02Z",
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-12T02:30:00Z",
-  "source_item_count": 68,
+  "newest_item_published": "2026-12-14T13:10:49Z",
+  "source_item_count": 69,
   "sources": {
     "cnbc": {
-      "contributed": 10,
+      "contributed": 13,
       "error": null,
       "fetched": 30,
-      "fresh": 30,
+      "fresh": 25,
       "label": "CNBC",
-      "newest": "2026-12-12T02:05:02Z",
+      "newest": "2026-12-14T13:10:49Z",
       "ok": true
     },
     "marketwatch": {
-      "contributed": 9,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
-      "fresh": 9,
+      "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-12T02:30:00Z",
+      "newest": "2026-12-14T12:15:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 9,
+      "contributed": 7,
       "error": null,
       "fetched": 10,
-      "fresh": 9,
+      "fresh": 7,
       "label": "MW Bulletins",
-      "newest": "2026-12-11T23:32:48Z",
+      "newest": "2026-12-14T13:00:43Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 12,
+      "contributed": 10,
       "error": null,
-      "fetched": 18,
+      "fetched": 19,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-12T02:03:00Z",
+      "newest": "2026-12-14T13:07:16Z",
       "ok": true
     }
   }
