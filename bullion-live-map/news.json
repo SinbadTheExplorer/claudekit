@@ -1,6 +1,70 @@
 {
-  "generated_at": "2026-12-14T16:12:05Z",
+  "generated_at": "2026-12-14T17:12:04Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+      "published": "2026-12-14T17:05:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "published": "2026-12-14T17:00:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My mother left me her jewelry 10 years ago. My sister now wants proof it\u2019s mine. How can I fight back?",
+      "image": "news-images/5a28cff8760de6cceb318bd8.jpg",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "published": "2026-12-14T17:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jim Cramer says these are two stocks to buy for your kids",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
+      "published": "2026-12-14T16:57:26Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+      "image": "news-images/694ee9c73b1d1d35f0c1c8be.jpg",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "published": "2026-12-14T16:46:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Up, Anthropic Reverses Higher; This 'Top Pick' Chip Stock Clears Entry (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
+      "published": "2026-12-14T16:27:39Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Inside Marc Benioff\u2019s race to save Salesforce from software doom",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a37d908a-22a2-42be-abea-f27642c74b99&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-14T16:18:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "The Anthropic post-IPO quiet period is over. Here\u2019s how Wall Street banks are valuing the AI giant.",
+      "image": "news-images/c920483b84a0151d3fcd5944.jpg",
+      "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
+      "published": "2026-12-14T16:11:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
@@ -31,14 +95,6 @@
       "image": "news-images/588b021373929006c9a4d3b5.jpg",
       "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
       "published": "2026-12-14T15:39:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Up, Anthropic Reverses Higher; Telecom, Software Stocks Shine (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-up%2C.html?.tsrc=rss",
-      "published": "2026-12-14T15:31:04Z",
       "sentiment": "neutral"
     },
     {
@@ -179,14 +235,6 @@
     },
     {
       "category": "other",
-      "headline": "Jim Cramer's top 10 things to watch in the stock market Monday",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
-      "published": "2026-12-14T14:15:49Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
       "image": null,
       "link": "https://247wallst.com/investing/2026/12/14/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-8/?.tsrc=rss",
@@ -219,30 +267,6 @@
     },
     {
       "category": "tech",
-      "headline": "Stock Market Today: Nasdaq, S&P 500 Jump in Early Trading as AI Stocks Soar; Micron, Oracle, Tesla Lead Tech Rally",
-      "image": null,
-      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12142026-12377605?.tsrc=rss",
-      "published": "2026-12-14T13:38:13Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Should You Buy Nike Stock Before Dec. 17?",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/14/should-you-buy-nike-stock-before-dec-17/?.tsrc=rss",
-      "published": "2026-12-14T13:35:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market News for Dec 14, 2026",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-14-133200056.html?.tsrc=rss",
-      "published": "2026-12-14T13:32:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "The S&P 500 will rise 21% next year, according to these strategists. Here\u2019s what investors are getting wrong about tech stocks.",
       "image": "news-images/bd0955e7e3399f0f1d27bb4f.jpg",
       "link": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
@@ -263,30 +287,6 @@
       "image": "news-images/ebdf59950c77fa87f1d77ab2.jpg",
       "link": "https://www.marketwatch.com/story/stocks-are-off-to-their-worst-december-start-since-2018-now-comes-oracle-3c234d88?mod=mw_rss_topstories",
       "published": "2026-12-14T12:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "The Anthropic post-IPO quiet period is over. Here\u2019s how Wall Street banks are valuing the AI giant.",
-      "image": "news-images/c920483b84a0151d3fcd5944.jpg",
-      "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
-      "published": "2026-12-14T12:07:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "The Triple-A slice of a bond is supposed to be Wall Street\u2019s safest bet. A struggling Syracuse mall proves otherwise.",
-      "image": "news-images/754bb8ef6782afa55d40866f.jpg",
-      "link": "https://www.marketwatch.com/story/the-triple-a-slice-of-a-bond-is-supposed-to-be-wall-streets-safest-bet-a-struggling-syracuse-mall-proves-otherwise-7649a10f?mod=mw_rss_topstories",
-      "published": "2026-12-14T11:57:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
-      "image": "news-images/8d8c398d535e8fbccd069318.jpg",
-      "link": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
-      "published": "2026-12-14T11:22:00Z",
       "sentiment": "neutral"
     },
     {
@@ -322,16 +322,16 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-14T16:09:06Z",
-  "source_item_count": 68,
+  "newest_item_published": "2026-12-14T17:05:43Z",
+  "source_item_count": 69,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 13,
       "error": null,
       "fetched": 30,
       "fresh": 27,
       "label": "CNBC",
-      "newest": "2026-12-14T16:09:06Z",
+      "newest": "2026-12-14T17:05:43Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-14T15:39:00Z",
+      "newest": "2026-12-14T17:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 6,
+      "contributed": 7,
       "error": null,
       "fetched": 10,
-      "fresh": 6,
+      "fresh": 7,
       "label": "MW Bulletins",
-      "newest": "2026-12-14T14:31:21Z",
+      "newest": "2026-12-14T16:18:40Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 13,
+      "contributed": 10,
       "error": null,
-      "fetched": 18,
-      "fresh": 18,
+      "fetched": 19,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-14T15:31:04Z",
+      "newest": "2026-12-14T16:27:39Z",
       "ok": true
     }
   }
