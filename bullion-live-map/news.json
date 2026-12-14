@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-14T13:12:06Z",
+  "generated_at": "2026-12-14T14:12:06Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "published": "2026-12-14T14:00:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Today: Dow Rises But Anthropic Tumbles Ahead Of Firm's IPO Lockup Expiration (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+      "published": "2026-12-14T13:59:37Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Update: US Equity Futures Rise Slightly Pre-Bell as Traders Assess Last Week's AI-Related Selloff",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-slightly-135249790.html?.tsrc=rss",
+      "published": "2026-12-14T13:52:49Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
+      "published": "2026-12-14T13:43:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "The \u2018stunning\u2019 failure of a stroke-prevention drug is rippling across several biopharma stocks",
+      "image": "news-images/9e7604e4b4fc0761582e3eeb.jpg",
+      "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
+      "published": "2026-12-14T13:42:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "We're selling more shares of a big 2026 winner to protect profits",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/14/were-selling-more-shares-of-a-big-2026-winner-to-protect-profits-.html",
+      "published": "2026-12-14T13:41:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Should You Buy Nike Stock Before Dec. 17?",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/14/should-you-buy-nike-stock-before-dec-17/?.tsrc=rss",
+      "published": "2026-12-14T13:35:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Monday Amid Recovery in Global Stocks",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-equity-133033447.html?.tsrc=rss",
+      "published": "2026-12-14T13:30:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Indices Claw Back Some Losses Friday After a Rough Week of Selling",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/indices-claw-back-losses-friday-131800347.html?.tsrc=rss",
+      "published": "2026-12-14T13:18:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
+      "published": "2026-12-14T13:14:07Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "The S&P 500 will rise 21% next year, according to these strategists. Here\u2019s what investors are getting wrong about tech stocks.",
+      "image": "news-images/bd0955e7e3399f0f1d27bb4f.jpg",
+      "link": "https://www.marketwatch.com/story/the-s-p-500-will-rise-21-next-year-according-to-these-strategists-heres-what-investors-are-getting-wrong-about-tech-stocks-837e23fe?mod=mw_rss_topstories",
+      "published": "2026-12-14T13:11:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Last-minute revelation in Lisa Cook hearing: There\u2019s no DOJ case against her",
@@ -15,22 +103,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/14/facebook-instagram-down-meta-outage.html",
       "published": "2026-12-14T13:08:19Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today: Dow Rises But Anthropic Tumbles Ahead Of Firm's IPO Lockup Expiration (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-rises.html?.tsrc=rss",
-      "published": "2026-12-14T13:07:16Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/nominate-company-cnbc-disruptor-50-list.html",
-      "published": "2026-12-14T13:01:33Z",
       "sentiment": "neutral"
     },
     {
@@ -83,11 +155,19 @@
     },
     {
       "category": "financials",
-      "headline": "The quiet period on Anthropic is over. How Wall Street banks are valuing the AI giant.",
+      "headline": "The Anthropic post-IPO quiet period is over. Here\u2019s how Wall Street banks are valuing the AI giant.",
       "image": "news-images/c920483b84a0151d3fcd5944.jpg",
       "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
       "published": "2026-12-14T12:07:00Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "MARKETS LIVE: Wall Street futures edge higher as Anthropic drops ahead of share lock-up expiry",
+      "image": null,
+      "link": "https://www.proactiveinvestors.com/companies/news/1103459/markets-live-small-cap-round-up-gelion-secures-six-patents-as-scancell-starts-phase-3-melanoma-trial-1103459.html?.tsrc=rss",
+      "published": "2026-12-14T12:00:00Z",
+      "sentiment": "bearish"
     },
     {
       "category": "tech",
@@ -123,7 +203,7 @@
     },
     {
       "category": "tech",
-      "headline": "Bill Ackman is steering clear of Nvidia\u2019s stock \u2014 and says these three tech giants are much easier to bet on",
+      "headline": "Bill Ackman is steering clear of Nvidia\u2019s stock \u2014 and says these three tech giants are easier to bet on",
       "image": "news-images/08d332294b93b3db8ad6b903.jpg",
       "link": "https://www.marketwatch.com/story/bill-ackman-is-steering-clear-of-nvidias-stock-and-says-these-three-tech-giants-are-much-easier-to-bet-on-d4c0de1c?mod=mw_rss_topstories",
       "published": "2026-12-14T11:15:00Z",
@@ -159,14 +239,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
       "published": "2026-12-14T10:08:57Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "A rare Nasdaq-100 pattern has only flashed in four bear markets since 1990 \u2014 and now even Apple is showing signs of breakdown",
-      "image": "news-images/ef14903b358130c56919345a.jpg",
-      "link": "https://www.marketwatch.com/story/a-rare-nasdaq-100-pattern-has-only-flashed-in-four-bear-markets-since-1990-and-now-even-apple-is-showing-signs-of-breakdown-f65bc1f4?mod=mw_rss_topstories",
-      "published": "2026-12-14T10:04:00Z",
       "sentiment": "neutral"
     },
     {
@@ -210,70 +282,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/trump-g20-tariffs-india-canada-trade.html",
-      "published": "2026-12-14T06:27:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-      "published": "2026-12-14T04:25:20Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "financials",
-      "headline": "US futures tick higher ahead of busy week for Wall Street",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-gain-wall-041905718.html?.tsrc=rss",
-      "published": "2026-12-14T04:19:05Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Dow Jones Futures Rise In Battered Market. Oracle, Micron Earnings Ahead.",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-rise-in.html?.tsrc=rss",
-      "published": "2026-12-14T04:05:48Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data \u2014 VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
-      "image": null,
-      "link": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-weekly-loss-markets-await-key-inflation-data-vktx-pfg-ccmp-arm-flut-stocks-in-focus/cN5v0SAR9C4?.tsrc=rss",
-      "published": "2026-12-14T03:24:56Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/boeing-777x-jet-order-us-vietnam.html",
-      "published": "2026-12-14T03:13:05Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Futures Rise as Oracle Earnings Put AI Debt Fears to the Test",
-      "image": null,
-      "link": "https://beincrypto.com/stock-futures-rise-oracle-earnings/?utm_source=yahoo&amp;utm_medium=syndication&amp;.tsrc=rss",
-      "published": "2026-12-14T01:13:04Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-      "image": "news-images/1d1bb40cf2ca8f3a6c1444cf.jpg",
-      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-      "published": "2026-12-13T18:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "The Fed has suddenly started talking tough on inflation. And here\u2019s why.",
       "image": null,
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7e224146-ccfd-4bc2-893b-6d13781cf9b9&amp;mod=mw_rss_bulletins",
       "published": "2026-12-12T14:59:17Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The next stock-market winners are revealing themselves. Here\u2019s where to look.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d6d7b2e2-6b39-413f-8dc4-b04a93cecb78&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-12T14:07:02Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-14T13:10:49Z",
+  "newest_item_published": "2026-12-14T14:00:44Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 13,
       "error": null,
       "fetched": 30,
-      "fresh": 25,
+      "fresh": 26,
       "label": "CNBC",
-      "newest": "2026-12-14T13:10:49Z",
+      "newest": "2026-12-14T14:00:44Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-14T12:15:00Z",
+      "newest": "2026-12-14T13:42:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 7,
+      "contributed": 6,
       "error": null,
       "fetched": 10,
-      "fresh": 7,
+      "fresh": 6,
       "label": "MW Bulletins",
       "newest": "2026-12-14T13:00:43Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 19,
-      "fresh": 18,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-14T13:07:16Z",
+      "newest": "2026-12-14T13:59:37Z",
       "ok": true
     }
   }
