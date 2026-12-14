@@ -1,6 +1,142 @@
 {
-  "generated_at": "2026-12-14T19:12:16Z",
+  "generated_at": "2026-12-14T20:12:03Z",
   "headlines": [
+    {
+      "category": "consumer",
+      "headline": "Principal says customers can view accounts after outage, but full functionality not yet restored",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/principal-financial-401k-outage.html",
+      "published": "2026-12-14T20:10:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "My brother stole $550,000 from our dying mother in hospital \u2014 right in front of me. Don\u2019t let this happen to you.",
+      "image": "news-images/e7317852c4aaef27a0a16b7a.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+      "published": "2026-12-14T20:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+      "image": "news-images/694ee9c73b1d1d35f0c1c8be.jpg",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "published": "2026-12-14T20:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/if-ai-volatility-is-wrecking-your-portfolio-check-out-this-sleepy-industrial-giant-says-mike-khouw.html",
+      "published": "2026-12-14T19:47:54Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "OpenAI rolls out AI that lets users control a computer by talking to it",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/openai-rolls-out-skydive-lets-users-control-computer-by-talking-to-it.html",
+      "published": "2026-12-14T19:46:20Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+      "published": "2026-12-14T19:46:06Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Senators push for immediate halt of Nvidia chip sales to China, Southeast Asia",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d68be03e-f613-4538-b16a-cb281a50ae8e&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-14T19:44:17Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
+      "published": "2026-12-14T19:43:22Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+      "published": "2026-12-14T19:41:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
+      "published": "2026-12-14T19:40:23Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+      "image": "news-images/c6fc92e979641fd365cf537a.jpg",
+      "link": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+      "published": "2026-12-14T19:37:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Options traders see big moves for Oracle's earnings. Here are the trades",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/options-traders-see-big-moves-for-oracles-earnings-here-are-the-trades.html",
+      "published": "2026-12-14T19:34:37Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/14/apple-stock-is-not-cheap-why-its-still-worth-it-in-a-market-looking-for-value.html",
+      "published": "2026-12-14T19:32:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Boeing to cut more than 800 workers in Washington state",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+      "published": "2026-12-14T19:25:52Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "The Stock Market Is Sending a Warning Sign for Just the 3rd Time in Nearly 30 Years. Here Is Where History Says the S&P 500 Is Headed Next.",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/14/the-stock-market-is-sending-a-warning-sign-for-just-the-3rd-time-in-nearly-30-years-here-is-where-history-says-the-s-and-p-500-is-headed-next/?.tsrc=rss",
+      "published": "2026-12-14T19:20:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Feeling checked out at work? Here\u2019s how to get your spark back.",
+      "image": "news-images/a479e7f2a42a444614600542.jpg",
+      "link": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+      "published": "2026-12-14T19:19:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Subprime d\u00e9j\u00e0 vu? BofA sees 2008-style risks building amid the AI boom.",
+      "image": "news-images/137ddd356cccad274fc199f7.jpg",
+      "link": "https://www.marketwatch.com/story/subprime-deja-vu-bofa-sees-2008-style-risks-building-amid-the-ai-boom-6cb228e5?mod=mw_rss_topstories",
+      "published": "2026-12-14T19:15:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Retirement-services company Athene is latest victim of sweeping cyberattacks compromising personal data",
@@ -26,14 +162,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "industrials",
-      "headline": "Boeing to cut more than 800 workers in Washington state",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
-      "published": "2026-12-14T18:56:51Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
       "image": null,
@@ -48,14 +176,6 @@
       "link": "https://finance.yahoo.com/m/32c1ddf2-7aa5-3449-a8c2-a2e159308967/stock-market-today%3A-dow-skids.html?.tsrc=rss",
       "published": "2026-12-14T18:47:57Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/trump-iran-war-hormuz-oil-.html",
-      "published": "2026-12-14T18:46:10Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -74,14 +194,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "What is P-256 \u2014 and why are banks, governments and Big Tech on high alert",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/14/what-is-p-256-and-why-are-banks-governments-and-big-tech-on-high-alert.html",
-      "published": "2026-12-14T18:18:13Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Update: US Equity Indexes Retreat in Midday Trading",
       "image": null,
@@ -95,22 +207,6 @@
       "image": "news-images/0b3a321ccebd2aa1b5d31bc0.jpg",
       "link": "https://www.marketwatch.com/story/im-68-and-giving-my-grandkids-money-when-they-turn-25-and-the-rest-when-i-die-heres-why-7b23e4a9?mod=mw_rss_topstories",
       "published": "2026-12-14T18:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-      "published": "2026-12-14T17:51:44Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-      "published": "2026-12-14T17:48:53Z",
       "sentiment": "neutral"
     },
     {
@@ -147,26 +243,10 @@
     },
     {
       "category": "other",
-      "headline": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "published": "2026-12-14T17:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "My late mother promised me her jewelry 10 years ago \u2014 now my sister wants \u2018proof.\u2019 What can I do?",
       "image": "news-images/5a28cff8760de6cceb318bd8.jpg",
       "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
       "published": "2026-12-14T17:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
-      "image": "news-images/694ee9c73b1d1d35f0c1c8be.jpg",
-      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "published": "2026-12-14T16:46:00Z",
       "sentiment": "neutral"
     },
     {
@@ -175,54 +255,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a37d908a-22a2-42be-abea-f27642c74b99&amp;mod=mw_rss_bulletins",
       "published": "2026-12-14T16:18:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "The Anthropic post-IPO quiet period is over. Here\u2019s how Wall Street banks are valuing the AI giant.",
-      "image": "news-images/c920483b84a0151d3fcd5944.jpg",
-      "link": "https://www.marketwatch.com/story/the-quiet-period-on-anthropic-is-over-how-wall-street-banks-are-valuing-the-ai-giant-ce1d67a5?mod=mw_rss_topstories",
-      "published": "2026-12-14T16:11:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/principal-outage-401k.html",
-      "published": "2026-12-14T16:09:06Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Surging demand for office space gives new life to the Chrysler Building",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/surging-demand-for-office-space-gives-new-life-to-chrysler-building.html",
-      "published": "2026-12-14T15:54:20Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/should-you-invest-in-gold-in-2027.html",
-      "published": "2026-12-14T15:45:32Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia could be at \u2018higher risk\u2019 as neoclouds struggle with financing, an analyst says",
-      "image": "news-images/588b021373929006c9a4d3b5.jpg",
-      "link": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
-      "published": "2026-12-14T15:39:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/goldman-sachs-hedge-funds-generative-ai-survey.html",
-      "published": "2026-12-14T15:27:46Z",
       "sentiment": "neutral"
     },
     {
@@ -240,38 +272,6 @@
       "link": "https://finance.yahoo.com/video/stocks-rebound-ahead-of-busy-week-anthropic-sees-new-wave-of-buy-ratings-outages-for-meta--msft-151421610.html?.tsrc=rss",
       "published": "2026-12-14T15:14:21Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "federal",
-      "headline": "Markets Await Wholesale Inflation Report",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/policy/articles/markets-await-wholesale-inflation-report-150200130.html?.tsrc=rss",
-      "published": "2026-12-14T15:02:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "UK says Russia \u2018almost certainly\u2019 behind energy cyberattack",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/uk-cyberattack-russia-energy.html",
-      "published": "2026-12-14T15:00:11Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "They landed jobs in one of the worst markets for new grads in years. Here\u2019s how they did it.",
-      "image": "news-images/63c5cc41584ab030920c17e1.jpg",
-      "link": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
-      "published": "2026-12-14T15:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "The \u2018stunning\u2019 failure of a stroke-prevention drug is rippling across several biopharma stocks",
-      "image": "news-images/9e7604e4b4fc0761582e3eeb.jpg",
-      "link": "https://www.marketwatch.com/story/the-stunning-failure-of-a-stroke-prevention-drug-is-rippling-across-several-biopharma-stocks-bf93c94e?mod=mw_rss_topstories",
-      "published": "2026-12-14T15:00:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -322,16 +322,16 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-14T19:07:00Z",
+  "newest_item_published": "2026-12-14T20:10:04Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
-      "contributed": 12,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
       "fresh": 28,
       "label": "CNBC",
-      "newest": "2026-12-14T18:56:51Z",
+      "newest": "2026-12-14T20:10:04Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,16 +340,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-14T19:07:00Z",
+      "newest": "2026-12-14T20:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 8,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
-      "fresh": 8,
+      "fresh": 9,
       "label": "MW Bulletins",
-      "newest": "2026-12-14T18:33:10Z",
+      "newest": "2026-12-14T19:44:17Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 19,
       "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-14T18:58:14Z",
+      "newest": "2026-12-14T19:20:02Z",
       "ok": true
     }
   }
