@@ -1,12 +1,156 @@
 {
-  "generated_at": "2026-12-15T13:12:05Z",
+  "generated_at": "2026-12-15T14:12:08Z",
   "headlines": [
     {
-      "category": "consumer",
-      "headline": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
+      "category": "other",
+      "headline": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/holiday-shopping-gift-prices-survey-2026.html",
-      "published": "2026-12-15T12:58:42Z",
+      "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+      "published": "2026-12-15T14:11:38Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "The economy isn't doing Main Street many favors",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+      "published": "2026-12-15T14:11:07Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+      "published": "2026-12-15T14:07:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+      "published": "2026-12-15T14:06:56Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it\u2019s mine. What can I do?",
+      "image": "news-images/5a28cff8760de6cceb318bd8.jpg",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "published": "2026-12-15T14:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Update: US Equity Futures Rise Pre-Bell as Traders Assess Major Inflation Report",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-135459774.html?.tsrc=rss",
+      "published": "2026-12-15T13:54:59Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Dow Rises After Surprise Inflation Report; Oracle Jumps On Earnings News (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+      "published": "2026-12-15T13:51:11Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+      "published": "2026-12-15T13:51:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+      "published": "2026-12-15T13:46:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause \u2014 for now",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+      "published": "2026-12-15T13:43:57Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+      "published": "2026-12-15T13:40:37Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Wholesale prices fell in November, but inflation isn\u2019t getting any better",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1607abd5-1758-4099-b3ef-d8a0eff0a4c9&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-15T13:40:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Wholesale prices fall in November due to cheaper oil, but inflation isn\u2019t getting any better",
+      "image": "news-images/f4cf23c2f93ecb05ae5e072e.jpg",
+      "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+      "published": "2026-12-15T13:35:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+      "published": "2026-12-15T13:33:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+      "published": "2026-12-15T13:30:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "image": "news-images/023e7f1eeee0c569b48908ef.jpg",
+      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "published": "2026-12-15T13:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Warren Buffett left 99% of his estate to charity, but that\u2019s not the most surprising part",
+      "image": "news-images/399eee5946b542ec4d393cc5.jpg",
+      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+      "published": "2026-12-15T13:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday Ahead of Producer Price Inflation Data Release",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-131910577.html?.tsrc=rss",
+      "published": "2026-12-15T13:19:10Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Futures Rise as Investors Assess Oracle Results, Await Wholesale Inflation Data",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-investors-assess-130643382.html?.tsrc=rss",
+      "published": "2026-12-15T13:06:43Z",
       "sentiment": "neutral"
     },
     {
@@ -24,14 +168,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce5057a9-f2a2-4448-8fef-dea6b1a8d1e0&amp;mod=mw_rss_bulletins",
       "published": "2026-12-15T12:50:14Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/australia-central-bank-gold-sale.html",
-      "published": "2026-12-15T12:45:08Z",
-      "sentiment": "bearish"
     },
     {
       "category": "other",
@@ -74,27 +210,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/santoli-how-stock-market-lost-mojo.html",
-      "published": "2026-12-15T12:24:43Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips \u2014 testing the AI boom",
       "image": "news-images/dbae50606d1a646f00f95b36.jpg",
       "link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
       "published": "2026-12-15T12:18:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-      "published": "2026-12-15T12:13:43Z",
       "sentiment": "neutral"
     },
     {
@@ -107,43 +227,19 @@
     },
     {
       "category": "tech",
-      "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
+      "headline": "MARKETS LIVE: Wall Street futures rally as Oracle cloud surge eases artificial intelligence spending fears",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-      "published": "2026-12-15T12:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-      "published": "2026-12-15T11:56:54Z",
-      "sentiment": "neutral"
+      "link": "https://www.proactiveinvestors.com/companies/news/1103547/markets-live-small-cap-wrap-insider-buying-major-contracts-and-strong-project-updates-1103547.html?.tsrc=rss",
+      "published": "2026-12-15T12:12:00Z",
+      "sentiment": "bullish"
     },
     {
       "category": "financials",
-      "headline": "Despite the stock-market selloff, fund managers are still bullish. And that\u2019s why Bank of America is still bearish.",
+      "headline": "Despite the stock-market selloff, fund managers are bullish. And that\u2019s why Bank of America is still bearish.",
       "image": "news-images/1170f54dfb6d40f40f06d549.jpg",
       "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
       "published": "2026-12-15T11:53:00Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Europe just cleared Tesla\u2019s assisted-driving software \u2014 with a few notable catches",
-      "image": "news-images/6356dd4aa53c1e9ba98cd037.jpg",
-      "link": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78?mod=mw_rss_topstories",
-      "published": "2026-12-15T11:17:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-      "published": "2026-12-15T11:00:01Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -162,100 +258,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Warren Buffett left 99% of his estate to charity, but that\u2019s not the most surprising part",
-      "image": "news-images/399eee5946b542ec4d393cc5.jpg",
-      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-      "published": "2026-12-15T10:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Read the email threatening to end the Lakers' TV deal",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html",
-      "published": "2026-12-15T10:29:23Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "JPMorgan and Jefferies slash 2027 S&P 500 targets as Kevin Warsh\u2019s Fed clouds the outlook",
-      "image": "news-images/152f40f0db0532cec78501ad.jpg",
-      "link": "https://www.marketwatch.com/story/jpmorgan-and-jefferies-slash-2027-s-p-500-targets-as-kevin-warshs-fed-clouds-the-outlook-1c541160?mod=mw_rss_topstories",
-      "published": "2026-12-15T10:16:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
-      "published": "2026-12-15T10:15:42Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-      "image": "news-images/023e7f1eeee0c569b48908ef.jpg",
-      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-      "published": "2026-12-15T10:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-      "published": "2026-12-15T10:00:01Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "tech",
       "headline": "Stocks Set to Rebound After Oracle Eases AI Jitters",
       "image": null,
       "link": "https://finance.yahoo.com/m/ca321f8d-3d4c-37df-96e1-f18661f964b7/stocks-set-to-rebound-after.html?.tsrc=rss",
       "published": "2026-12-15T09:51:31Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "crypto",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures gain as Oracle stock rises, bitcoin drops",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-15-dow-sp-500-nasdaq-093033322.html?.tsrc=rss",
-      "published": "2026-12-15T09:30:33Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Fed Chair Kevin Warsh Just Gave Wall Street an Unmistakable 6-Word Clue on the Future of Interest Rates",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/15/fed-chair-kevin-warsh-just-gave-wall-street-6-word-clue-on-future-of-interest-rates/?.tsrc=rss",
-      "published": "2026-12-15T09:26:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Wall Street looking to bounce back as Oracle and Cloudflare lead the way in premarket",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-drop-wall-street-045210977.html?.tsrc=rss",
-      "published": "2026-12-15T04:52:10Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Dow Jones Futures: S&P 500, Nasdaq, Nvidia Sell Off But Anthropic, SpaceX, Tesla Rally; Oracle Climbs On Earnings",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/168e3edf-639c-3715-b2fe-d64f7a61200e/dow-jones-futures%3A-s%26p-500%2C.html?.tsrc=rss",
-      "published": "2026-12-15T03:26:11Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Review & Preview: Holiday Blues",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/d5adf43f-778d-3244-9e94-c3a882f761d3/review-%26-preview%3A-holiday.html?.tsrc=rss",
-      "published": "2026-12-15T00:55:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -312,18 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cba9fa06-cc4a-459b-a427-85ee08eb223f&amp;mod=mw_rss_bulletins",
       "published": "2026-12-14T20:39:38Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "U.S. stocks down in final hour as tech sector falls ahead of Oracle earnings",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b289674-3a05-4757-a91f-718c761df569&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-14T20:14:38Z",
-      "sentiment": "bearish"
     }
   ],
-  "newest_item_published": "2026-12-15T12:58:42Z",
-  "source_item_count": 68,
+  "newest_item_published": "2026-12-15T14:11:38Z",
+  "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-15T12:58:42Z",
+      "newest": "2026-12-15T14:11:38Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-15T12:34:00Z",
+      "newest": "2026-12-15T14:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-15T12:50:14Z",
+      "newest": "2026-12-15T13:40:03Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 18,
-      "fresh": 18,
+      "fetched": 19,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-15T12:55:44Z",
+      "newest": "2026-12-15T13:54:59Z",
       "ok": true
     }
   }
