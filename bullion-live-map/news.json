@@ -1,28 +1,140 @@
 {
-  "generated_at": "2026-12-15T14:12:08Z",
+  "generated_at": "2026-12-15T15:12:04Z",
   "headlines": [
     {
       "category": "other",
-      "headline": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+      "headline": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-      "published": "2026-12-15T14:11:38Z",
-      "sentiment": "bullish"
+      "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+      "published": "2026-12-15T15:07:29Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "They landed jobs in one of the worst markets for new grads in years. Here\u2019s how they did it.",
+      "image": "news-images/63c5cc41584ab030920c17e1.jpg",
+      "link": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
+      "published": "2026-12-15T14:54:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
+      "image": "news-images/f4cf23c2f93ecb05ae5e072e.jpg",
+      "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+      "published": "2026-12-15T14:48:00Z",
+      "sentiment": "neutral"
     },
     {
       "category": "other",
       "headline": "The economy isn't doing Main Street many favors",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
-      "published": "2026-12-15T14:11:07Z",
+      "published": "2026-12-15T14:45:59Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "published": "2026-12-15T14:43:54Z",
       "sentiment": "neutral"
     },
     {
       "category": "tech",
-      "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
-      "published": "2026-12-15T14:07:49Z",
+      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "published": "2026-12-15T14:43:24Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Dow Wavers After Surprise Inflation Data; Oracle, Tesla Rally (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html?.tsrc=rss",
+      "published": "2026-12-15T14:43:23Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "financials",
+      "headline": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do.",
+      "image": "news-images/79a2c24f7cdca492d00a6412.jpg",
+      "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
+      "published": "2026-12-15T14:38:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+      "published": "2026-12-15T14:34:41Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
+      "image": null,
+      "link": "https://247wallst.com/investing/2026/12/15/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell/?.tsrc=rss",
+      "published": "2026-12-15T14:34:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+      "image": "news-images/66959f32388b54f6ee1fe087.jpg",
+      "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+      "published": "2026-12-15T14:33:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "The Stock Market Needs Good News as Fed Fears Loom Large",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/4b37ffb6-767d-3fd1-a571-e0190005ee47/the-stock-market-needs-good.html?.tsrc=rss",
+      "published": "2026-12-15T14:31:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Dow, S&P 500 and Nasdaq open higher as wholesale inflation fell in November",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=24d4fd23-5f79-422b-b059-e8627315c506&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-15T14:31:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+      "image": "news-images/694ee9c73b1d1d35f0c1c8be.jpg",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "published": "2026-12-15T14:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
+      "published": "2026-12-15T14:28:59Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "We're buying more of a newer position as the market enters oversold territory",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
+      "published": "2026-12-15T14:27:57Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
+      "published": "2026-12-15T14:25:53Z",
       "sentiment": "neutral"
     },
     {
@@ -30,8 +142,56 @@
       "headline": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "published": "2026-12-15T14:06:56Z",
+      "published": "2026-12-15T14:20:51Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Chubb (CB) Gave Up Over $800M in Business. Here\u2019s Why.",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/chubb-cb-gave-over-800m-141540745.html?.tsrc=rss",
+      "published": "2026-12-15T14:15:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "What Rothschild & Co Redburn Sees in Waste Management (WM)",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rothschild-co-redburn-sees-waste-141539051.html?.tsrc=rss",
+      "published": "2026-12-15T14:15:39Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Why Did JPMorgan Raise Its Target on Packaging Corporation of America (PKG)?",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-jpmorgan-raise-target-141537449.html?.tsrc=rss",
+      "published": "2026-12-15T14:15:37Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "What Morgan Stanley Sees in Coca-Cola (KO) for 2027",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-coca-cola-141536187.html?.tsrc=rss",
+      "published": "2026-12-15T14:15:36Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why Otis (OTIS) Fell 5.4% After a Bernstein Conference",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-otis-otis-fell-5-141534790.html?.tsrc=rss",
+      "published": "2026-12-15T14:15:34Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+      "published": "2026-12-15T14:11:38Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -50,43 +210,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Stock Market Today: Dow Rises After Surprise Inflation Report; Oracle Jumps On Earnings News (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-rises.html?.tsrc=rss",
-      "published": "2026-12-15T13:51:11Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "other",
-      "headline": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+      "headline": "Stock Futures Are Effectively Unfazed by PPI Data",
       "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-      "published": "2026-12-15T13:51:08Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-      "published": "2026-12-15T13:46:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause \u2014 for now",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
-      "published": "2026-12-15T13:43:57Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Apple starts shipping first U.S.-made Mac minis from Houston",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-      "published": "2026-12-15T13:40:37Z",
+      "link": "https://finance.yahoo.com/m/b55376e3-f9cb-31ed-b81c-e50a24f3b480/stock-futures-are-effectively.html?.tsrc=rss",
+      "published": "2026-12-15T13:49:23Z",
       "sentiment": "neutral"
     },
     {
@@ -95,30 +223,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1607abd5-1758-4099-b3ef-d8a0eff0a4c9&amp;mod=mw_rss_bulletins",
       "published": "2026-12-15T13:40:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Wholesale prices fall in November due to cheaper oil, but inflation isn\u2019t getting any better",
-      "image": "news-images/f4cf23c2f93ecb05ae5e072e.jpg",
-      "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
-      "published": "2026-12-15T13:35:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-      "published": "2026-12-15T13:33:05Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-      "published": "2026-12-15T13:30:01Z",
       "sentiment": "neutral"
     },
     {
@@ -138,43 +242,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday Ahead of Producer Price Inflation Data Release",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-131910577.html?.tsrc=rss",
-      "published": "2026-12-15T13:19:10Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Stock Futures Rise as Investors Assess Oracle Results, Await Wholesale Inflation Data",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-investors-assess-130643382.html?.tsrc=rss",
-      "published": "2026-12-15T13:06:43Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "US Equity Futures Rise Pre-Bell as Traders Await Major Inflation Report",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/articles/us-equity-futures-rise-pre-125544271.html?.tsrc=rss",
-      "published": "2026-12-15T12:55:44Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "industrials",
       "headline": "Economic calendar: Empire State Manufacturing Survey, producer-price index",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce5057a9-f2a2-4448-8fef-dea6b1a8d1e0&amp;mod=mw_rss_bulletins",
       "published": "2026-12-15T12:50:14Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-      "image": "news-images/66959f32388b54f6ee1fe087.jpg",
-      "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-      "published": "2026-12-15T12:34:00Z",
       "sentiment": "neutral"
     },
     {
@@ -194,76 +266,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
-      "image": "news-images/42e8862d3c6544f7c33cd276.jpg",
-      "link": "https://www.marketwatch.com/story/stock-market-selloff-is-nearing-a-critical-breaking-point-as-analysts-see-few-signs-of-imminent-rebound-ahead-b7e7ef52?mod=mw_rss_topstories",
-      "published": "2026-12-15T12:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Procter & Gamble Hit a 52-Week High in November. Is It Still a Buy?",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/15/procter-gamble-hit-a-52-week-high-in-november-is-it-still-a-buy/?.tsrc=rss",
-      "published": "2026-12-15T12:27:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia reportedly gives Amazon extra time to pay billions for AI chips \u2014 testing the AI boom",
-      "image": "news-images/dbae50606d1a646f00f95b36.jpg",
-      "link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
-      "published": "2026-12-15T12:18:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Wall Street Futures Rise Pre-Bell Tuesday as Investors Await Key Inflation Data",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/articles/wall-street-futures-rise-pre-121216532.html?.tsrc=rss",
-      "published": "2026-12-15T12:12:16Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "MARKETS LIVE: Wall Street futures rally as Oracle cloud surge eases artificial intelligence spending fears",
-      "image": null,
-      "link": "https://www.proactiveinvestors.com/companies/news/1103547/markets-live-small-cap-wrap-insider-buying-major-contracts-and-strong-project-updates-1103547.html?.tsrc=rss",
-      "published": "2026-12-15T12:12:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "financials",
-      "headline": "Despite the stock-market selloff, fund managers are bullish. And that\u2019s why Bank of America is still bearish.",
-      "image": "news-images/1170f54dfb6d40f40f06d549.jpg",
-      "link": "https://www.marketwatch.com/story/despite-the-stock-market-selloff-fund-managers-are-still-bullish-and-thats-why-bank-of-america-is-still-bearish-eba6f920?mod=mw_rss_topstories",
-      "published": "2026-12-15T11:53:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Futures Rise Ahead Of PPI Data \u2014 NVDA, ORCL, AZN, ZEC In Focus",
-      "image": null,
-      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-rise-ahead-of-ppi-data-nvda-orcl-azn-zec-in-focus/cN5Uz1BRaGx?.tsrc=rss",
-      "published": "2026-12-15T10:48:40Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "industrials",
       "headline": "Tesla stock rises as automaker says Europe okays assisted driving: markets live",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=41a7c149-e4c9-4fae-b551-0382a46d83db&amp;mod=mw_rss_bulletins",
       "published": "2026-12-15T10:45:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stocks Set to Rebound After Oracle Eases AI Jitters",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/ca321f8d-3d4c-37df-96e1-f18661f964b7/stocks-set-to-rebound-after.html?.tsrc=rss",
-      "published": "2026-12-15T09:51:31Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=90211e8a-a064-42d4-946a-bb0f6859e420&amp;mod=mw_rss_bulletins",
       "published": "2026-12-14T21:02:45Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Here\u2019s how we will know if know U.S. inflation is actually starting to slow",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cba9fa06-cc4a-459b-a427-85ee08eb223f&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-14T20:39:38Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-15T14:11:38Z",
+  "newest_item_published": "2026-12-15T15:07:29Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-15T14:11:38Z",
+      "newest": "2026-12-15T15:07:29Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-15T14:00:00Z",
+      "newest": "2026-12-15T14:54:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-15T13:40:03Z",
+      "newest": "2026-12-15T14:31:08Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
       "fetched": 19,
-      "fresh": 19,
+      "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-15T13:54:59Z",
+      "newest": "2026-12-15T14:43:23Z",
       "ok": true
     }
   }
