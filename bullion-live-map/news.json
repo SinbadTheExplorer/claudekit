@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-15T17:12:07Z",
+  "generated_at": "2026-12-15T18:12:06Z",
   "headlines": [
+    {
+      "category": "industrials",
+      "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "published": "2026-12-15T18:11:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+      "published": "2026-12-15T18:04:42Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "financials",
+      "headline": "Producer price data adds to Wall Street's rate worries",
+      "image": null,
+      "link": "https://www.proactiveinvestors.com/companies/news/1103610/producer-price-data-adds-to-wall-street-s-rate-worries-1103610.html?.tsrc=rss",
+      "published": "2026-12-15T18:04:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Fall as Financials Hit Bear Market Amid Hotter Core Producer Prices, Nvidia Weighs",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-financials-175815726.html?.tsrc=rss",
+      "published": "2026-12-15T17:58:15Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Trump talks up nuclear fusion a day after Trump Media merger vote",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=dbc61dc4-ef72-4be5-a559-405c3cda261f&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-15T17:57:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Trump talks up nuclear fusion\u2019s \u2018tremendous potential\u2019 a day after Trump Media shareholders OK fusion-company merger",
+      "image": "news-images/5db09e5ba018e31dc7a4fdf2.jpg",
+      "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
+      "published": "2026-12-15T17:52:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-sinks.html?.tsrc=rss",
+      "published": "2026-12-15T17:33:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "image": "news-images/1d1bb40cf2ca8f3a6c1444cf.jpg",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "published": "2026-12-15T17:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+      "published": "2026-12-15T17:26:04Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Midday, Dec. 15: Stocks Slide as Inflation Remains Sticky Despite Oracle's 10% Surge",
+      "image": null,
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-midday-dec-15-stocks-slide-as-inflation-remains-sticky-despite-oracle-s-10-surge/?.tsrc=rss",
+      "published": "2026-12-15T17:18:17Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "financials",
+      "headline": "Dow Jones Credit Card Giant Visa, GE Aerospace In Or Near Buy Zones",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/3fdcbf80-2004-3f4e-898b-51b72ab98ac7/dow-jones-credit-card-giant.html?.tsrc=rss",
+      "published": "2026-12-15T17:10:25Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
@@ -50,35 +138,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "energy",
-      "headline": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
-      "published": "2026-12-15T16:42:27Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "industrials",
-      "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-      "published": "2026-12-15T16:37:59Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
       "image": "news-images/023e7f1eeee0c569b48908ef.jpg",
       "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
       "published": "2026-12-15T16:31:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Stock Market Today: Dow Slumps On Hot Inflation Data; Cloudflare Soars On AI Deal (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html?.tsrc=rss",
-      "published": "2026-12-15T16:26:34Z",
       "sentiment": "neutral"
     },
     {
@@ -138,14 +202,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "energy",
-      "headline": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-      "published": "2026-12-15T15:45:12Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "financials",
       "headline": "Disney Stock In Profit-Taking Zone After Two Bull Calls On Wall Street",
       "image": null,
@@ -194,22 +250,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "A new Social Security proposal would raise taxes \u2014 but also benefits for the \u2018most vulnerable\u2019",
-      "image": "news-images/b3d6daeb8d9bf34cecdf722c.jpg",
-      "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
-      "published": "2026-12-15T15:14:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "How \u2018Magic: The Gathering\u2019 went from a niche card game to a $600 million franchise",
-      "image": "news-images/89e9a05731fdb1bfea218af7.jpg",
-      "link": "https://www.marketwatch.com/story/how-magic-the-gathering-went-from-a-niche-card-game-to-a-600-million-franchise-81e8b603?mod=mw_rss_topstories",
-      "published": "2026-12-15T15:10:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
       "image": null,
@@ -226,43 +266,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "The Stock Market Needs Good News as Fed Fears Loom Large",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/4b37ffb6-767d-3fd1-a571-e0190005ee47/the-stock-market-needs-good.html?.tsrc=rss",
-      "published": "2026-12-15T14:31:58Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Dow, S&P 500 and Nasdaq open higher as wholesale inflation fell in November",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=24d4fd23-5f79-422b-b059-e8627315c506&amp;mod=mw_rss_bulletins",
       "published": "2026-12-15T14:31:08Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Chubb (CB) Gave Up Over $800M in Business. Here\u2019s Why.",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/chubb-cb-gave-over-800m-141540745.html?.tsrc=rss",
-      "published": "2026-12-15T14:15:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "What Rothschild & Co Redburn Sees in Waste Management (WM)",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rothschild-co-redburn-sees-waste-141539051.html?.tsrc=rss",
-      "published": "2026-12-15T14:15:39Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Why Did JPMorgan Raise Its Target on Packaging Corporation of America (PKG)?",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-jpmorgan-raise-target-141537449.html?.tsrc=rss",
-      "published": "2026-12-15T14:15:37Z",
       "sentiment": "neutral"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1b904f52-0b38-4275-ba32-2da79949c2f6&amp;mod=mw_rss_bulletins",
       "published": "2026-12-14T22:15:11Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Oracle\u2019s stock jumps after earnings beat and new cloud deals",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8346461a-2fa7-4cb6-b313-96a0e31e2de7&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-14T21:31:57Z",
-      "sentiment": "bullish"
     }
   ],
-  "newest_item_published": "2026-12-15T16:54:45Z",
+  "newest_item_published": "2026-12-15T18:11:49Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-15T16:54:45Z",
+      "newest": "2026-12-15T18:11:49Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-15T16:43:00Z",
+      "newest": "2026-12-15T17:52:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-15T16:52:19Z",
+      "newest": "2026-12-15T17:57:40Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
       "fetched": 18,
-      "fresh": 16,
+      "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-15T16:44:44Z",
+      "newest": "2026-12-15T18:04:00Z",
       "ok": true
     }
   }
