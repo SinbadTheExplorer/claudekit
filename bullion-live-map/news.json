@@ -1,6 +1,118 @@
 {
-  "generated_at": "2026-12-15T16:12:05Z",
+  "generated_at": "2026-12-15T17:12:07Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+      "published": "2026-12-15T16:54:45Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Lakers accuse Charter of possible \u2018theft\u2019 after company threatens to shut down TV deal: Read the letter",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
+      "published": "2026-12-15T16:53:22Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Here\u2019s the net worth that puts you in the top 10% for your age group",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=4f0e3c3b-3e06-4272-84cd-95d0f1a31754&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-15T16:52:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html",
+      "published": "2026-12-15T16:49:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Top Midday Stories: Nvidia Halts Shipments of Lower-End Chips to China; Oracle Q2 Earnings, Guidance Top Estimates",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nvidia-halts-164444039.html?.tsrc=rss",
+      "published": "2026-12-15T16:44:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+      "image": "news-images/66959f32388b54f6ee1fe087.jpg",
+      "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
+      "published": "2026-12-15T16:43:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html",
+      "published": "2026-12-15T16:42:27Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "industrials",
+      "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "published": "2026-12-15T16:37:59Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+      "image": "news-images/023e7f1eeee0c569b48908ef.jpg",
+      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "published": "2026-12-15T16:31:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Dow Slumps On Hot Inflation Data; Cloudflare Soars On AI Deal (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html?.tsrc=rss",
+      "published": "2026-12-15T16:26:34Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Are you wealthy for your age? Here\u2019s the net worth that puts you in the top 10% for your age group.",
+      "image": "news-images/066952fd9281bfb6fc5157b2.jpg",
+      "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "published": "2026-12-15T16:25:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
+      "published": "2026-12-15T16:17:11Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Warren Buffett left 99% of his estate to charity \u2014 but that\u2019s not even the most surprising part of his will",
+      "image": "news-images/399eee5946b542ec4d393cc5.jpg",
+      "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+      "published": "2026-12-15T16:16:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
+      "published": "2026-12-15T16:13:49Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
@@ -58,14 +170,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "industrials",
-      "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-      "published": "2026-12-15T15:24:59Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Why Oracle\u2019s earnings beat could bring good news for the AI trade",
       "image": "news-images/0f8d402e8ed9ff5fa83a2381.jpg",
@@ -91,14 +195,6 @@
     },
     {
       "category": "federal",
-      "headline": "Stock Market Today: Dow Pressured By Hot Inflation Report; Oracle Lifts These Tech Stocks (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow.html?.tsrc=rss",
-      "published": "2026-12-15T15:17:54Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
       "headline": "A new Social Security proposal would raise taxes \u2014 but also benefits for the \u2018most vulnerable\u2019",
       "image": "news-images/b3d6daeb8d9bf34cecdf722c.jpg",
       "link": "https://www.marketwatch.com/story/a-new-social-security-proposal-would-raise-taxes-but-also-benefits-for-the-most-vulnerable-ce97e2b9?mod=mw_rss_topstories",
@@ -114,22 +210,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "They landed jobs in one of the worst markets for new grads in years. Here\u2019s how they did it.",
-      "image": "news-images/63c5cc41584ab030920c17e1.jpg",
-      "link": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
-      "published": "2026-12-15T14:54:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "AI boom adds to stubborn U.S. inflation, wholesale-price report shows",
-      "image": "news-images/f4cf23c2f93ecb05ae5e072e.jpg",
-      "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
-      "published": "2026-12-15T14:48:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
       "image": null,
@@ -139,34 +219,10 @@
     },
     {
       "category": "financials",
-      "headline": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do.",
-      "image": "news-images/79a2c24f7cdca492d00a6412.jpg",
-      "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-      "published": "2026-12-15T14:38:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
-      "published": "2026-12-15T14:34:41Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
       "headline": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
       "image": null,
       "link": "https://247wallst.com/investing/2026/12/15/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell/?.tsrc=rss",
       "published": "2026-12-15T14:34:32Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
-      "image": "news-images/66959f32388b54f6ee1fe087.jpg",
-      "link": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71?mod=mw_rss_topstories",
-      "published": "2026-12-15T14:33:00Z",
       "sentiment": "neutral"
     },
     {
@@ -183,30 +239,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=24d4fd23-5f79-422b-b059-e8627315c506&amp;mod=mw_rss_bulletins",
       "published": "2026-12-15T14:31:08Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/exxon-windfall-tax-iran-war-oil-profits.html",
-      "published": "2026-12-15T14:28:59Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "We're buying more of a newer position as the market enters oversold territory",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/15/were-buying-more-of-a-newer-position-as-the-market-enters-oversold-territory.html",
-      "published": "2026-12-15T14:27:57Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Western leaders confront Putin over Ukraine war at Trump\u2019s G20 summit",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html",
-      "published": "2026-12-15T14:25:53Z",
       "sentiment": "neutral"
     },
     {
@@ -232,30 +264,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/why-did-jpmorgan-raise-target-141537449.html?.tsrc=rss",
       "published": "2026-12-15T14:15:37Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "What Morgan Stanley Sees in Coca-Cola (KO) for 2027",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/morgan-stanley-sees-coca-cola-141536187.html?.tsrc=rss",
-      "published": "2026-12-15T14:15:36Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why Otis (OTIS) Fell 5.4% After a Bernstein Conference",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-otis-otis-fell-5-141534790.html?.tsrc=rss",
-      "published": "2026-12-15T14:15:34Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-      "published": "2026-12-15T14:11:38Z",
-      "sentiment": "bullish"
     },
     {
       "category": "federal",
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8346461a-2fa7-4cb6-b313-96a0e31e2de7&amp;mod=mw_rss_bulletins",
       "published": "2026-12-14T21:31:57Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Dow, S&P 500 and Nasdaq close sharply lower as Oracle set to release earnings",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=90211e8a-a064-42d4-946a-bb0f6859e420&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-14T21:02:45Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-15T15:52:18Z",
+  "newest_item_published": "2026-12-15T16:54:45Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-15T15:52:18Z",
+      "newest": "2026-12-15T16:54:45Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-15T15:47:00Z",
+      "newest": "2026-12-15T16:43:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-15T14:31:08Z",
+      "newest": "2026-12-15T16:52:19Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 18,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-15T15:41:08Z",
+      "newest": "2026-12-15T16:44:44Z",
       "ok": true
     }
   }
