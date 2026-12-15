@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-15T18:12:06Z",
+  "generated_at": "2026-12-15T19:12:04Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers\u2014here's what you can do",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html",
+      "published": "2026-12-15T19:10:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/stocks-dividends-taxes-vanguard-funds.html",
+      "published": "2026-12-15T19:09:55Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "published": "2026-12-15T19:05:34Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/treasury-yields-wholesale-inflation-data.html",
+      "published": "2026-12-15T19:00:46Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Are you wealthy for your age? Here\u2019s the net worth that puts you in the top 10% for your age group.",
+      "image": "news-images/066952fd9281bfb6fc5157b2.jpg",
+      "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
+      "published": "2026-12-15T18:51:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Dow Drops On Hot Inflation; Nvidia Hits New Lows (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-drops.html?.tsrc=rss",
+      "published": "2026-12-15T18:41:22Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Fall Tuesday Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-fall-tuesday-183907299.html?.tsrc=rss",
+      "published": "2026-12-15T18:39:07Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Dow loses its grip on 2026 gains, with Nasdaq not far behind \u2014 live coverage",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6945b821-d4c2-4a2f-8415-a805b2d3a487&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-15T18:32:40Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Oracle pops 10% as analysts applaud earnings momentum",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/oracle-stock-earnings.html",
+      "published": "2026-12-15T18:30:16Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html",
+      "published": "2026-12-15T18:28:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "published": "2026-12-15T18:22:44Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "industrials",
       "headline": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
@@ -18,11 +106,27 @@
       "sentiment": "bearish"
     },
     {
+      "category": "other",
+      "headline": "The S&P 500 Is Nearing a Dangerous Level",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/7517997d-9cd4-35c8-b5d7-6621ca81825c/the-s%26p-500-is-nearing-a.html?.tsrc=rss",
+      "published": "2026-12-15T18:04:38Z",
+      "sentiment": "neutral"
+    },
+    {
       "category": "financials",
       "headline": "Producer price data adds to Wall Street's rate worries",
       "image": null,
       "link": "https://www.proactiveinvestors.com/companies/news/1103610/producer-price-data-adds-to-wall-street-s-rate-worries-1103610.html?.tsrc=rss",
       "published": "2026-12-15T18:04:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Equities Mostly Lower Intraday as Investors Assess Producer Price Report",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-mostly-lower-intraday-investors-180301732.html?.tsrc=rss",
+      "published": "2026-12-15T18:03:01Z",
       "sentiment": "neutral"
     },
     {
@@ -47,14 +151,6 @@
       "image": "news-images/5db09e5ba018e31dc7a4fdf2.jpg",
       "link": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8?mod=mw_rss_topstories",
       "published": "2026-12-15T17:52:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Stock Market Today: Dow Sinks 500 Points On Hot Inflation; Biotech Name Vaults Higher (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/01175a71-c07d-3d2c-a49f-db8f8b48aa0d/stock-market-today%3A-dow-sinks.html?.tsrc=rss",
-      "published": "2026-12-15T17:33:09Z",
       "sentiment": "neutral"
     },
     {
@@ -91,18 +187,10 @@
     },
     {
       "category": "other",
-      "headline": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+      "headline": "The economy isn't doing Main Street many favors",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-      "published": "2026-12-15T16:54:45Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Lakers accuse Charter of possible \u2018theft\u2019 after company threatens to shut down TV deal: Read the letter",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/read-the-lakers-response-to-the-threat-to-cancel-their-tv-contract.html",
-      "published": "2026-12-15T16:53:22Z",
+      "link": "https://www.cnbc.com/2026/12/15/us-economic-growth-wages-small-business.html",
+      "published": "2026-12-15T17:00:32Z",
       "sentiment": "neutral"
     },
     {
@@ -115,19 +203,19 @@
     },
     {
       "category": "tech",
-      "headline": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html",
-      "published": "2026-12-15T16:49:18Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Top Midday Stories: Nvidia Halts Shipments of Lower-End Chips to China; Oracle Q2 Earnings, Guidance Top Estimates",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-nvidia-halts-164444039.html?.tsrc=rss",
       "published": "2026-12-15T16:44:44Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "The Dow\u2019s 2026 Gain Is Gone. Next Year Won\u2019t Be Any Easier.",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/89ede270-46ed-3f31-ba17-aa9326a0ad22/the-dow%E2%80%99s-2026-gain-is-gone..html?.tsrc=rss",
+      "published": "2026-12-15T16:43:04Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -147,42 +235,10 @@
     },
     {
       "category": "other",
-      "headline": "Are you wealthy for your age? Here\u2019s the net worth that puts you in the top 10% for your age group.",
-      "image": "news-images/066952fd9281bfb6fc5157b2.jpg",
-      "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-      "published": "2026-12-15T16:25:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/startup-raises-41-million-to-help-deploy-mini-data-centers.html",
-      "published": "2026-12-15T16:17:11Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Warren Buffett left 99% of his estate to charity \u2014 but that\u2019s not even the most surprising part of his will",
       "image": "news-images/399eee5946b542ec4d393cc5.jpg",
       "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
       "published": "2026-12-15T16:16:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/airbus-a350-fuselage-expansion-kinston-north-carolina.html",
-      "published": "2026-12-15T16:13:49Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/how-to-negotiate-severance-package.html",
-      "published": "2026-12-15T15:52:18Z",
       "sentiment": "neutral"
     },
     {
@@ -194,35 +250,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-      "published": "2026-12-15T15:45:20Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Disney Stock In Profit-Taking Zone After Two Bull Calls On Wall Street",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/53e4c52e-c75c-3233-8ec4-240dd96b9e53/disney-stock-in-profit-taking.html?.tsrc=rss",
-      "published": "2026-12-15T15:41:08Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Broadcom\u2019s stock is this analyst\u2019s top chip pick as Anthropic and OpenAI spend enormous amounts",
       "image": "news-images/41614973a3ae2eceef22d5d8.jpg",
       "link": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818?mod=mw_rss_topstories",
       "published": "2026-12-15T15:28:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "AI Boom to Drive Wall Street Higher in 2027 Even as Earnings Growth Eases, Analysts Say",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/ai-boom-drive-wall-street-152530711.html?.tsrc=rss",
-      "published": "2026-12-15T15:25:30Z",
       "sentiment": "neutral"
     },
     {
@@ -239,30 +271,6 @@
       "image": "news-images/dbae50606d1a646f00f95b36.jpg",
       "link": "https://www.marketwatch.com/story/nvidia-reportedly-gives-amazon-extra-time-to-pay-billions-for-ai-chips-testing-the-ai-boom-0b94a813?mod=mw_rss_topstories",
       "published": "2026-12-15T15:22:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "US Stocks Rise As November PPI Report Shows Cooling Wholesale Inflation \u2014 Economists Warn Price Pressures Persist",
-      "image": null,
-      "link": "https://stocktwits.com/news-articles/markets/equity/us-stocks-rise-as-november-ppi-report-shows-cooling-wholesale-inflation-economists-warn-price-pressures-persist/cN5y3r5Rabh?.tsrc=rss",
-      "published": "2026-12-15T15:20:13Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-      "published": "2026-12-15T14:43:24Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors at the Opening Bell",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/15/vix-today-what-wall-streets-fear-gauge-is-telling-investors-at-the-opening-bell/?.tsrc=rss",
-      "published": "2026-12-15T14:34:32Z",
       "sentiment": "neutral"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=abbfd16b-abe9-4b2d-92ae-aa338e34a742&amp;mod=mw_rss_bulletins",
       "published": "2026-12-14T23:52:50Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why the stock-market selloff is nearing a critical breaking point",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1b904f52-0b38-4275-ba32-2da79949c2f6&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-14T22:15:11Z",
-      "sentiment": "bearish"
     }
   ],
-  "newest_item_published": "2026-12-15T18:11:49Z",
+  "newest_item_published": "2026-12-15T19:10:30Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-15T18:11:49Z",
+      "newest": "2026-12-15T19:10:30Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-15T17:52:00Z",
+      "newest": "2026-12-15T18:51:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-15T17:57:40Z",
+      "newest": "2026-12-15T18:32:40Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
       "fetched": 18,
-      "fresh": 17,
+      "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-15T18:04:00Z",
+      "newest": "2026-12-15T18:41:22Z",
       "ok": true
     }
   }
