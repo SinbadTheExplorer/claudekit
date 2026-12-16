@@ -1,12 +1,36 @@
 {
-  "generated_at": "2026-12-16T20:12:06Z",
+  "generated_at": "2026-12-16T21:12:09Z",
   "headlines": [
     {
-      "category": "tech",
-      "headline": "Dow up, S&P 500 and Nasdaq rising sharply in final hour as tech stocks bounce",
+      "category": "other",
+      "headline": "Charles Schwab's thinkorswim trading platform experiencing outage",
       "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c532ffdb-d747-4977-90c1-9de29c497a05&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-16T20:02:39Z",
+      "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+      "published": "2026-12-16T21:06:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "S&P 500, Nasdaq close sharply higher as tech stocks bounce; Dow rises 200 points",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2e7a0087-2243-469b-9ae0-8808638a08a2&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-16T21:02:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Disney\u2019s ABC renews \u2018Jimmy Kimmel Live!\u2019 for one year",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+      "published": "2026-12-16T21:00:15Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018I\u2019m so stressed\u2019: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who\u2019s right?",
+      "image": "news-images/694ee9c73b1d1d35f0c1c8be.jpg",
+      "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+      "published": "2026-12-16T21:00:00Z",
       "sentiment": "neutral"
     },
     {
@@ -14,7 +38,63 @@
       "headline": "Options Action: A massive trade just happened in Anthropic",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
-      "published": "2026-12-16T20:02:07Z",
+      "published": "2026-12-16T20:56:25Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Higher Late Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-afternoon-205441390.html?.tsrc=rss",
+      "published": "2026-12-16T20:54:41Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Update: Mega-Cap Chipmakers Push US Equity Indexes Higher Amid Rising Treasury Yields, Surging Dollar",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/mega-cap-chipmakers-push-us-205203931.html?.tsrc=rss",
+      "published": "2026-12-16T20:52:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "These hardware stocks look like the safest bets in an \u2018AI doomsday\u2019 scenario, analyst says",
+      "image": "news-images/4132a1c12b91dd8c65043cd5.jpg",
+      "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+      "published": "2026-12-16T20:52:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Apple announces $8.5 billion deal with Micron for memory",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "published": "2026-12-16T20:48:55Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018We want to avoid costly mistakes\u2019: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+      "image": "news-images/8973bcd684c74febe6e2d20a.jpg",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "published": "2026-12-16T20:46:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Howard Lutnick will testify Thursday. He's already started answering questions",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+      "published": "2026-12-16T20:42:53Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "published": "2026-12-16T20:33:59Z",
       "sentiment": "neutral"
     },
     {
@@ -22,7 +102,55 @@
       "headline": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
-      "published": "2026-12-16T20:01:23Z",
+      "published": "2026-12-16T20:33:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-203054508.html?.tsrc=rss",
+      "published": "2026-12-16T20:30:54Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why we don't agree with a Salesforce sell call \u2014 plus, can the market hang on here",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/16/why-we-dont-agree-with-a-salesforce-sell-call-plus-can-the-market-hang-on-here.html",
+      "published": "2026-12-16T20:23:36Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I\u2019m an ER doctor. Here\u2019s what to do if your doctor is distracted and your symptoms get brushed off.",
+      "image": "news-images/b5472427cf0314fa94c3b6f5.jpg",
+      "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+      "published": "2026-12-16T20:23:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Stock Market Today: Nasdaq Climbs As Micron Pops; Bitcoin Slide Weighs On Crypto Names (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-nasdaq.html?.tsrc=rss",
+      "published": "2026-12-16T20:22:07Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "financials",
+      "headline": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+      "published": "2026-12-16T20:13:36Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Dow up, S&P 500 and Nasdaq rising sharply in final hour as tech stocks bounce",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c532ffdb-d747-4977-90c1-9de29c497a05&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-16T20:02:39Z",
       "sentiment": "neutral"
     },
     {
@@ -50,14 +178,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
-      "published": "2026-12-16T19:42:05Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Kathryn Minshew: Jensen Huang isn\u2019t the problem with corporate America, he\u2019s a symptom",
       "image": null,
@@ -66,28 +186,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "financials",
-      "headline": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "published": "2026-12-16T19:37:50Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "tech",
       "headline": "Wednesday Rally Trims Weekly Losses as Semiconductor Gauge Jumps Over 5% on the Day",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/wednesday-rally-trims-weekly-losses-192800831.html?.tsrc=rss",
       "published": "2026-12-16T19:28:00Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "published": "2026-12-16T19:15:44Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -107,34 +211,10 @@
     },
     {
       "category": "other",
-      "headline": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-      "published": "2026-12-16T19:02:28Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-      "published": "2026-12-16T18:52:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Bond-market warnings about an economic slowdown are growing louder by the day",
       "image": "news-images/d6ff3850bd097331b91a4c41.jpg",
       "link": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
       "published": "2026-12-16T18:49:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Stock Market Today: Dow, Nasdaq Rebounding As Nvidia Turns Up; Bitcoin, Crypto Names Drop (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow%2C.html?.tsrc=rss",
-      "published": "2026-12-16T18:48:54Z",
       "sentiment": "neutral"
     },
     {
@@ -154,14 +234,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Can the government, and billions of dollars, make flying safer and more efficient?",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-      "published": "2026-12-16T18:35:10Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "crypto",
       "headline": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
       "image": "news-images/7ffd1a303679842d106d0521.jpg",
@@ -178,22 +250,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/santa-claus-rally-qqq-put-spread-hedge.html",
-      "published": "2026-12-16T18:19:10Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Don\u2019t blame your doctor for being burned out and distracted. Take these steps instead to make sure you\u2019re heard.",
-      "image": "news-images/b5472427cf0314fa94c3b6f5.jpg",
-      "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
-      "published": "2026-12-16T18:19:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here\u2019s the possible danger to markets.",
       "image": "news-images/c007515e74187ac6b6f88a6d.jpg",
@@ -202,59 +258,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "financials",
-      "headline": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do.",
-      "image": "news-images/79a2c24f7cdca492d00a6412.jpg",
-      "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-      "published": "2026-12-16T18:14:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "How AI helped us plan a trip to Italy on our Social Security budget \u2014 and save hundreds of dollars",
-      "image": "news-images/300e2eeb4109a161ae7d319e.jpg",
-      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-      "published": "2026-12-16T18:04:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "What the latest VIX spike may be trying to tell investors",
       "image": null,
       "link": "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html?.tsrc=rss",
       "published": "2026-12-16T17:58:31Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Midday, Dec. 16: Markets Muted, Micron Gains 6%",
-      "image": null,
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/?.tsrc=rss",
-      "published": "2026-12-16T17:38:29Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Software stocks could stage a comeback next year \u2014 and these 6 were just named top picks",
-      "image": "news-images/fdf923616dd75a2ad86ca197.jpg",
-      "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
-      "published": "2026-12-16T17:35:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Update: US Equity Indexes Rise in Choppy Midday Trading as Chipmakers Attempt to Bounce",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-choppy-172530881.html?.tsrc=rss",
-      "published": "2026-12-16T17:25:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "SCHD's Top Consumer Holdings Look Like Buys for 2027",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/16/schds-top-consumer-holdings-look-like-buys-for-2027/?.tsrc=rss",
-      "published": "2026-12-16T16:52:01Z",
       "sentiment": "neutral"
     },
     {
@@ -312,18 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a0e246ec-78dc-4455-a0a6-3f9a6c829848&amp;mod=mw_rss_bulletins",
       "published": "2026-12-15T22:22:09Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Dow, Nasdaq turn negative for 2026 as sellers seize control of the stock market",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=63d7f6ca-b8f3-4958-9ef9-6a11b12d9618&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-15T21:28:38Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-16T20:02:39Z",
-  "source_item_count": 65,
+  "newest_item_published": "2026-12-16T21:06:02Z",
+  "source_item_count": 66,
   "sources": {
     "cnbc": {
       "contributed": 11,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-16T20:02:07Z",
+      "newest": "2026-12-16T21:06:02Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-16T20:00:00Z",
+      "newest": "2026-12-16T21:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-16T20:02:39Z",
+      "newest": "2026-12-16T21:02:38Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 15,
-      "fresh": 15,
+      "fetched": 16,
+      "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-16T19:52:43Z",
+      "newest": "2026-12-16T20:54:41Z",
       "ok": true
     }
   }
