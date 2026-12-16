@@ -1,28 +1,140 @@
 {
-  "generated_at": "2026-12-16T16:12:07Z",
+  "generated_at": "2026-12-16T17:12:08Z",
   "headlines": [
-    {
-      "category": "tech",
-      "headline": "Google built a powerful new AI \u2014 and you\u2019re not allowed to use it",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5850f721-5d3d-4447-8bc1-194554229268&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-16T16:09:34Z",
-      "sentiment": "neutral"
-    },
     {
       "category": "other",
       "headline": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-      "published": "2026-12-16T16:06:36Z",
+      "published": "2026-12-16T17:04:36Z",
       "sentiment": "bullish"
+    },
+    {
+      "category": "consumer",
+      "headline": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+      "published": "2026-12-16T17:00:01Z",
+      "sentiment": "neutral"
     },
     {
       "category": "other",
       "headline": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-      "published": "2026-12-16T16:05:33Z",
+      "published": "2026-12-16T16:59:29Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+      "published": "2026-12-16T16:57:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Micron\u2019s stock pops as the company reveals an $8.5 billion chip deal with Apple",
+      "image": "news-images/e8b17100c6698e11c04cccec.jpg",
+      "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
+      "published": "2026-12-16T16:54:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "SCHD's Top Consumer Holdings Look Like Buys for 2027",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/16/schds-top-consumer-holdings-look-like-buys-for-2027/?.tsrc=rss",
+      "published": "2026-12-16T16:52:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018I cannot get my head around spending\u2019: I retired at 45 with $5 million and no kids \u2014 yet I only splurge on business-class flights",
+      "image": "news-images/5ef19a7d39daa4bf34d0f1ed.jpg",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "published": "2026-12-16T16:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Apple announces $8.5 billion deal with Micron for memory",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "published": "2026-12-16T16:42:26Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Flat Market? Rule Breakers Want Stocks That Ran!",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/16/flat-market-rule-breakers-want-stocks-that-ran/?.tsrc=rss",
+      "published": "2026-12-16T16:42:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Fed rate hikes may not quickly bring down inflation \u2014 and could damage the economy instead",
+      "image": "news-images/e4ee5e57c4138c022a4029d5.jpg",
+      "link": "https://www.marketwatch.com/story/fed-rate-hikes-may-not-quickly-bring-down-inflation-and-could-damage-the-economy-instead-6c5a892a?mod=mw_rss_topstories",
+      "published": "2026-12-16T16:42:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Salesforce\u2019s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+      "image": "news-images/2e08f1d874d7b530c9245de1.jpg",
+      "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+      "published": "2026-12-16T16:41:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "published": "2026-12-16T16:39:42Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html",
+      "published": "2026-12-16T16:27:51Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Jim Cramer's key to this oversold market and the chip stock 'you want to own'",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/16/cramers-key-to-oversold-market-and-the-chip-stock-you-want-to-own.html",
+      "published": "2026-12-16T16:27:45Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Your doctor is probably distracted. How to make them listen to you anyway.",
+      "image": "news-images/b5472427cf0314fa94c3b6f5.jpg",
+      "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
+      "published": "2026-12-16T16:23:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Can the government, and billions of dollars, make flying safer and more efficient?",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
+      "published": "2026-12-16T16:20:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Google built a powerful new AI \u2014 and you\u2019re not allowed to use it",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5850f721-5d3d-4447-8bc1-194554229268&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-16T16:09:34Z",
       "sentiment": "neutral"
     },
     {
@@ -47,22 +159,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
       "published": "2026-12-16T16:03:55Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
-      "published": "2026-12-16T16:00:01Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-      "published": "2026-12-16T15:57:09Z",
       "sentiment": "neutral"
     },
     {
@@ -106,12 +202,12 @@
       "sentiment": "bearish"
     },
     {
-      "category": "realestate",
-      "headline": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+      "category": "other",
+      "headline": "Stock Market News for Dec 16, 2026",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
-      "published": "2026-12-16T15:27:07Z",
-      "sentiment": "bearish"
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-16-152400692.html?.tsrc=rss",
+      "published": "2026-12-16T15:24:00Z",
+      "sentiment": "neutral"
     },
     {
       "category": "financials",
@@ -123,42 +219,10 @@
     },
     {
       "category": "tech",
-      "headline": "Apple announces $8.5 billion deal with Micron for memory",
+      "headline": "Nvidia sheds 51% of market cap, Anthropic's massive cash burn estimates",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-      "published": "2026-12-16T15:18:58Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Property Play: Major technology partnership announced to make buildings healthier",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/major-technology-partnership-announced-to-make-buildings-healthier.html",
-      "published": "2026-12-16T15:14:09Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Principal\u2019s 401(k) accounts are back online after outage. What to check when you log in",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html",
-      "published": "2026-12-16T15:09:38Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Two battered silver miners are joining forces in a $2.6 billion deal. Here\u2019s what it means for the beaten-down metal.",
-      "image": "news-images/e0f94f0ad1083634c605b90f.jpg",
-      "link": "https://www.marketwatch.com/story/two-battered-silver-miners-are-joining-forces-in-a-2-6-billion-deal-heres-what-it-means-for-the-beaten-down-metal-ab6c102d?mod=mw_rss_topstories",
-      "published": "2026-12-16T14:59:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Apple is capping Siri AI just as it gives users more reasons to try it",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-      "published": "2026-12-16T14:58:27Z",
+      "link": "https://finance.yahoo.com/video/nvidia-sheds-51-of-market-cap-anthropics-massive-cash-burn-estimates-150752147.html?.tsrc=rss",
+      "published": "2026-12-16T15:07:52Z",
       "sentiment": "neutral"
     },
     {
@@ -186,36 +250,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Micron\u2019s stock zooms as the company reveals an $8.5 billion chip deal with Apple",
-      "image": "news-images/83b9c21f716891ffcba793bf.jpg",
-      "link": "https://www.marketwatch.com/story/microns-stock-zooms-higher-as-the-company-reveals-an-8-5-billion-chip-deal-with-apple-1fe7bc7a?mod=mw_rss_topstories",
-      "published": "2026-12-16T14:43:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Are you wealthy for your age? Here\u2019s the net worth that puts you in the top 10% for your age group.",
-      "image": "news-images/066952fd9281bfb6fc5157b2.jpg",
-      "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-      "published": "2026-12-16T14:38:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Day 3 of Stocks Opening Higher. Will It Be Day 1 of Closing Gains?",
       "image": null,
       "link": "https://finance.yahoo.com/m/51b20c4c-c5ff-313d-ae1c-248ca553e34a/day-3-of-stocks-opening.html?.tsrc=rss",
       "published": "2026-12-16T14:35:09Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Microsoft, Apple and Alphabet need new dividend playbooks for the AI age, analyst says",
-      "image": "news-images/8ba128dc9c72ee37019f221f.jpg",
-      "link": "https://www.marketwatch.com/story/microsoft-apple-and-alphabet-need-new-dividend-playbooks-for-the-ai-age-analyst-says-932ab67c?mod=mw_rss_topstories",
-      "published": "2026-12-16T14:32:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -232,46 +272,6 @@
       "link": "https://247wallst.com/investing/2026/12/16/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell/?.tsrc=rss",
       "published": "2026-12-16T14:25:35Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it\u2019s mine.",
-      "image": "news-images/147fd57d81e4010440a2ca61.jpg",
-      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-      "published": "2026-12-16T14:18:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Nasdaq Composite Today: What Investors Need to Know Before the Opening Bell",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/16/nasdaq-composite-today-what-investors-need-to-know-before-the-opening-bell-2/?.tsrc=rss",
-      "published": "2026-12-16T14:15:49Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Wall Street Futures Point Higher as Investors Assess Inflation and Interest Rate Outlook: Dow Jones, S&P, Nasdaq",
-      "image": null,
-      "link": "https://investorshub.advfn.com/market-news/article/42002/wall-street-futures-point-higher-as-investors-assess-inflation-and-interest-rate-outlook-dow-jones-sp-nasdaq?.tsrc=rss",
-      "published": "2026-12-16T14:12:35Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/16/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-9/?.tsrc=rss",
-      "published": "2026-12-16T14:00:35Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Dow erases 2026 gains: Can a Santa Claus rally save the year?",
-      "image": null,
-      "link": "https://finance.yahoo.com/video/dow-erases-2026-gains-can-a-santa-claus-rally-save-the-year-135940037.html?.tsrc=rss",
-      "published": "2026-12-16T13:59:40Z",
-      "sentiment": "bullish"
     },
     {
       "category": "consumer",
@@ -322,7 +322,7 @@
       "sentiment": "bullish"
     }
   ],
-  "newest_item_published": "2026-12-16T16:09:34Z",
+  "newest_item_published": "2026-12-16T17:04:36Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-16T16:06:36Z",
+      "newest": "2026-12-16T17:04:36Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-16T16:04:00Z",
+      "newest": "2026-12-16T16:54:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -358,7 +358,7 @@
       "fetched": 17,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-16T15:34:54Z",
+      "newest": "2026-12-16T16:52:01Z",
       "ok": true
     }
   }
