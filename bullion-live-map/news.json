@@ -1,28 +1,52 @@
 {
-  "generated_at": "2026-12-16T17:12:08Z",
+  "generated_at": "2026-12-16T18:12:18Z",
   "headlines": [
     {
-      "category": "other",
-      "headline": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+      "category": "financials",
+      "headline": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-      "published": "2026-12-16T17:04:36Z",
-      "sentiment": "bullish"
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "published": "2026-12-16T18:09:56Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "How AI helped us plan a trip to Italy on our Social Security budget \u2014 and save hundreds of dollars",
+      "image": "news-images/300e2eeb4109a161ae7d319e.jpg",
+      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "published": "2026-12-16T18:04:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "published": "2026-12-16T18:01:41Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "We're buying more of this high-quality stock as its sell-off continues",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
+      "published": "2026-12-16T17:58:53Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "What the latest VIX spike may be trying to tell investors",
+      "image": null,
+      "link": "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html?.tsrc=rss",
+      "published": "2026-12-16T17:58:31Z",
+      "sentiment": "neutral"
     },
     {
       "category": "consumer",
       "headline": "United Airlines taps former American exec Raja to run lucrative loyalty program",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-      "published": "2026-12-16T17:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
-      "published": "2026-12-16T16:59:29Z",
+      "published": "2026-12-16T17:57:28Z",
       "sentiment": "neutral"
     },
     {
@@ -30,7 +54,87 @@
       "headline": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-      "published": "2026-12-16T16:57:30Z",
+      "published": "2026-12-16T17:52:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Midday, Dec. 16: Markets Muted, Micron Gains 6%",
+      "image": null,
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-midday-dec-16-markets-muted-micron-gains-6/?.tsrc=rss",
+      "published": "2026-12-16T17:38:29Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Software stocks could stage a comeback next year \u2014 and these 6 were just named top picks",
+      "image": "news-images/fdf923616dd75a2ad86ca197.jpg",
+      "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
+      "published": "2026-12-16T17:35:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "published": "2026-12-16T17:30:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Rise in Choppy Midday Trading as Chipmakers Attempt to Bounce",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-choppy-172530881.html?.tsrc=rss",
+      "published": "2026-12-16T17:25:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
+      "published": "2026-12-16T17:18:16Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
+      "image": "news-images/7c7d3aa96fb4b665e15c0325.jpg",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "published": "2026-12-16T17:16:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+      "image": "news-images/023e7f1eeee0c569b48908ef.jpg",
+      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+      "published": "2026-12-16T17:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018We want to avoid costly mistakes\u2019: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
+      "image": "news-images/8973bcd684c74febe6e2d20a.jpg",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "published": "2026-12-16T17:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Edges Up After Sell-Off; Nvidia Faces New Probe (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-edges.html?.tsrc=rss",
+      "published": "2026-12-16T17:12:27Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+      "published": "2026-12-16T16:59:29Z",
       "sentiment": "neutral"
     },
     {
@@ -99,34 +203,10 @@
     },
     {
       "category": "other",
-      "headline": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/rory-mcilroy-to-design-2031-ryder-cup-golf-course-in-spain-.html",
-      "published": "2026-12-16T16:27:51Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Jim Cramer's key to this oversold market and the chip stock 'you want to own'",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/16/cramers-key-to-oversold-market-and-the-chip-stock-you-want-to-own.html",
-      "published": "2026-12-16T16:27:45Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Your doctor is probably distracted. How to make them listen to you anyway.",
       "image": "news-images/b5472427cf0314fa94c3b6f5.jpg",
       "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
       "published": "2026-12-16T16:23:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Can the government, and billions of dollars, make flying safer and more efficient?",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/airline-safety-air-traffic-control.html",
-      "published": "2026-12-16T16:20:01Z",
       "sentiment": "neutral"
     },
     {
@@ -138,68 +218,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "WNBA MVP A'ja Wilson says the league needs a \u2018player-first\u2019 commissioner",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html",
-      "published": "2026-12-16T16:04:56Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Google unveils new AI cybersecurity model that it says is so powerful you aren\u2019t allowed to use it",
-      "image": "news-images/a8b5986b4822657b674534ef.jpg",
-      "link": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
-      "published": "2026-12-16T16:04:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
-      "published": "2026-12-16T16:03:55Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Nvidia\u2019s stock rallies, but the company\u2019s challenges are mounting",
-      "image": "news-images/7c7d3aa96fb4b665e15c0325.jpg",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-      "published": "2026-12-16T15:55:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "federal",
-      "headline": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
-      "image": "news-images/78c4f7867e724b0c5117b7ad.jpg",
-      "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
-      "published": "2026-12-16T15:41:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
       "image": null,
-      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow.html?.tsrc=rss",
-      "published": "2026-12-16T15:34:54Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Rand Paul\u2019s new proposal: No Social Security for the children of rich people",
-      "image": "news-images/6c6485d0f598da03465a9523.jpg",
-      "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-      "published": "2026-12-16T15:32:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
-      "image": "news-images/2f63a353e8e67044f2a4d1e7.jpg",
-      "link": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
-      "published": "2026-12-16T15:28:00Z",
-      "sentiment": "bearish"
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=03cb3ce1-7251-48c0-9ec5-4408bf580aba&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-16T15:55:33Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -242,36 +266,12 @@
       "sentiment": "bullish"
     },
     {
-      "category": "financials",
-      "headline": "Wall Street stocks make rebound effort, fall elsewhere",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html?.tsrc=rss",
-      "published": "2026-12-16T14:49:14Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Day 3 of Stocks Opening Higher. Will It Be Day 1 of Closing Gains?",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/51b20c4c-c5ff-313d-ae1c-248ca553e34a/day-3-of-stocks-opening.html?.tsrc=rss",
-      "published": "2026-12-16T14:35:09Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "tech",
       "headline": "Dow opens lower; S&P 500 and Nasdaq rise on gains in tech, AI stocks",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=22911b51-9d26-4d86-b70e-e68fbf6eef85&amp;mod=mw_rss_bulletins",
       "published": "2026-12-16T14:31:01Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/16/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell/?.tsrc=rss",
-      "published": "2026-12-16T14:25:35Z",
-      "sentiment": "neutral"
     },
     {
       "category": "consumer",
@@ -322,16 +322,16 @@
       "sentiment": "bullish"
     }
   ],
-  "newest_item_published": "2026-12-16T17:04:36Z",
-  "source_item_count": 67,
+  "newest_item_published": "2026-12-16T18:09:56Z",
+  "source_item_count": 65,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-16T17:04:36Z",
+      "newest": "2026-12-16T18:09:56Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,11 +340,11 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-16T16:54:00Z",
+      "newest": "2026-12-16T18:04:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 9,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
       "fresh": 10,
@@ -355,10 +355,10 @@
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 17,
-      "fresh": 16,
+      "fetched": 15,
+      "fresh": 15,
       "label": "Yahoo Finance",
-      "newest": "2026-12-16T16:52:01Z",
+      "newest": "2026-12-16T17:58:31Z",
       "ok": true
     }
   }
