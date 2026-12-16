@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-16T21:12:09Z",
+  "generated_at": "2026-12-16T21:40:21Z",
   "headlines": [
+    {
+      "category": "healthcare",
+      "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+      "published": "2026-12-16T21:29:28Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "How major US stock indexes fared Wednesday 12/16/2026",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212030028.html?.tsrc=rss",
+      "published": "2026-12-16T21:20:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/nearly-50percent-odds-that-bitcoin-hits-25000-before-100000-per-kalshi-.html",
+      "published": "2026-12-16T21:18:51Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Howard Lutnick will testify Thursday. He's already started answering questions",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
+      "published": "2026-12-16T21:15:47Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "image": "news-images/b4e2b75b099433243b420005.jpg",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "published": "2026-12-16T21:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "These hardware stocks look like the safest bets in an \u2018AI doomsday\u2019 scenario, analyst says",
+      "image": "news-images/4132a1c12b91dd8c65043cd5.jpg",
+      "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+      "published": "2026-12-16T21:13:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Charles Schwab's thinkorswim trading platform experiencing outage",
@@ -8,6 +56,14 @@
       "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
       "published": "2026-12-16T21:06:02Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Tech Stocks Rebounded After Two Losing Sessions. Markets Gained.",
+      "image": null,
+      "link": "https://www.ibtimes.com/us-markets-tech-rebound-micron-apple-memory-deal-3810984?.tsrc=rss",
+      "published": "2026-12-16T21:04:36Z",
+      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -58,14 +114,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "These hardware stocks look like the safest bets in an \u2018AI doomsday\u2019 scenario, analyst says",
-      "image": "news-images/4132a1c12b91dd8c65043cd5.jpg",
-      "link": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
-      "published": "2026-12-16T20:52:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Apple announces $8.5 billion deal with Micron for memory",
       "image": null,
@@ -79,14 +127,6 @@
       "image": "news-images/8973bcd684c74febe6e2d20a.jpg",
       "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
       "published": "2026-12-16T20:46:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Howard Lutnick will testify Thursday. He's already started answering questions",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/howard-lutnick-testimony-senate-nvidia-chips.html",
-      "published": "2026-12-16T20:42:53Z",
       "sentiment": "neutral"
     },
     {
@@ -155,35 +195,11 @@
     },
     {
       "category": "other",
-      "headline": "\u2018I cannot get my head around spending\u2019: I retired at 45 with $5 million and no kids \u2014 yet I only splurge on business-class flights",
-      "image": "news-images/5ef19a7d39daa4bf34d0f1ed.jpg",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "published": "2026-12-16T20:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1%",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-faces-shocking-reality-195243100.html?.tsrc=rss",
       "published": "2026-12-16T19:52:43Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-      "published": "2026-12-16T19:46:38Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Kathryn Minshew: Jensen Huang isn\u2019t the problem with corporate America, he\u2019s a symptom",
-      "image": null,
-      "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
-      "published": "2026-12-16T19:40:34Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -242,27 +258,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "consumer",
-      "headline": "Update: Equities Rise Intraday as Markets Parse Retail Sales Data",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-markets-parse-182614205.html?.tsrc=rss",
-      "published": "2026-12-16T18:26:14Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here\u2019s the possible danger to markets.",
       "image": "news-images/c007515e74187ac6b6f88a6d.jpg",
       "link": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
       "published": "2026-12-16T18:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "What the latest VIX spike may be trying to tell investors",
-      "image": null,
-      "link": "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html?.tsrc=rss",
-      "published": "2026-12-16T17:58:31Z",
       "sentiment": "neutral"
     },
     {
@@ -322,8 +322,8 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-16T21:06:02Z",
-  "source_item_count": 66,
+  "newest_item_published": "2026-12-16T21:29:28Z",
+  "source_item_count": 67,
   "sources": {
     "cnbc": {
       "contributed": 11,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-16T21:06:02Z",
+      "newest": "2026-12-16T21:29:28Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-16T21:00:00Z",
+      "newest": "2026-12-16T21:15:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -355,10 +355,10 @@
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 16,
-      "fresh": 16,
+      "fetched": 17,
+      "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-16T20:54:41Z",
+      "newest": "2026-12-16T21:20:30Z",
       "ok": true
     }
   }
