@@ -1,6 +1,102 @@
 {
-  "generated_at": "2026-12-16T19:12:04Z",
+  "generated_at": "2026-12-16T20:12:06Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Dow up, S&P 500 and Nasdaq rising sharply in final hour as tech stocks bounce",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c532ffdb-d747-4977-90c1-9de29c497a05&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-16T20:02:39Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Options Action: A massive trade just happened in Anthropic",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/a-massive-trade-just-happened-in-anthropic-watch-options-action-live.html",
+      "published": "2026-12-16T20:02:07Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Principal CEO: Signs \u2018AI was involved\u2019 in cyberattack",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/principal-ceo-cyberattack-ai.html",
+      "published": "2026-12-16T20:01:23Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018I cannot get my head around spending\u2019: I retired at 45 with $5 million and no kids \u2014 yet I only splurge on business-class flights",
+      "image": "news-images/5ef19a7d39daa4bf34d0f1ed.jpg",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "published": "2026-12-16T20:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1%",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-faces-shocking-reality-195243100.html?.tsrc=rss",
+      "published": "2026-12-16T19:52:43Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+      "published": "2026-12-16T19:46:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+      "published": "2026-12-16T19:42:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Kathryn Minshew: Jensen Huang isn\u2019t the problem with corporate America, he\u2019s a symptom",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/16/jensen-huang-ceo-accountability.html",
+      "published": "2026-12-16T19:40:34Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+      "published": "2026-12-16T19:37:50Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Wednesday Rally Trims Weekly Losses as Semiconductor Gauge Jumps Over 5% on the Day",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wednesday-rally-trims-weekly-losses-192800831.html?.tsrc=rss",
+      "published": "2026-12-16T19:28:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+      "published": "2026-12-16T19:15:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Missed retirement withdrawals cost Americans over $1 billion a year. Here\u2019s an easy fix.",
+      "image": "news-images/0c8a094f38666ae11fb8397d.jpg",
+      "link": "https://www.marketwatch.com/story/missed-rmds-cost-americans-over-1-billion-a-year-heres-an-easy-fix-9b3afca5?mod=mw_rss_topstories",
+      "published": "2026-12-16T19:12:00Z",
+      "sentiment": "bearish"
+    },
     {
       "category": "other",
       "headline": "Here\u2019s how to get your spark back at work",
@@ -39,14 +135,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow%2C.html?.tsrc=rss",
       "published": "2026-12-16T18:48:54Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
-      "published": "2026-12-16T18:44:55Z",
       "sentiment": "neutral"
     },
     {
@@ -90,14 +178,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
-      "published": "2026-12-16T18:21:38Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
       "image": null,
@@ -111,14 +191,6 @@
       "image": "news-images/b5472427cf0314fa94c3b6f5.jpg",
       "link": "https://www.marketwatch.com/story/your-doctor-is-probably-distracted-how-to-make-them-listen-to-you-anyway-2aa24a24?mod=mw_rss_topstories",
       "published": "2026-12-16T18:19:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Use 5 phrases to respond to family 'guilt traps' during the holidays\u2014without causing a fight, says Harvard-trained psychologist",
-      "image": null,
-      "link": "https://www.cnbc.com/make-it/2026/12/16/holiday-family-guilt-trips-boundary-phrases.html",
-      "published": "2026-12-16T18:15:01Z",
       "sentiment": "neutral"
     },
     {
@@ -138,14 +210,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "financials",
-      "headline": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-      "published": "2026-12-16T18:09:56Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "federal",
       "headline": "How AI helped us plan a trip to Italy on our Social Security budget \u2014 and save hundreds of dollars",
       "image": "news-images/300e2eeb4109a161ae7d319e.jpg",
@@ -154,35 +218,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "crypto",
-      "headline": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
-      "published": "2026-12-16T18:01:41Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "We're buying more of this high-quality stock as its sell-off continues",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
-      "published": "2026-12-16T17:58:53Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "What the latest VIX spike may be trying to tell investors",
       "image": null,
       "link": "https://finance.yahoo.com/video/what-the-latest-vix-spike-may-be-trying-to-tell-investors-175831474.html?.tsrc=rss",
       "published": "2026-12-16T17:58:31Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
-      "published": "2026-12-16T17:57:28Z",
       "sentiment": "neutral"
     },
     {
@@ -210,35 +250,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting",
-      "image": "news-images/7c7d3aa96fb4b665e15c0325.jpg",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-      "published": "2026-12-16T17:16:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-      "image": "news-images/023e7f1eeee0c569b48908ef.jpg",
-      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-      "published": "2026-12-16T17:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "SCHD's Top Consumer Holdings Look Like Buys for 2027",
       "image": null,
       "link": "https://www.fool.com/investing/2026/12/16/schds-top-consumer-holdings-look-like-buys-for-2027/?.tsrc=rss",
       "published": "2026-12-16T16:52:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Flat Market? Rule Breakers Want Stocks That Ran!",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/16/flat-market-rule-breakers-want-stocks-that-ran/?.tsrc=rss",
-      "published": "2026-12-16T16:42:01Z",
       "sentiment": "neutral"
     },
     {
@@ -256,14 +272,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=03cb3ce1-7251-48c0-9ec5-4408bf580aba&amp;mod=mw_rss_bulletins",
       "published": "2026-12-16T15:55:33Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market News for Dec 16, 2026",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-16-152400692.html?.tsrc=rss",
-      "published": "2026-12-16T15:24:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -312,18 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=63d7f6ca-b8f3-4958-9ef9-6a11b12d9618&amp;mod=mw_rss_bulletins",
       "published": "2026-12-15T21:28:38Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Dow ends nearly 800 points down, erases 2026 gains as U.S. stocks keep sliding",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b96a2c1-ce6b-491d-83df-c031be9262f3&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-15T21:02:56Z",
-      "sentiment": "bullish"
     }
   ],
-  "newest_item_published": "2026-12-16T19:04:00Z",
-  "source_item_count": 64,
+  "newest_item_published": "2026-12-16T20:02:39Z",
+  "source_item_count": 65,
   "sources": {
     "cnbc": {
       "contributed": 11,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-16T19:02:28Z",
+      "newest": "2026-12-16T20:02:07Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-16T19:04:00Z",
+      "newest": "2026-12-16T20:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-16T18:57:58Z",
+      "newest": "2026-12-16T20:02:39Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 14,
-      "fresh": 14,
+      "fetched": 15,
+      "fresh": 15,
       "label": "Yahoo Finance",
-      "newest": "2026-12-16T18:48:54Z",
+      "newest": "2026-12-16T19:52:43Z",
       "ok": true
     }
   }
