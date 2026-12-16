@@ -1,20 +1,132 @@
 {
-  "generated_at": "2026-12-16T15:12:05Z",
+  "generated_at": "2026-12-16T16:12:07Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Google built a powerful new AI \u2014 and you\u2019re not allowed to use it",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5850f721-5d3d-4447-8bc1-194554229268&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-16T16:09:34Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/16/supreme-court-trump-carroll-appeal.html",
-      "published": "2026-12-16T15:10:54Z",
+      "published": "2026-12-16T16:06:36Z",
       "sentiment": "bullish"
     },
     {
       "category": "other",
-      "headline": "Principal\u2019s 401(k) accounts are back online after outage. What to check when you log in",
+      "headline": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html",
-      "published": "2026-12-16T15:09:38Z",
+      "link": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+      "published": "2026-12-16T16:05:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "WNBA MVP A'ja Wilson says the league needs a \u2018player-first\u2019 commissioner",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/wnba-mvp-aja-wilson-says-league-needs-a-player-first-commissioner.html",
+      "published": "2026-12-16T16:04:56Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Google unveils new AI cybersecurity model that it says is so powerful you aren\u2019t allowed to use it",
+      "image": "news-images/a8b5986b4822657b674534ef.jpg",
+      "link": "https://www.marketwatch.com/story/google-unveils-new-ai-cybersecurity-model-that-it-says-is-so-powerful-you-arent-allowed-to-use-it-614789e0?mod=mw_rss_topstories",
+      "published": "2026-12-16T16:04:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+      "published": "2026-12-16T16:03:55Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "published": "2026-12-16T16:00:01Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "published": "2026-12-16T15:57:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia\u2019s stock rallies, but the company\u2019s challenges are mounting",
+      "image": "news-images/7c7d3aa96fb4b665e15c0325.jpg",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+      "published": "2026-12-16T15:55:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "federal",
+      "headline": "Global central banks are poised for a rare wave of synchronized rate hikes. Here is what markets expect.",
+      "image": "news-images/78c4f7867e724b0c5117b7ad.jpg",
+      "link": "https://www.marketwatch.com/story/global-central-banks-are-poised-for-a-rare-wave-of-synchronized-rate-hikes-here-is-what-markets-expect-7bd13d3b?mod=mw_rss_topstories",
+      "published": "2026-12-16T15:41:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Falls, Salesforce Slides; Micron, Anthropic, Nvidia Rally (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow.html?.tsrc=rss",
+      "published": "2026-12-16T15:34:54Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "Rand Paul\u2019s new proposal: No Social Security for the children of rich people",
+      "image": "news-images/6c6485d0f598da03465a9523.jpg",
+      "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
+      "published": "2026-12-16T15:32:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Not-so-merry Christmas? U.S. economy appears to stumble at the end of the year.",
+      "image": "news-images/2f63a353e8e67044f2a4d1e7.jpg",
+      "link": "https://www.marketwatch.com/story/not-so-merry-christmas-u-s-economy-appears-to-stumble-at-the-end-of-the-year-db55f113?mod=mw_rss_topstories",
+      "published": "2026-12-16T15:28:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "realestate",
+      "headline": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/homebuilders-warn-frozen-housing-market-could-impact-2027-economy.html",
+      "published": "2026-12-16T15:27:07Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "financials",
+      "headline": "Wall Street's December nightmare: What investors should do next",
+      "image": null,
+      "link": "https://finance.yahoo.com/video/wall-streets-december-nightmare-what-investors-should-do-next-152325158.html?.tsrc=rss",
+      "published": "2026-12-16T15:23:25Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Apple announces $8.5 billion deal with Micron for memory",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+      "published": "2026-12-16T15:18:58Z",
       "sentiment": "neutral"
     },
     {
@@ -22,7 +134,15 @@
       "headline": "Property Play: Major technology partnership announced to make buildings healthier",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/16/major-technology-partnership-announced-to-make-buildings-healthier.html",
-      "published": "2026-12-16T15:03:50Z",
+      "published": "2026-12-16T15:14:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Principal\u2019s 401(k) accounts are back online after outage. What to check when you log in",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/15/principal-401k-outage-what-to-check.html",
+      "published": "2026-12-16T15:09:38Z",
       "sentiment": "neutral"
     },
     {
@@ -51,14 +171,6 @@
     },
     {
       "category": "tech",
-      "headline": "Apple announces $8.5 billion deal with Micron for memory",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
-      "published": "2026-12-16T14:53:36Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Micron's stock jumps after Apple announces $8.5B U.S. memory-chip deal",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=82b5f123-4c30-4801-89d8-448fdba75221&amp;mod=mw_rss_bulletins",
@@ -72,22 +184,6 @@
       "link": "https://finance.yahoo.com/economy/policy/articles/asian-stocks-extend-selling-traders-023757545.html?.tsrc=rss",
       "published": "2026-12-16T14:49:14Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-      "published": "2026-12-16T14:45:46Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Falls As Salesforce, UnitedHealth Slide; Anthropic, Nvidia Shares Rally (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/e984e570-ded6-3ce1-bf95-659486a14b54/stock-market-today%3A-dow-falls.html?.tsrc=rss",
-      "published": "2026-12-16T14:44:17Z",
-      "sentiment": "bearish"
     },
     {
       "category": "tech",
@@ -147,14 +243,6 @@
     },
     {
       "category": "other",
-      "headline": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-      "image": "news-images/023e7f1eeee0c569b48908ef.jpg",
-      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-      "published": "2026-12-16T14:16:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Nasdaq Composite Today: What Investors Need to Know Before the Opening Bell",
       "image": null,
       "link": "https://247wallst.com/investing/2026/12/16/nasdaq-composite-today-what-investors-need-to-know-before-the-opening-bell-2/?.tsrc=rss",
@@ -171,34 +259,10 @@
     },
     {
       "category": "other",
-      "headline": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/16/jim-cramers-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "published": "2026-12-16T14:06:20Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
       "image": null,
       "link": "https://247wallst.com/investing/2026/12/16/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-9/?.tsrc=rss",
       "published": "2026-12-16T14:00:35Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/american-airlines-aadvantage-status-requirements.html",
-      "published": "2026-12-16T14:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018We want to avoid costly mistakes\u2019: My son will receive a $300,000 settlement. How does he protect it from the IRS?",
-      "image": "news-images/8973bcd684c74febe6e2d20a.jpg",
-      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "published": "2026-12-16T14:00:00Z",
       "sentiment": "neutral"
     },
     {
@@ -208,54 +272,6 @@
       "link": "https://finance.yahoo.com/video/dow-erases-2026-gains-can-a-santa-claus-rally-save-the-year-135940037.html?.tsrc=rss",
       "published": "2026-12-16T13:59:40Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "healthcare",
-      "headline": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-      "published": "2026-12-16T13:52:39Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Update: Recovery in AI Stocks Nudges US Equity Futures Higher Pre-Bell",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/recovery-ai-stocks-nudges-us-134718106.html?.tsrc=rss",
-      "published": "2026-12-16T13:47:18Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Plunging gas prices give shoppers a boost. Retail sales rose sharply and pointed to a strong economy.",
-      "image": "news-images/d2a5d52b5f93c62588076462.jpg",
-      "link": "https://www.marketwatch.com/story/plunging-gas-prices-give-shoppers-a-boost-retail-sales-rose-sharply-in-november-ac52c185?mod=mw_rss_topstories",
-      "published": "2026-12-16T13:46:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Principal Financial and Allstate say its outages were no big deal. The stock market says otherwise.",
-      "image": "news-images/301e44f78add4f5b04440ae3.jpg",
-      "link": "https://www.marketwatch.com/story/principal-financial-and-allstate-say-its-outages-were-no-big-deal-the-stock-market-says-otherwise-0bbbc9b4?mod=mw_rss_topstories",
-      "published": "2026-12-16T13:45:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Rand Paul\u2019s new proposal: No Social Security for the children of rich people",
-      "image": "news-images/6c6485d0f598da03465a9523.jpg",
-      "link": "https://www.marketwatch.com/story/rand-pauls-new-proposal-no-social-security-for-the-children-of-rich-people-a6220556?mod=mw_rss_topstories",
-      "published": "2026-12-16T13:33:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia\u2019s Huang admitted to affairs with more foreign nationals, sources say",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
-      "published": "2026-12-16T12:55:28Z",
-      "sentiment": "neutral"
     },
     {
       "category": "consumer",
@@ -304,34 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6984aeb-f4bc-4bfa-a73b-ea672831e901&amp;mod=mw_rss_bulletins",
       "published": "2026-12-15T20:11:43Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "How \u2018Magic: The Gathering\u2019 went from niche card game to $600 million franchise",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b282df88-d5de-4023-8421-ade5d3d023cd&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-15T19:48:18Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Dow loses its grip on 2026 gains, with Nasdaq not far behind \u2014 live coverage",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6945b821-d4c2-4a2f-8415-a805b2d3a487&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-15T18:32:40Z",
-      "sentiment": "bullish"
     }
   ],
-  "newest_item_published": "2026-12-16T15:10:54Z",
+  "newest_item_published": "2026-12-16T16:09:34Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-16T15:10:54Z",
+      "newest": "2026-12-16T16:06:36Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,16 +340,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-16T14:59:00Z",
+      "newest": "2026-12-16T16:04:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 10,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-16T14:52:40Z",
+      "newest": "2026-12-16T16:09:34Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 17,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-16T14:55:45Z",
+      "newest": "2026-12-16T15:34:54Z",
       "ok": true
     }
   }
