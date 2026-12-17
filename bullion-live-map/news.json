@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-17T18:20:57Z",
+  "generated_at": "2026-12-17T19:12:18Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "published": "2026-12-17T19:08:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Update: Chipmakers Send US Equity Indexes Higher Amid Thin Trading Volumes, Soaring Treasury Yields",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/chipmakers-send-us-equity-indexes-190438028.html?.tsrc=rss",
+      "published": "2026-12-17T19:04:38Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+      "published": "2026-12-17T19:03:51Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Gain Thursday Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-thursday-185434451.html?.tsrc=rss",
+      "published": "2026-12-17T18:54:34Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "published": "2026-12-17T18:51:56Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow up 1,000 points, Nasdaq soaring 4% as stocks skyrocket in tech-led rally",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b3c80d46-9958-4487-9ae9-2cf31426f272&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-17T18:34:39Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "federal",
+      "headline": "We used AI to plan a trip to Italy on our Social Security budget \u2014 and saved hundreds of dollars",
+      "image": "news-images/300e2eeb4109a161ae7d319e.jpg",
+      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "published": "2026-12-17T18:26:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia catapults US stocks after Lutnick hearing provides \u2018no smoking gun\u2019",
+      "image": null,
+      "link": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks?.tsrc=rss",
+      "published": "2026-12-17T18:25:25Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: Equity Markets Rally Intraday as Nvidia Leads Tech Higher",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-rally-intraday-nvidia-181825405.html?.tsrc=rss",
+      "published": "2026-12-17T18:18:25Z",
+      "sentiment": "bullish"
+    },
     {
       "category": "other",
       "headline": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -15,6 +87,14 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
       "published": "2026-12-17T18:13:56Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/scout-motors-audi-suv-south-carolina.html",
+      "published": "2026-12-17T18:10:00Z",
       "sentiment": "neutral"
     },
     {
@@ -106,14 +186,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-      "published": "2026-12-17T17:40:41Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "consumer",
       "headline": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
       "image": null,
@@ -130,22 +202,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "Nike is set to report earnings after the bell. Here's what to expect",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-      "published": "2026-12-17T17:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-      "published": "2026-12-17T16:47:40Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Nvidia, AMD and Dell Lead Broad Market Rally as Nasdaq Climbs 3%",
       "image": null,
@@ -159,14 +215,6 @@
       "image": "news-images/b25964145b2947fdd2d14210.jpg",
       "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
       "published": "2026-12-17T16:28:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "published": "2026-12-17T16:27:31Z",
       "sentiment": "neutral"
     },
     {
@@ -211,14 +259,6 @@
     },
     {
       "category": "tech",
-      "headline": "Nvidia\u2019s stock heads for its biggest gain since the day of Jensen Huang\u2019s return",
-      "image": "news-images/08c617f9eb73a31353f81ed6.jpg",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-      "published": "2026-12-17T15:35:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
       "headline": "Nvidia\u2019s stock is having its best day since Jensen Huang\u2019s reinstatement as CEO",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=830ab5be-f345-46d8-b3ef-f4349ef78bf3&amp;mod=mw_rss_bulletins",
@@ -235,35 +275,11 @@
     },
     {
       "category": "other",
-      "headline": "The Stock Market Relief Rally Rages On",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/9ed7e802-4297-3ec7-b69f-2cb878afcddc/the-stock-market-relief-rally.html?.tsrc=rss",
-      "published": "2026-12-17T14:51:20Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
       "headline": "U.S. stocks trade higher as tech-led rebound continues \u2014 follow for live updates",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3c387027-3d8b-4bb9-a0aa-9c636927611a&amp;mod=mw_rss_bulletins",
       "published": "2026-12-17T14:42:17Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Pre-Markets Up Amid Plethora of Economic Data",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/articles/pre-markets-amid-plethora-economic-144000466.html?.tsrc=rss",
-      "published": "2026-12-17T14:40:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/17/stock-market-today-dow-sp-500-and-nasdaq-in-focus-at-the-opening-bell-10/?.tsrc=rss",
-      "published": "2026-12-17T14:23:41Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -272,14 +288,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1382ba3e-f34a-4ce3-a02b-cf2336a0a857&amp;mod=mw_rss_bulletins",
       "published": "2026-12-17T14:06:55Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Update: US Equity Futures Rise Pre-Bell as Tech Stocks Continue Rally",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-135840616.html?.tsrc=rss",
-      "published": "2026-12-17T13:58:40Z",
-      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=74ba0b74-9f25-43f0-acc5-1dcab1877e8e&amp;mod=mw_rss_bulletins",
       "published": "2026-12-17T12:16:12Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ba0be7e-1bf4-4e27-a709-b71de3b9e5d6&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-16T23:29:04Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-17T18:15:00Z",
+  "newest_item_published": "2026-12-17T19:08:21Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-17T18:13:56Z",
+      "newest": "2026-12-17T19:08:21Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-17T18:15:00Z",
+      "newest": "2026-12-17T18:26:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-17T18:03:37Z",
+      "newest": "2026-12-17T18:34:39Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-17T18:08:31Z",
+      "newest": "2026-12-17T19:04:38Z",
       "ok": true
     }
   }
