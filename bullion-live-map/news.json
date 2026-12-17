@@ -1,13 +1,125 @@
 {
-  "generated_at": "2026-12-17T13:12:10Z",
+  "generated_at": "2026-12-17T14:12:05Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "published": "2026-12-17T14:09:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Lutnick defends handling of Nvidia chip exports to China at Senate hearing",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1382ba3e-f34a-4ce3-a02b-cf2336a0a857&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-17T14:06:55Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/17/jim-cramers-top-10-things-to-watch-in-the-stock-market-thursday.html",
+      "published": "2026-12-17T14:04:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Today: Dow Rallies Ahead Of Lutnick Testimony; Micron Jumps With Earnings On Tap (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow.html?.tsrc=rss",
+      "published": "2026-12-17T14:03:14Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Lutnick defends his handling of Nvidia\u2019s advanced chips at Senate hearing, touting his \u2018much, much stronger\u2019 rules",
+      "image": "news-images/2530915542df32415cfdc18d.jpg",
+      "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+      "published": "2026-12-17T14:03:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Futures Rise Pre-Bell as Tech Stocks Continue Rally",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-135840616.html?.tsrc=rss",
+      "published": "2026-12-17T13:58:40Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
+      "published": "2026-12-17T13:53:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Need to Know: What the Nvidia board knew and when it knew it",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7f855902-bce3-4148-98c1-25ab78d62ff2&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-17T13:52:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+      "published": "2026-12-17T13:51:23Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "The soup aisle is getting a makeover thanks to America\u2019s unyielding quest for protein",
+      "image": "news-images/7b478711e328f2749c54229f.jpg",
+      "link": "https://www.marketwatch.com/story/the-soup-aisle-is-getting-a-makeover-thanks-to-americas-unyielding-quest-for-protein-0d2a4f1a?mod=mw_rss_topstories",
+      "published": "2026-12-17T13:43:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "published": "2026-12-17T13:27:23Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "published": "2026-12-17T13:22:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
+      "published": "2026-12-17T13:12:28Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "healthcare",
       "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "published": "2026-12-17T13:11:29Z",
+      "published": "2026-12-17T13:11:58Z",
       "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Thursday as Technology Shares Rebound",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130957753.html?.tsrc=rss",
+      "published": "2026-12-17T13:09:57Z",
+      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -35,11 +147,19 @@
     },
     {
       "category": "other",
-      "headline": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
+      "headline": "Stock Market News for Dec 17, 2026",
       "image": null,
-      "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
-      "published": "2026-12-17T12:56:13Z",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-17-125700962.html?.tsrc=rss",
+      "published": "2026-12-17T12:57:00Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/dunesday-disney-vs-warner-bros-opening-weekend.html",
+      "published": "2026-12-17T12:55:01Z",
+      "sentiment": "bullish"
     },
     {
       "category": "consumer",
@@ -66,14 +186,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "industrials",
-      "headline": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-      "published": "2026-12-17T12:48:31Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Stock Futures Rise Amid Tech Rebound as Traders Await Micron Earnings",
       "image": null,
@@ -87,22 +199,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9cb9da07-6a03-4a5d-8f15-4fa4a1c8de08&amp;mod=mw_rss_bulletins",
       "published": "2026-12-17T12:37:08Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Bank of England holds interest rates at 4%, against expectations",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "published": "2026-12-17T12:34:42Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "international",
-      "headline": "TikTok fined $2 billion by EU over \u2018harmful\u2019 addictive app design",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
-      "published": "2026-12-17T12:17:23Z",
       "sentiment": "neutral"
     },
     {
@@ -155,42 +251,10 @@
     },
     {
       "category": "tech",
-      "headline": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-      "published": "2026-12-17T12:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-      "published": "2026-12-17T12:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
-      "published": "2026-12-17T12:00:01Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
       "headline": "AI spending could keep growing and stocks could still get crushed, Goldman Sachs warns",
       "image": null,
       "link": "https://finance.yahoo.com/markets/article/ai-spending-could-keep-growing-and-stocks-could-still-get-crushed-goldman-sachs-warns-114316989.html?.tsrc=rss",
       "published": "2026-12-17T11:43:16Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-market-value-renault-autos.html",
-      "published": "2026-12-17T11:40:02Z",
       "sentiment": "neutral"
     },
     {
@@ -227,54 +291,6 @@
     },
     {
       "category": "other",
-      "headline": "The Stock Market Has Done This Only 14 Times in the Last 50 Years, and History Is Clear About What Comes Next in 2027",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/17/stock-market-done-this-14-times-what-comes-next-2027/?.tsrc=rss",
-      "published": "2026-12-17T10:13:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "The stock market is pricing in almost double the recession risk that Wall Street economists see",
-      "image": "news-images/8f4fdc78288d0446e62c271a.jpg",
-      "link": "https://www.marketwatch.com/story/the-stock-market-is-pricing-in-almost-double-the-recession-risk-that-wall-street-economists-see-f448220a?mod=mw_rss_topstories",
-      "published": "2026-12-17T09:51:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "The Fed's Latest December Inflation Update Is a Double-Edged Sword for the Stock Market",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/17/the-fed-latest-december-inflation-update-is-a-double-edged-sword-for-the-stock-market/?.tsrc=rss",
-      "published": "2026-12-17T09:22:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron earnings on deck",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html?.tsrc=rss",
-      "published": "2026-12-17T09:15:48Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Bill Ackman Says Stocks He Knows Are \u2018Stupid Cheap\u2019 as Dow Sits in the Red and AI Worries Linger",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/bill-ackman-says-stocks-knows-063057151.html?.tsrc=rss",
-      "published": "2026-12-17T06:30:57Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-      "image": "news-images/b4e2b75b099433243b420005.jpg",
-      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-      "published": "2026-12-17T01:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ba0be7e-1bf4-4e27-a709-b71de3b9e5d6&amp;mod=mw_rss_bulletins",
@@ -304,26 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2e7a0087-2243-469b-9ae0-8808638a08a2&amp;mod=mw_rss_bulletins",
       "published": "2026-12-16T21:02:38Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Dow up, S&P 500 and Nasdaq rising sharply in final hour as tech stocks bounce",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c532ffdb-d747-4977-90c1-9de29c497a05&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-16T20:02:39Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Bond-market warnings about an economic slowdown are growing louder by the day",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=338416ba-baf6-4fee-882e-05f8d063c1f4&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-16T18:57:58Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-17T13:11:29Z",
-  "source_item_count": 69,
+  "newest_item_published": "2026-12-17T14:09:02Z",
+  "source_item_count": 68,
   "sources": {
     "cnbc": {
       "contributed": 11,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-17T13:11:29Z",
+      "newest": "2026-12-17T14:09:02Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-17T13:06:00Z",
+      "newest": "2026-12-17T14:03:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-17T12:54:00Z",
+      "newest": "2026-12-17T14:06:55Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 19,
-      "fresh": 19,
+      "fetched": 18,
+      "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-17T12:59:37Z",
+      "newest": "2026-12-17T14:03:14Z",
       "ok": true
     }
   }
