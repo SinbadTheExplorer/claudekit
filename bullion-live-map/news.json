@@ -1,12 +1,36 @@
 {
-  "generated_at": "2026-12-17T16:12:08Z",
+  "generated_at": "2026-12-17T17:12:27Z",
   "headlines": [
     {
-      "category": "other",
-      "headline": "Lutnick incurs bipartisan backlash over Commerce Department export controls",
+      "category": "consumer",
+      "headline": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
       "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b23a5d46-c50d-41c6-9fb5-5083227320de&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-17T16:03:41Z",
+      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "published": "2026-12-17T17:11:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia\u2019s advanced chips at Senate hearing",
+      "image": "news-images/f98199802275d60a902d758e.jpg",
+      "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
+      "published": "2026-12-17T17:09:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Stellantis stock rebounds as automaker \u2018firmly denies\u2019 plans for a capital raise",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+      "published": "2026-12-17T17:08:07Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Nike is set to report earnings after the bell. Here's what to expect",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "published": "2026-12-17T17:00:01Z",
       "sentiment": "neutral"
     },
     {
@@ -14,7 +38,95 @@
       "headline": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-      "published": "2026-12-17T16:02:48Z",
+      "published": "2026-12-17T16:47:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "House votes to override Trump veto of Epstein files bill",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "published": "2026-12-17T16:32:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia, AMD and Dell Lead Broad Market Rally as Nasdaq Climbs 3%",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-dell-lead-broad-163058354.html?.tsrc=rss",
+      "published": "2026-12-17T16:30:58Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Why AMD and Broadcom are among Wells Fargo\u2019s top chip stocks for next year \u2014 but Micron isn\u2019t",
+      "image": "news-images/b25964145b2947fdd2d14210.jpg",
+      "link": "https://www.marketwatch.com/story/why-amd-and-broadcom-are-among-wells-fargos-top-chip-stocks-for-next-year-but-micron-isnt-d9cadfe7?mod=mw_rss_topstories",
+      "published": "2026-12-17T16:28:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
+      "published": "2026-12-17T16:27:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "How to protect your money and data from AI threats \u2014 and prepare for outages",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
+      "published": "2026-12-17T16:26:22Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+      "published": "2026-12-17T16:26:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Dow Jumps 750 Points As Lutnick Testifies; Chips, AI Stocks Lead (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
+      "published": "2026-12-17T16:20:54Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "federal",
+      "headline": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "published": "2026-12-17T16:18:27Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
+      "published": "2026-12-17T16:17:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why the E.U. just fined TikTok $2 billion for acting like a \u2018slot machine\u2019 \u2014 and ordered it to kill infinite scroll",
+      "image": "news-images/d9af3acbf4c56ecde9a9c304.jpg",
+      "link": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+      "published": "2026-12-17T16:11:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Lutnick incurs bipartisan backlash over Commerce Department export controls",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b23a5d46-c50d-41c6-9fb5-5083227320de&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-17T16:03:41Z",
       "sentiment": "neutral"
     },
     {
@@ -42,30 +154,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "House votes to override Trump veto of Epstein files bill",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-      "published": "2026-12-17T15:55:22Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia\u2019s advanced chips at Senate hearing",
-      "image": "news-images/f98199802275d60a902d758e.jpg",
-      "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-      "published": "2026-12-17T15:47:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "published": "2026-12-17T15:40:36Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Nvidia\u2019s stock heads for its biggest gain since the day of Jensen Huang\u2019s return",
       "image": "news-images/08c617f9eb73a31353f81ed6.jpg",
@@ -82,28 +170,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "healthcare",
-      "headline": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-      "published": "2026-12-17T15:30:43Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "federal",
       "headline": "We planned a trip to Italy on our Social Security budget \u2014 and saved hundreds of dollars by using AI",
       "image": "news-images/300e2eeb4109a161ae7d319e.jpg",
       "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
       "published": "2026-12-17T15:30:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Up 500 Points As Lutnick Testifies; Chip Firms, Micron Surge (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-up.html?.tsrc=rss",
-      "published": "2026-12-17T15:19:31Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -115,10 +187,10 @@
     },
     {
       "category": "other",
-      "headline": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
+      "headline": "Jobless Claims Decreased More Than Expected",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/samsung-stake-us-korea-denial.html",
-      "published": "2026-12-17T15:11:08Z",
+      "link": "https://finance.yahoo.com/economy/articles/jobless-claims-decreased-more-expected-151100338.html?.tsrc=rss",
+      "published": "2026-12-17T15:11:00Z",
       "sentiment": "neutral"
     },
     {
@@ -130,22 +202,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "European Central Bank follows Fed with rate hike after surprise UK hold",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "published": "2026-12-17T15:09:51Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-      "published": "2026-12-17T15:08:21Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "healthcare",
       "headline": "Moderna\u2019s stock rallies as vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
       "image": "news-images/00518b3315300077fbbd5f14.jpg",
@@ -154,36 +210,12 @@
       "sentiment": "bullish"
     },
     {
-      "category": "financials",
-      "headline": "My best friend paused paying off her $61,000 in student loans for years. Here\u2019s what experts say she should do.",
-      "image": "news-images/79a2c24f7cdca492d00a6412.jpg",
-      "link": "https://www.marketwatch.com/story/my-best-friend-paused-paying-off-her-61-000-in-student-loans-for-years-heres-what-experts-say-she-should-do-86bbb067?mod=mw_rss_topstories",
-      "published": "2026-12-17T15:07:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
-      "published": "2026-12-17T15:04:28Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
-      "headline": "They landed jobs in one of the worst markets for new grads in years. Here\u2019s how they did it.",
-      "image": "news-images/63c5cc41584ab030920c17e1.jpg",
-      "link": "https://www.marketwatch.com/story/they-landed-jobs-in-one-of-the-worst-markets-for-new-grads-in-years-heres-how-they-did-it-ce63733d?mod=mw_rss_topstories",
-      "published": "2026-12-17T15:04:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Chipotle\u2019s removal of nonstick grill liners may be a tougher sell for other chains",
+      "headline": "The Stock Market Relief Rally Rages On",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/chipotle-nonstick-grill-liners.html",
-      "published": "2026-12-17T14:46:22Z",
-      "sentiment": "neutral"
+      "link": "https://finance.yahoo.com/m/9ed7e802-4297-3ec7-b69f-2cb878afcddc/the-stock-market-relief-rally.html?.tsrc=rss",
+      "published": "2026-12-17T14:51:20Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -200,22 +232,6 @@
       "link": "https://finance.yahoo.com/economy/articles/pre-markets-amid-plethora-economic-144000466.html?.tsrc=rss",
       "published": "2026-12-17T14:40:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "New York City Council votes on delivery bill Amazon has fought for months",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-      "published": "2026-12-17T14:39:23Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The Stock Market Relief Rally Rages On",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/9ed7e802-4297-3ec7-b69f-2cb878afcddc/the-stock-market-relief-rally.html?.tsrc=rss",
-      "published": "2026-12-17T14:31:42Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -250,35 +266,19 @@
       "sentiment": "neutral"
     },
     {
+      "category": "tech",
+      "headline": "Stock Market Today: Nasdaq, S&P 500 Soar as Nvidia Paces AI Rally; Dow Jumps More Than 700 Points",
+      "image": null,
+      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12172026-12388793?.tsrc=rss",
+      "published": "2026-12-17T13:23:55Z",
+      "sentiment": "bullish"
+    },
+    {
       "category": "other",
       "headline": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
       "image": null,
       "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
       "published": "2026-12-17T13:12:28Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Thursday as Technology Shares Rebound",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-130957753.html?.tsrc=rss",
-      "published": "2026-12-17T13:09:57Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "US Equity Futures Rise Pre-Bell as Tech Stocks Continue Rally",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-125937152.html?.tsrc=rss",
-      "published": "2026-12-17T12:59:37Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market News for Dec 17, 2026",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-17-125700962.html?.tsrc=rss",
-      "published": "2026-12-17T12:57:00Z",
       "sentiment": "neutral"
     },
     {
@@ -322,7 +322,7 @@
       "sentiment": "bearish"
     }
   ],
-  "newest_item_published": "2026-12-17T16:03:41Z",
+  "newest_item_published": "2026-12-17T17:11:43Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-17T16:02:48Z",
+      "newest": "2026-12-17T17:11:43Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-17T16:00:00Z",
+      "newest": "2026-12-17T17:09:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -356,9 +356,9 @@
       "contributed": 10,
       "error": null,
       "fetched": 18,
-      "fresh": 17,
+      "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-17T15:57:54Z",
+      "newest": "2026-12-17T16:30:58Z",
       "ok": true
     }
   }
