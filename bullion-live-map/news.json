@@ -1,12 +1,188 @@
 {
-  "generated_at": "2026-12-17T21:12:20Z",
+  "generated_at": "2026-12-17T22:44:55Z",
   "headlines": [
     {
+      "category": "financials",
+      "headline": "Nike\u2019s earnings and slow turnaround plans test Wall Street\u2019s patience",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b71e670e-b324-4517-9ca0-959966b5b716&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-17T22:42:46Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Dow Jones Futures: Nasdaq, Nvidia Fly, Palantir Leads New Buys; Micron Falls Late Despite Strong Earnings",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/9fb619af-df1b-3b63-a8a9-e50c60331585/dow-jones-futures%3A-nasdaq%2C.html?.tsrc=rss",
+      "published": "2026-12-17T22:38:33Z",
+      "sentiment": "bearish"
+    },
+    {
       "category": "other",
-      "headline": "Micron beats on earnings as revenue more than quadruples",
+      "headline": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+      "published": "2026-12-17T22:36:17Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "For the first time since the 1930s, more people left the U.S. than moved here. Here\u2019s what it means for Social Security.",
+      "image": "news-images/fe99850246056596902811ce.jpg",
+      "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
+      "published": "2026-12-17T22:31:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Nike\u2019s earnings test Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
+      "image": "news-images/3f65ccd0d85812b5fa1a619a.jpg",
+      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
+      "published": "2026-12-17T22:27:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "published": "2026-12-17T22:15:31Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "energy",
+      "headline": "Update: US Equity Indexes Jump as Semiconductor Mega-Caps Rally Amid Gains in Treasury Yields, Crude Oil",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-semiconductor-221258722.html?.tsrc=rss",
+      "published": "2026-12-17T22:12:58Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Elon Musk, SpaceXSI sued over Maryland man\u2019s gambling addiction, suicide",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
+      "published": "2026-12-17T22:08:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "published": "2026-12-17T21:10:49Z",
+      "published": "2026-12-17T22:01:34Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Friday's $9 trillion \u2018triple witching\u2019 may clear path for monster year-end rally",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72259ecc-a786-4068-a961-bb1624d00592&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-17T21:54:54Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Today: Dow Rips 1,057 Points Higher; Anthropic Thrusts To New Highs (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-rips.html?.tsrc=rss",
+      "published": "2026-12-17T21:48:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia\u2019s stock books its biggest gain since the day of Jensen Huang\u2019s return as CEO",
+      "image": "news-images/08c617f9eb73a31353f81ed6.jpg",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
+      "published": "2026-12-17T21:44:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "How major US stock indexes fared Thursday 12/17/2026",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/major-us-stock-indexes-fared-214033744.html?.tsrc=rss",
+      "published": "2026-12-17T21:40:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
+      "published": "2026-12-17T21:40:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "Nike posts weaker-than-expected Q2 earnings, reiterates outlook as stock sinks further",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/article/nike-posts-weaker-than-expected-q2-earnings-reiterates-outlook-as-stock-sinks-further-214309759.html?.tsrc=rss",
+      "published": "2026-12-17T21:40:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "NYC Council passes delivery bill that targets Amazon\u2019s package network",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+      "published": "2026-12-17T21:33:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Update: Wall Street Marks Best Day in Over 3 Weeks Amid Tech-Led Rally",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-marks-best-day-213108024.html?.tsrc=rss",
+      "published": "2026-12-17T21:31:08Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Moderna\u2019s stock rallies as vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
+      "image": "news-images/183f55c367b356af4771cf51.jpg",
+      "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+      "published": "2026-12-17T21:28:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Micron's stock falls despite earnings, outlook coming in above estimates \u2014 live",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7db0ef4c-9ff5-4809-84ba-8e045748b3b1&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-17T21:23:22Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+      "published": "2026-12-17T21:15:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "image": "news-images/8973bcd684c74febe6e2d20a.jpg",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "published": "2026-12-17T21:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Cyberattacks disrupt unemployment claims and payments. Here\u2019s where workers face delays",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/cyberattacks-unemployment-benefits.html",
+      "published": "2026-12-17T21:14:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "industrials",
+      "headline": "Stellantis stock rebounds as automaker \u2018firmly denies\u2019 plans for a capital raise",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html",
+      "published": "2026-12-17T21:13:23Z",
       "sentiment": "bullish"
     },
     {
@@ -18,12 +194,28 @@
       "sentiment": "neutral"
     },
     {
+      "category": "tech",
+      "headline": "The AI Trade is Gaining Steam Again as Lutnick Stands by Nvidia. Stocks Soared.",
+      "image": null,
+      "link": "https://www.ibtimes.com/stocks-surge-nvidia-ai-trade-moderna-merck-oil-prices-3811032?.tsrc=rss",
+      "published": "2026-12-17T21:05:34Z",
+      "sentiment": "bullish"
+    },
+    {
       "category": "other",
       "headline": "Micron earnings are out. Here\u2019s what investors need to know.",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=690f2f16-7222-49c0-bf50-3f7e169d058c&amp;mod=mw_rss_bulletins",
       "published": "2026-12-17T21:04:24Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia to 'Gamma': The Forces Driving the S&P 500's 3% Rally",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/0eb15c44-8d49-3ce2-b754-b5f30d1c903a/nvidia-to-%27gamma%27%3A-the-forces.html?.tsrc=rss",
+      "published": "2026-12-17T21:02:36Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -59,22 +251,6 @@
     },
     {
       "category": "other",
-      "headline": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/anthropics-daniela-amodei-becomes-richest-self-made-woman-in-america.html",
-      "published": "2026-12-17T20:56:22Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-      "published": "2026-12-17T20:54:19Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
       "image": "news-images/5da2942c2841b7637aa3eab1.jpg",
       "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
@@ -90,28 +266,12 @@
       "sentiment": "bullish"
     },
     {
-      "category": "consumer",
-      "headline": "Cramer's Kimberly-Clark buy level \u2014 plus, Amazon's trillion-dollar ambitions",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/17/cramers-kimberly-clark-buy-level-plus-amazons-trillion-dollar-ambitions.html",
-      "published": "2026-12-17T20:37:04Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "The AI boom is driving up the cost of critical U.S. imports at the fastest pace on record",
       "image": "news-images/2a0e4cdebbb6a8512f2e76a7.jpg",
       "link": "https://www.marketwatch.com/story/ai-boom-is-driving-up-the-cost-of-critical-u-s-imports-at-the-fastest-pace-on-record-fc3c0416?mod=mw_rss_topstories",
       "published": "2026-12-17T20:34:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today: Dow Soars 900 Points; Micron, Moderna Lead Strong Gainers (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-soars.html?.tsrc=rss",
-      "published": "2026-12-17T20:15:14Z",
-      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -123,91 +283,11 @@
     },
     {
       "category": "tech",
-      "headline": "Nvidia catapults US stocks after Lutnick hearing provides \u2018no smoking gun\u2019",
-      "image": null,
-      "link": "https://www.cnn.com/2026/12/17/investing/dow-nvidia-lutnick-stocks?.tsrc=rss",
-      "published": "2026-12-17T20:03:19Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "published": "2026-12-17T19:53:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Cybersecurity stocks could see a huge year in 2027. These 3 are favored picks.",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd69980e-4584-48f7-9e8c-179d8fef2d56&amp;mod=mw_rss_bulletins",
       "published": "2026-12-17T19:50:14Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
-      "published": "2026-12-17T19:47:04Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Microsoft is one of the best software stocks to own heading into next year, Morgan Stanley says",
-      "image": "news-images/5616b74d3b03733a52fd4a4d.jpg",
-      "link": "https://www.marketwatch.com/story/microsoft-is-one-of-the-best-software-stocks-to-own-heading-into-next-year-morgan-stanley-says-956db99d?mod=mw_rss_topstories",
-      "published": "2026-12-17T19:42:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-      "published": "2026-12-17T19:40:59Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Peterson: The financial system\u2019s biggest cyber risk is the Fed\u2019s $5 trillion-a-day Venmo on steroids",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-      "published": "2026-12-17T19:27:45Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia options did something interesting during Lutnick's testimony",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/nvidia-options-did-something-interesting-during-lutnicks-testimony-.html",
-      "published": "2026-12-17T19:19:18Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Cybersecurity stocks could see another huge year in 2027 \u2014 and these three are favored picks",
-      "image": "news-images/3487763ba3974f710adfa884.jpg",
-      "link": "https://www.marketwatch.com/story/cybersecurity-stocks-could-see-another-huge-year-in-2027-and-these-three-are-favored-picks-3626acb9?mod=mw_rss_topstories",
-      "published": "2026-12-17T19:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Update: Chipmakers Send US Equity Indexes Higher Amid Thin Trading Volumes, Soaring Treasury Yields",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/chipmakers-send-us-equity-indexes-190438028.html?.tsrc=rss",
-      "published": "2026-12-17T19:04:38Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "energy",
-      "headline": "Sector Update: Energy Stocks Gain Thursday Afternoon",
-      "image": null,
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-thursday-185434451.html?.tsrc=rss",
-      "published": "2026-12-17T18:54:34Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -218,68 +298,12 @@
       "sentiment": "bullish"
     },
     {
-      "category": "federal",
-      "headline": "We used AI to plan a trip to Italy on our Social Security budget \u2014 and saved hundreds of dollars",
-      "image": "news-images/300e2eeb4109a161ae7d319e.jpg",
-      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-      "published": "2026-12-17T18:26:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Update: Equity Markets Rally Intraday as Nvidia Leads Tech Higher",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equity-markets-rally-intraday-nvidia-181825405.html?.tsrc=rss",
-      "published": "2026-12-17T18:18:25Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "image": "news-images/8973bcd684c74febe6e2d20a.jpg",
-      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-      "published": "2026-12-17T18:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Lutnick grilled at Senate hearing, defends his handling of Nvidia AI chips",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=253a522c-e31c-44f5-88de-24bc242d878a&amp;mod=mw_rss_bulletins",
       "published": "2026-12-17T18:03:37Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "Moderna\u2019s stock rallies as vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
-      "image": "news-images/00518b3315300077fbbd5f14.jpg",
-      "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-      "published": "2026-12-17T18:01:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Update: US Equity Indexes Jump as Chipmakers Rebound Second Day Amid Thin Trading Volumes",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-chipmakers-174351759.html?.tsrc=rss",
-      "published": "2026-12-17T17:43:51Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism",
-      "image": null,
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/?.tsrc=rss",
-      "published": "2026-12-17T17:42:03Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia, AMD and Dell Lead Broad Market Rally as Nasdaq Climbs 3%",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/nvidia-amd-dell-lead-broad-163058354.html?.tsrc=rss",
-      "published": "2026-12-17T16:30:58Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -296,33 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=830ab5be-f345-46d8-b3ef-f4349ef78bf3&amp;mod=mw_rss_bulletins",
       "published": "2026-12-17T15:34:50Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "U.S. stocks trade higher as tech-led rebound continues \u2014 follow for live updates",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3c387027-3d8b-4bb9-a0aa-9c636927611a&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-17T14:42:17Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Lutnick defends handling of Nvidia chip exports to China at Senate hearing",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1382ba3e-f34a-4ce3-a02b-cf2336a0a857&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-17T14:06:55Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Need to Know: What the Nvidia board knew and when it knew it",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7f855902-bce3-4148-98c1-25ab78d62ff2&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-17T13:52:19Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-17T21:10:49Z",
+  "newest_item_published": "2026-12-17T22:42:46Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-17T21:10:49Z",
+      "newest": "2026-12-17T22:36:17Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-17T21:00:00Z",
+      "newest": "2026-12-17T22:31:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-17T21:04:24Z",
+      "newest": "2026-12-17T22:42:46Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
       "fetched": 18,
-      "fresh": 17,
+      "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-17T20:59:41Z",
+      "newest": "2026-12-17T22:38:33Z",
       "ok": true
     }
   }
