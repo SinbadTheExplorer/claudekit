@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-17T18:12:05Z",
+  "generated_at": "2026-12-17T18:20:57Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+      "image": "news-images/8973bcd684c74febe6e2d20a.jpg",
+      "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "published": "2026-12-17T18:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "published": "2026-12-17T18:13:56Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Today: Dow Index Soars 1,000 Points; Micron, Western Digital Rallies Strengthen (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-index.html?.tsrc=rss",
+      "published": "2026-12-17T18:08:31Z",
+      "sentiment": "bullish"
+    },
     {
       "category": "tech",
       "headline": "Lutnick grilled at Senate hearing, defends his handling of Nvidia AI chips",
@@ -91,14 +115,6 @@
     },
     {
       "category": "consumer",
-      "headline": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "published": "2026-12-17T17:15:05Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
       "headline": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
@@ -154,14 +170,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Stock Market Today: Dow Jumps 750 Points As Lutnick Testifies; Chips, AI Stocks Lead (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
-      "published": "2026-12-17T16:20:54Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "other",
       "headline": "Why the E.U. just fined TikTok $2 billion for acting like a \u2018slot machine\u2019 \u2014 and ordered it to kill infinite scroll",
       "image": "news-images/d9af3acbf4c56ecde9a9c304.jpg",
@@ -215,14 +223,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=830ab5be-f345-46d8-b3ef-f4349ef78bf3&amp;mod=mw_rss_bulletins",
       "published": "2026-12-17T15:34:50Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "We planned a trip to Italy on our Social Security budget \u2014 and saved hundreds of dollars by using AI",
-      "image": "news-images/300e2eeb4109a161ae7d319e.jpg",
-      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-      "published": "2026-12-17T15:30:00Z",
       "sentiment": "neutral"
     },
     {
@@ -322,7 +322,7 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-17T18:03:37Z",
+  "newest_item_published": "2026-12-17T18:15:00Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-17T18:03:06Z",
+      "newest": "2026-12-17T18:13:56Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-17T18:01:00Z",
+      "newest": "2026-12-17T18:15:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-17T17:43:51Z",
+      "newest": "2026-12-17T18:08:31Z",
       "ok": true
     }
   }
