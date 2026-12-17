@@ -1,20 +1,108 @@
 {
-  "generated_at": "2026-12-17T17:12:27Z",
+  "generated_at": "2026-12-17T18:12:05Z",
   "headlines": [
     {
-      "category": "consumer",
-      "headline": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "category": "tech",
+      "headline": "Lutnick grilled at Senate hearing, defends his handling of Nvidia AI chips",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
-      "published": "2026-12-17T17:11:43Z",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=253a522c-e31c-44f5-88de-24bc242d878a&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-17T18:03:37Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "published": "2026-12-17T18:03:06Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+      "published": "2026-12-17T18:01:52Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "image": "news-images/b4e2b75b099433243b420005.jpg",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "published": "2026-12-17T18:01:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Moderna\u2019s stock rallies as vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
+      "image": "news-images/00518b3315300077fbbd5f14.jpg",
+      "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
+      "published": "2026-12-17T18:01:00Z",
+      "sentiment": "bullish"
     },
     {
       "category": "tech",
       "headline": "Lutnick hit with bipartisan backlash as he defends his handling of Nvidia\u2019s advanced chips at Senate hearing",
       "image": "news-images/f98199802275d60a902d758e.jpg",
       "link": "https://www.marketwatch.com/story/lutnick-defends-his-handling-of-nvidias-advanced-chips-at-senate-hearing-touting-his-much-much-stronger-rules-dfeff4d5?mod=mw_rss_topstories",
-      "published": "2026-12-17T17:09:00Z",
+      "published": "2026-12-17T17:47:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "image": "news-images/5da2942c2841b7637aa3eab1.jpg",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "published": "2026-12-17T17:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
+      "published": "2026-12-17T17:44:46Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Jump as Chipmakers Rebound Second Day Amid Thin Trading Volumes",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-chipmakers-174351759.html?.tsrc=rss",
+      "published": "2026-12-17T17:43:51Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism",
+      "image": null,
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/?.tsrc=rss",
+      "published": "2026-12-17T17:42:03Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
+      "published": "2026-12-17T17:40:41Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html",
+      "published": "2026-12-17T17:15:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
+      "published": "2026-12-17T17:13:25Z",
       "sentiment": "neutral"
     },
     {
@@ -39,14 +127,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
       "published": "2026-12-17T16:47:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "House votes to override Trump veto of Epstein files bill",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html",
-      "published": "2026-12-17T16:32:44Z",
       "sentiment": "neutral"
     },
     {
@@ -75,43 +155,11 @@
     },
     {
       "category": "tech",
-      "headline": "How to protect your money and data from AI threats \u2014 and prepare for outages",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/how-to-protect-financial-accounts-from-cyberattacks.html",
-      "published": "2026-12-17T16:26:22Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/airport-terminals-upgrades-delays.html",
-      "published": "2026-12-17T16:26:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Stock Market Today: Dow Jumps 750 Points As Lutnick Testifies; Chips, AI Stocks Lead (Live Coverage)",
       "image": null,
       "link": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
       "published": "2026-12-17T16:20:54Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "federal",
-      "headline": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-      "published": "2026-12-17T16:18:27Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html",
-      "published": "2026-12-17T16:17:21Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -179,35 +227,11 @@
     },
     {
       "category": "other",
-      "headline": "\u2018We\u2019ll never run out of money\u2019: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
-      "image": "news-images/023e7f1eeee0c569b48908ef.jpg",
-      "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-      "published": "2026-12-17T15:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Jobless Claims Decreased More Than Expected",
       "image": null,
       "link": "https://finance.yahoo.com/economy/articles/jobless-claims-decreased-more-expected-151100338.html?.tsrc=rss",
       "published": "2026-12-17T15:11:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Are you wealthy for your age? Here\u2019s the net worth that puts you in the top 10% for your age group.",
-      "image": "news-images/066952fd9281bfb6fc5157b2.jpg",
-      "link": "https://www.marketwatch.com/story/are-you-wealthy-for-your-age-heres-the-net-worth-that-puts-you-in-the-top-10-for-your-age-group-f1526928?mod=mw_rss_topstories",
-      "published": "2026-12-17T15:10:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "Moderna\u2019s stock rallies as vaccine developed with Merck shows \u2018encouraging\u2019 results in bladder cancer",
-      "image": "news-images/00518b3315300077fbbd5f14.jpg",
-      "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-      "published": "2026-12-17T15:08:00Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -266,22 +290,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Stock Market Today: Nasdaq, S&P 500 Soar as Nvidia Paces AI Rally; Dow Jumps More Than 700 Points",
-      "image": null,
-      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12172026-12388793?.tsrc=rss",
-      "published": "2026-12-17T13:23:55Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Dow Jones Futures Rise With Micron Earnings, Lutnick Testimony Due; Seven New Buys",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/2b3ea87e-8660-3ccb-bb2f-48b8b6b3efc3/dow-jones-futures-rise-with.html?.tsrc=rss",
-      "published": "2026-12-17T13:12:28Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "energy",
       "headline": "Oil prices rise after reported drone strikes on Gulf tankers \u2014 live updates",
       "image": null,
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ba0be7e-1bf4-4e27-a709-b71de3b9e5d6&amp;mod=mw_rss_bulletins",
       "published": "2026-12-16T23:29:04Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Missed retirement withdrawals cost Americans over $1B a year. Here\u2019s an easy fix",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fee14985-9359-4573-861c-1b3dba479a3f&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-16T23:12:28Z",
-      "sentiment": "bearish"
     }
   ],
-  "newest_item_published": "2026-12-17T17:11:43Z",
+  "newest_item_published": "2026-12-17T18:03:37Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-17T17:11:43Z",
+      "newest": "2026-12-17T18:03:06Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-17T17:09:00Z",
+      "newest": "2026-12-17T18:01:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-17T16:03:41Z",
+      "newest": "2026-12-17T18:03:37Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-17T16:30:58Z",
+      "newest": "2026-12-17T17:43:51Z",
       "ok": true
     }
   }
