@@ -1,6 +1,142 @@
 {
-  "generated_at": "2026-12-18T14:12:15Z",
+  "generated_at": "2026-12-18T15:12:09Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+      "published": "2026-12-18T15:11:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+      "published": "2026-12-18T15:08:54Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "published": "2026-12-18T15:02:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "published": "2026-12-18T15:00:53Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "image": "news-images/b4e2b75b099433243b420005.jpg",
+      "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "published": "2026-12-18T15:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "If I retire right before Christmas at age 75, do I have to take my RMD immediately?",
+      "image": "news-images/ec71718921038d4b016f84dd.jpg",
+      "link": "https://www.marketwatch.com/story/if-i-retire-right-before-christmas-at-age-75-do-i-have-to-take-my-rmd-immediately-6cc70d07?mod=mw_rss_topstories",
+      "published": "2026-12-18T15:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "published": "2026-12-18T14:54:36Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "federal",
+      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "published": "2026-12-18T14:48:16Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Dow Rises Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-rises.html?.tsrc=rss",
+      "published": "2026-12-18T14:46:29Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "published": "2026-12-18T14:43:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "CNBC Sport: Inside the intensive training NFL players endure \u2014 for second careers in broadcasting",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+      "published": "2026-12-18T14:38:46Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/copper-price-forecast.html",
+      "published": "2026-12-18T14:32:46Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Dow opens higher; Micron slumps; \u2018triple witching\u2019 looms",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2e202e2e-a4dd-4109-86b2-dc150bddfe9d&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-18T14:32:44Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Micron\u2019s days of blowout earnings forecasts may be in the past",
+      "image": "news-images/1950e717135c32bdd242b0e7.jpg",
+      "link": "https://www.marketwatch.com/story/microns-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure-b0bd523f?mod=mw_rss_topstories",
+      "published": "2026-12-18T14:32:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+      "published": "2026-12-18T14:21:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "image": "news-images/5da2942c2841b7637aa3eab1.jpg",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "published": "2026-12-18T14:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as Chip Stocks Retreat",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-lower-equity-141238929.html?.tsrc=rss",
+      "published": "2026-12-18T14:12:38Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "energy",
       "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
@@ -26,14 +162,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Our top 10 things to watch in the stock market Friday",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
-      "published": "2026-12-18T14:02:18Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Update: US Equity Futures Lower Pre-Bell as Tech Stock Rally Halts",
       "image": null,
@@ -51,50 +179,10 @@
     },
     {
       "category": "federal",
-      "headline": "Stock Market Today: Dow Dips Ahead Of Inflation Survey; Micron Dives On Earnings (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-dips.html?.tsrc=rss",
-      "published": "2026-12-18T13:50:54Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
-      "published": "2026-12-18T13:41:33Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
-      "published": "2026-12-18T13:39:23Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
       "headline": "For the first time since the 1930s, more people left the U.S. than moved here. Here\u2019s what it means for Social Security.",
       "image": "news-images/f451d38203799153e2d6c9a4.jpg",
       "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
       "published": "2026-12-18T13:33:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "What\u2019s next for Nvidia after Lutnick\u2019s grilling in Congress",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
-      "published": "2026-12-18T13:24:32Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/private-equity-401k-labor-department-alts-rule.html",
-      "published": "2026-12-18T13:15:02Z",
       "sentiment": "neutral"
     },
     {
@@ -146,14 +234,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "How managers can coach their teams as AI changes the job",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html",
-      "published": "2026-12-18T12:36:59Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Economic calendar: Focus on consumer mood and leading indicators",
       "image": null,
@@ -178,84 +258,12 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "The S&P 500 just jumped 4.4% in two days. Merrill Lynch\u2019s former head of technical analysis sees a 12% drop ahead.",
-      "image": "news-images/a6ea74b9f5a27145dbb161b4.jpg",
-      "link": "https://www.marketwatch.com/story/the-s-p-500-just-jumped-4-4-in-two-days-merrill-lynchs-former-head-of-technical-analysis-sees-a-12-drop-ahead-7ae3ee10?mod=mw_rss_topstories",
-      "published": "2026-12-18T12:13:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "published": "2026-12-18T12:10:24Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "MARKETS LIVE: US futures slip as Micron warning hits chip stocks after tech rally",
       "image": null,
       "link": "https://www.proactiveinvestors.com/companies/news/1103799/markets-live-us-futures-slip-as-micron-warning-hits-chip-stocks-after-tech-rally-1103799.html?.tsrc=rss",
       "published": "2026-12-18T12:09:00Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "consumer",
-      "headline": "Airlines bet on the rich like never before to fuel profits for years to come",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-      "published": "2026-12-18T12:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "This week\u2019s sharp stock-market rally was right on schedule. Here\u2019s why it might not last, according to these strategists.",
-      "image": "news-images/fdc0ef0ee379223861fed2c3.jpg",
-      "link": "https://www.marketwatch.com/story/this-weeks-sharp-stock-market-rally-was-right-on-schedule-heres-why-it-might-not-last-according-to-these-strategists-c696e147?mod=mw_rss_topstories",
-      "published": "2026-12-18T12:00:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
-      "published": "2026-12-18T11:51:24Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "AI profits are \u2018on steroids,\u2019 and bad news is around the corner if there\u2019s a decline in spending, says famed short seller",
-      "image": "news-images/2750c64ea4104565b20776d9.jpg",
-      "link": "https://www.marketwatch.com/story/ai-profits-are-on-steroids-and-its-going-to-be-bad-news-if-theres-a-decline-in-spending-says-famed-short-seller-5629fcd6?mod=mw_rss_topstories",
-      "published": "2026-12-18T11:40:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "AI Hesitation Caps Wall Street Pre-Bell; Asia, Europe Up",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/articles/ai-hesitation-caps-wall-street-111900420.html?.tsrc=rss",
-      "published": "2026-12-18T11:19:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The stock market just staged a monster rally. Don't believe the hype.",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/article/the-stock-market-just-staged-a-monster-rally-dont-believe-the-hype-104926888.html?.tsrc=rss",
-      "published": "2026-12-18T10:49:26Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "The \u2018leading indicator of leading indicators\u2019 is flashing warning signs about profit growth next year",
-      "image": "news-images/582cbc9fe0f835743d7c4e50.jpg",
-      "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-      "published": "2026-12-18T10:16:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=690f2f16-7222-49c0-bf50-3f7e169d058c&amp;mod=mw_rss_bulletins",
       "published": "2026-12-17T21:04:24Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Dow closes 1,000 points up, Nasdaq surges 4% as stocks soar in tech-led rally",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=87384aa8-7802-466d-9c13-878bb952573f&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-17T21:01:59Z",
-      "sentiment": "bullish"
     }
   ],
-  "newest_item_published": "2026-12-18T14:05:45Z",
+  "newest_item_published": "2026-12-18T15:11:48Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-18T14:05:45Z",
+      "newest": "2026-12-18T15:11:48Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-18T14:04:00Z",
+      "newest": "2026-12-18T15:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-18T12:31:19Z",
+      "newest": "2026-12-18T14:32:44Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 18,
-      "fresh": 17,
+      "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-18T13:59:50Z",
+      "newest": "2026-12-18T14:46:29Z",
       "ok": true
     }
   }
