@@ -1,6 +1,126 @@
 {
-  "generated_at": "2026-12-18T21:12:09Z",
+  "generated_at": "2026-12-18T21:52:34Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+      "published": "2026-12-18T21:47:27Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "How Nvidia\u2019s stock faded from the market\u2019s hottest AI trade to one of its biggest laggards",
+      "image": "news-images/b824ed2ad58d73fdb27e2497.jpg",
+      "link": "https://www.marketwatch.com/story/how-nvidias-stock-faded-from-the-markets-hottest-ai-trade-to-one-of-its-biggest-laggards-120e2d34?mod=mw_rss_topstories",
+      "published": "2026-12-18T21:47:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
+      "published": "2026-12-18T21:44:21Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "financials",
+      "headline": "Perella Weinberg\u2019s stock plunge exposes Wall Street\u2019s run-on-the-rainmaker risk",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5a1201b1-90b6-4d55-8c3c-ef52bf4523f1&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-18T21:42:26Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "industrials",
+      "headline": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures%3A-stock.html?.tsrc=rss",
+      "published": "2026-12-18T21:41:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+      "published": "2026-12-18T21:38:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Marijuana stocks slide after judge recommends against rescheduling for recreational weed",
+      "image": "news-images/3716b98f8aad9fee1e9d538f.jpg",
+      "link": "https://www.marketwatch.com/story/marijuana-stocks-plunge-after-judge-recommends-against-rescheduling-for-recreational-weed-4737e6f1?mod=mw_rss_topstories",
+      "published": "2026-12-18T21:37:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Jump as Big-Tech Software Helps Outweigh Higher Treasury Yields, Stronger Dollar",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-jump-big-213652832.html?.tsrc=rss",
+      "published": "2026-12-18T21:36:52Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Markets close out a roller-coaster week as chip stocks rebound",
+      "image": null,
+      "link": "https://finance.yahoo.com/video/markets-close-out-a-roller-coaster-week-as-chip-stocks-rebound-213031565.html?.tsrc=rss",
+      "published": "2026-12-18T21:30:31Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "published": "2026-12-18T21:27:34Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "published": "2026-12-18T21:26:06Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How major US stock indexes fared Friday 12/18/2026",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212032624.html?.tsrc=rss",
+      "published": "2026-12-18T21:20:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-211621976.html?.tsrc=rss",
+      "published": "2026-12-18T21:16:21Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "The Market Keeps Rebounding Led by the Cybersecurity Sector. Stocks Climbed For a Third Straight Session.",
+      "image": null,
+      "link": "https://www.ibtimes.com/stocks-rise-cybersecurity-nike-disney-micron-3811092?.tsrc=rss",
+      "published": "2026-12-18T21:16:18Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Best 3-Day Stretch in a Year Sets Up Market for Santa Rally",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/da377158-4be0-3980-99a2-e155a22133a4/best-3-day-stretch-in-a-year.html?.tsrc=rss",
+      "published": "2026-12-18T21:05:51Z",
+      "sentiment": "bullish"
+    },
     {
       "category": "other",
       "headline": "Nasdaq exits correction as U.S. stocks stage best 3-day rally since April 2025",
@@ -32,14 +152,6 @@
       "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
       "published": "2026-12-18T20:47:00Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "published": "2026-12-18T20:27:28Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -99,54 +211,6 @@
     },
     {
       "category": "other",
-      "headline": "Week\u2019s Best: Markets Recently Corrected. What Now?",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/482328e6-6ab0-3676-a3b4-4a10304e3ebc/week%E2%80%99s-best%3A-markets-recently.html?.tsrc=rss",
-      "published": "2026-12-18T19:21:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Google launches Gemini Helium AI model that can cut coding costs",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-      "published": "2026-12-18T19:20:57Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-      "published": "2026-12-18T19:01:45Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Sector Update: Energy Stocks Higher Friday Afternoon",
-      "image": null,
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-friday-185235342.html?.tsrc=rss",
-      "published": "2026-12-18T18:52:35Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "industrials",
-      "headline": "Update: US Equity Indexes Rise as Consumer Discretionary, Industrials Extend Stock Rally",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-consumer-184733411.html?.tsrc=rss",
-      "published": "2026-12-18T18:47:33Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "published": "2026-12-18T18:38:32Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Warren Buffett\u2019s will is full of information \u2014 but is it too much information?",
       "image": "news-images/fb6b3f11cf8be479108c3277.jpg",
       "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
@@ -154,35 +218,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "financials",
-      "headline": "Wall Street Advances Intraday Following Strong Consumer Sentiment Report",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-advances-intraday-following-183625905.html?.tsrc=rss",
-      "published": "2026-12-18T18:36:25Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia, AI and Other Tech Stocks Pop as Dow Soars 1,000 Points",
-      "image": null,
-      "link": "https://firstformoney.com/nvidia-ai-and-other-tech-stocks-pop-as-dow-soars-1000-points/?.tsrc=rss",
-      "published": "2026-12-18T18:29:28Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "other",
       "headline": "A Chinese app lets strangers veto your impulse buys. It has a million users.",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=46911f28-fab8-4c2e-a893-19c2073e4254&amp;mod=mw_rss_bulletins",
       "published": "2026-12-18T18:26:28Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-      "published": "2026-12-18T18:25:00Z",
       "sentiment": "neutral"
     },
     {
@@ -227,14 +267,6 @@
     },
     {
       "category": "other",
-      "headline": "Stock Market Midday, Dec. 18: Market Rise Makes Santa Rally Seem Possible, BlackBerry Soars 14%",
-      "image": null,
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-midday-dec-18-market-rise-makes-santa-rally-seem-possible-blackberry-soars-14/?.tsrc=rss",
-      "published": "2026-12-18T17:51:16Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
       "headline": "Why the classic 60/40 portfolio is still doing its job, even when the market gets messy",
       "image": "news-images/ed2b3b3df7295acba4078541.jpg",
       "link": "https://www.marketwatch.com/story/why-the-classic-60-40-portfolio-is-still-doing-its-job-even-when-the-market-gets-messy-56fd1517?mod=mw_rss_topstories",
@@ -243,35 +275,11 @@
     },
     {
       "category": "tech",
-      "headline": "Here\u2019s the setup for tech stocks to rally through the end of the year",
-      "image": "news-images/9ef1edc714002696ce13d4c2.jpg",
-      "link": "https://www.marketwatch.com/story/heres-the-setup-for-tech-stocks-to-rally-through-the-end-of-the-year-910e2cf6?mod=mw_rss_topstories",
-      "published": "2026-12-18T17:44:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Update: US Equity Indexes Rise as Stocks Extend Rally Amid Improving Consumer Sentiment",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-stocks-173652427.html?.tsrc=rss",
-      "published": "2026-12-18T17:36:52Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
       "headline": "Why Micron\u2019s stock is sliding after earnings \u2014 and weighing down the AI trade",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=39e8d35c-3515-45a9-add9-2c017c4fc714&amp;mod=mw_rss_bulletins",
       "published": "2026-12-18T17:32:43Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "image": "news-images/5da2942c2841b7637aa3eab1.jpg",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "published": "2026-12-18T17:15:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -312,18 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f27d0f6c-46ec-4110-a55c-862bc1addd0b&amp;mod=mw_rss_bulletins",
       "published": "2026-12-17T23:50:34Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Census data shows net loss of migrants. What that means for Social Security.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f42f3600-cf0c-47a9-b2d5-ad297fe00c3a&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-17T23:22:59Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-18T21:01:59Z",
-  "source_item_count": 68,
+  "newest_item_published": "2026-12-18T21:47:27Z",
+  "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-18T20:27:28Z",
+      "newest": "2026-12-18T21:47:27Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-18T20:47:00Z",
+      "newest": "2026-12-18T21:47:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-18T21:01:59Z",
+      "newest": "2026-12-18T21:42:26Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 18,
-      "fresh": 18,
+      "fetched": 19,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-18T21:01:54Z",
+      "newest": "2026-12-18T21:41:58Z",
       "ok": true
     }
   }
