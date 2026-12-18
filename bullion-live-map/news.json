@@ -1,6 +1,62 @@
 {
-  "generated_at": "2026-12-18T20:12:11Z",
+  "generated_at": "2026-12-18T21:12:09Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Nasdaq exits correction as U.S. stocks stage best 3-day rally since April 2025",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16be3c76-7a1a-4b1d-997f-2e63f5f8ad18&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-18T21:01:59Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Higher Late Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-higher-afternoon-210154951.html?.tsrc=rss",
+      "published": "2026-12-18T21:01:54Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Rise as Software Heavyweights Boost Big Tech",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-software-205609138.html?.tsrc=rss",
+      "published": "2026-12-18T20:56:09Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "financials",
+      "headline": "Perella Weinberg\u2019s stock plunge exposes Wall Street\u2019s increasing run-on-the-rainmaker risk",
+      "image": "news-images/59ce9403ed99e35d6a8ab76a.jpg",
+      "link": "https://www.marketwatch.com/story/perella-weinbergs-stock-plunge-exposes-wall-streets-increasing-run-on-the-rainmaker-risk-60603b74?mod=mw_rss_topstories",
+      "published": "2026-12-18T20:47:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "published": "2026-12-18T20:27:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits New High; BlackBerry, Carnival Surge (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
+      "published": "2026-12-18T20:27:13Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks off highs in final hour, but still up sharply as market rebounds \u2014 live",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d9487dbf-c8f1-4caa-bae4-3cb34d082fa2&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-18T20:10:50Z",
+      "sentiment": "bullish"
+    },
     {
       "category": "energy",
       "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
@@ -24,14 +80,6 @@
       "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
       "published": "2026-12-18T19:54:20Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Carnival Surges(Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
-      "published": "2026-12-18T19:42:15Z",
-      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -162,14 +210,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "financials",
-      "headline": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/bank-stocks-appear-to-be-pricing-in-a-recession-setting-up-a-potentially-lucrative-trade.html",
-      "published": "2026-12-18T18:15:23Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "federal",
       "headline": "We traveled to Italy on a Social Security budget \u2014 and saved hundreds using AI",
       "image": "news-images/300e2eeb4109a161ae7d319e.jpg",
@@ -234,30 +274,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-      "image": "news-images/1a68352e47982697c045902d.jpg",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "2026-12-18T16:56:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "A Covered Call Is One Way To Boost JPMorgan Stock's Dividend",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/f612f8f1-8117-3a29-bc40-937be07ceb0a/a-covered-call-is-one-way-to.html?.tsrc=rss",
-      "published": "2026-12-18T16:18:42Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Nike Stock Tumbles After Earnings. Could It Get Booted From the Dow?",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/adac8235-cfa4-3384-b5f0-5e27eae822c5/nike-stock-tumbles-after.html?.tsrc=rss",
-      "published": "2026-12-18T16:09:00Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "Dow opens higher; Micron slumps; \u2018triple witching\u2019 looms",
       "image": null,
@@ -304,26 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f42f3600-cf0c-47a9-b2d5-ad297fe00c3a&amp;mod=mw_rss_bulletins",
       "published": "2026-12-17T23:22:59Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Nike\u2019s earnings and slow turnaround plans test Wall Street\u2019s patience",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b71e670e-b324-4517-9ca0-959966b5b716&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-17T22:42:46Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Friday's $9 trillion \u2018triple witching\u2019 may clear path for monster year-end rally",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=72259ecc-a786-4068-a961-bb1624d00592&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-17T21:54:54Z",
-      "sentiment": "bullish"
     }
   ],
-  "newest_item_published": "2026-12-18T20:06:55Z",
-  "source_item_count": 69,
+  "newest_item_published": "2026-12-18T21:01:59Z",
+  "source_item_count": 68,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-18T20:06:55Z",
+      "newest": "2026-12-18T20:27:28Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-18T18:37:00Z",
+      "newest": "2026-12-18T20:47:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-18T18:26:28Z",
+      "newest": "2026-12-18T21:01:59Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 19,
-      "fresh": 19,
+      "fetched": 18,
+      "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-18T19:42:15Z",
+      "newest": "2026-12-18T21:01:54Z",
       "ok": true
     }
   }
