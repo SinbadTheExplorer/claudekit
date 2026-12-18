@@ -1,6 +1,70 @@
 {
-  "generated_at": "2026-12-18T19:12:18Z",
+  "generated_at": "2026-12-18T20:12:11Z",
   "headlines": [
+    {
+      "category": "energy",
+      "headline": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "published": "2026-12-18T20:06:55Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+      "published": "2026-12-18T19:58:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "published": "2026-12-18T19:54:20Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Carnival Surges(Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
+      "published": "2026-12-18T19:42:15Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Another hot IPO is fast-tracked into the Nasdaq 100 \u2014 plus, Micron moves up the AI food chain",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "published": "2026-12-18T19:31:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+      "published": "2026-12-18T19:25:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Week\u2019s Best: Markets Recently Corrected. What Now?",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/482328e6-6ab0-3676-a3b4-4a10304e3ebc/week%E2%80%99s-best%3A-markets-recently.html?.tsrc=rss",
+      "published": "2026-12-18T19:21:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Google launches Gemini Helium AI model that can cut coding costs",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "published": "2026-12-18T19:20:57Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
@@ -8,14 +72,6 @@
       "link": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
       "published": "2026-12-18T19:01:45Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Bank stocks show signs of life after a bruising sell-off. What happened \u2014 and what's next",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html",
-      "published": "2026-12-18T19:01:28Z",
-      "sentiment": "bearish"
     },
     {
       "category": "energy",
@@ -98,14 +154,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "industrials",
-      "headline": "Stock Market Today: Dow Jumps 600 Points As Cisco Hits All-Time High; Tesla Makes Bullish Move (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
-      "published": "2026-12-18T18:21:19Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "other",
       "headline": "Are you wealthy for your age? Here\u2019s the net worth that puts you in the top 10% for your age group.",
       "image": "news-images/066952fd9281bfb6fc5157b2.jpg",
@@ -154,14 +202,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Critics panned \u2018Avengers: Doomsday.\u2019 The real test comes after opening weekend",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html",
-      "published": "2026-12-18T17:50:23Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Here\u2019s the setup for tech stocks to rally through the end of the year",
       "image": "news-images/9ef1edc714002696ce13d4c2.jpg",
@@ -194,38 +234,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "published": "2026-12-18T17:11:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "published": "2026-12-18T17:02:45Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "We're buying again in a market still oversold even after Thursday's incredible rally",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
-      "published": "2026-12-18T16:59:15Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "energy",
-      "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
-      "published": "2026-12-18T16:57:46Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
       "image": "news-images/1a68352e47982697c045902d.jpg",
@@ -248,14 +256,6 @@
       "link": "https://finance.yahoo.com/m/adac8235-cfa4-3384-b5f0-5e27eae822c5/nike-stock-tumbles-after.html?.tsrc=rss",
       "published": "2026-12-18T16:09:00Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "industrials",
-      "headline": "Stock Market Stages Powerful Rebound; Oracle, Micron, Tesla In Focus: Weekly Review",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/e59a8876-2c8b-3a89-9a89-6b9aafa56101/stock-market-stages-powerful.html?.tsrc=rss",
-      "published": "2026-12-18T15:49:43Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -322,7 +322,7 @@
       "sentiment": "bullish"
     }
   ],
-  "newest_item_published": "2026-12-18T19:01:45Z",
+  "newest_item_published": "2026-12-18T20:06:55Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-18T19:01:45Z",
+      "newest": "2026-12-18T20:06:55Z",
       "ok": true
     },
     "marketwatch": {
@@ -356,9 +356,9 @@
       "contributed": 10,
       "error": null,
       "fetched": 19,
-      "fresh": 18,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-18T18:52:35Z",
+      "newest": "2026-12-18T19:42:15Z",
       "ok": true
     }
   }
