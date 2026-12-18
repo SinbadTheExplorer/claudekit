@@ -1,12 +1,68 @@
 {
-  "generated_at": "2026-12-18T16:12:10Z",
+  "generated_at": "2026-12-18T17:12:32Z",
   "headlines": [
     {
+      "category": "federal",
+      "headline": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "published": "2026-12-18T17:11:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+      "published": "2026-12-18T17:02:45Z",
+      "sentiment": "neutral"
+    },
+    {
       "category": "other",
-      "headline": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it\u2019s mine.",
-      "image": "news-images/147fd57d81e4010440a2ca61.jpg",
-      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-      "published": "2026-12-18T16:03:00Z",
+      "headline": "We're buying again in a market still oversold even after Thursday's incredible rally",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
+      "published": "2026-12-18T16:59:15Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "energy",
+      "headline": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "published": "2026-12-18T16:57:46Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "image": "news-images/1a68352e47982697c045902d.jpg",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "2026-12-18T16:56:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "SpaceX is taking another shot at an elusive move that could unlock rocketry\u2019s biggest prize",
+      "image": "news-images/760701b0b4a2085a252aa9f0.jpg",
+      "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
+      "published": "2026-12-18T16:52:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Today: Dow Jumps 800 Points As IBM Nears Entry; Palantir Follows Through (Live Coverage)",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
+      "published": "2026-12-18T16:45:39Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "This app gives strangers a veto over your impulse buys. More than 1 million users have signed up.",
+      "image": "news-images/d8b6bf3d08861f447506d14e.jpg",
+      "link": "https://www.marketwatch.com/story/this-app-gives-strangers-a-veto-over-your-impulse-buys-more-than-1-million-users-have-signed-up-ae254ebe?mod=mw_rss_topstories",
+      "published": "2026-12-18T16:38:00Z",
       "sentiment": "neutral"
     },
     {
@@ -14,7 +70,23 @@
       "headline": "Google launches Gemini Helium AI model that can cut coding costs",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-      "published": "2026-12-18T16:02:11Z",
+      "published": "2026-12-18T16:35:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "A Covered Call Is One Way To Boost JPMorgan Stock's Dividend",
+      "image": null,
+      "link": "https://finance.yahoo.com/m/f612f8f1-8117-3a29-bc40-937be07ceb0a/a-covered-call-is-one-way-to.html?.tsrc=rss",
+      "published": "2026-12-18T16:18:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it\u2019s mine.",
+      "image": "news-images/147fd57d81e4010440a2ca61.jpg",
+      "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "published": "2026-12-18T16:03:00Z",
       "sentiment": "neutral"
     },
     {
@@ -47,14 +119,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/m/e59a8876-2c8b-3a89-9a89-6b9aafa56101/stock-market-stages-powerful.html?.tsrc=rss",
       "published": "2026-12-18T15:49:43Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today: Dow Jumps 500 Points, Led By Cisco; Fortinet Scores Breakout (Live Coverage)",
-      "image": null,
-      "link": "https://finance.yahoo.com/m/acf2efb4-8ba2-3f9e-9ab0-fc3070256a92/stock-market-today%3A-dow-jumps.html?.tsrc=rss",
-      "published": "2026-12-18T15:46:09Z",
       "sentiment": "bullish"
     },
     {
@@ -106,22 +170,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
-      "published": "2026-12-18T15:08:54Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "The Fed is rethinking how it signals interest rates. What could replace the \u2018dot plot\u2019?",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
-      "published": "2026-12-18T15:02:49Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "consumer",
       "headline": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
       "image": "news-images/b4e2b75b099433243b420005.jpg",
@@ -143,22 +191,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/economy/articles/markets-await-consumer-sentiment-reading-145300685.html?.tsrc=rss",
       "published": "2026-12-18T14:53:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
-      "published": "2026-12-18T14:48:16Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-      "published": "2026-12-18T14:43:00Z",
       "sentiment": "neutral"
     },
     {
@@ -194,14 +226,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "image": "news-images/5da2942c2841b7637aa3eab1.jpg",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "published": "2026-12-18T14:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as Chip Stocks Retreat",
       "image": null,
@@ -219,35 +243,11 @@
     },
     {
       "category": "tech",
-      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-      "image": "news-images/1a68352e47982697c045902d.jpg",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "2026-12-18T14:04:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Nike tests Wall Street\u2019s patience with a turnaround that\u2019s taking years to manifest",
-      "image": "news-images/3f65ccd0d85812b5fa1a619a.jpg",
-      "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-      "published": "2026-12-18T14:03:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Update: US Equity Futures Lower Pre-Bell as Tech Stock Rally Halts",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-lower-pre-135950820.html?.tsrc=rss",
       "published": "2026-12-18T13:59:50Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "U.S. Stock Futures Mixed as Micron Earnings Pull Nasdaq Lower",
-      "image": null,
-      "link": "https://www.wsj.com/finance/stocks/u-s-stock-futures-slip-as-micron-earnings-pull-nasdaq-lower-de3ac9f1?.tsrc=rss",
-      "published": "2026-12-18T13:15:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -322,8 +322,8 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-18T16:03:00Z",
-  "source_item_count": 69,
+  "newest_item_published": "2026-12-18T17:11:02Z",
+  "source_item_count": 68,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-18T16:02:11Z",
+      "newest": "2026-12-18T17:11:02Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-18T16:03:00Z",
+      "newest": "2026-12-18T16:56:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -355,10 +355,10 @@
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 19,
-      "fresh": 18,
+      "fetched": 18,
+      "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-18T15:49:43Z",
+      "newest": "2026-12-18T16:45:39Z",
       "ok": true
     }
   }
