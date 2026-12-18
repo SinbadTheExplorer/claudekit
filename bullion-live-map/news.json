@@ -1,12 +1,20 @@
 {
-  "generated_at": "2026-12-18T18:03:54Z",
+  "generated_at": "2026-12-18T18:12:09Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron\u2019s $100 billion AI chip bet",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "published": "2026-12-18T18:11:45Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
-      "published": "2026-12-18T18:02:29Z",
+      "published": "2026-12-18T18:09:50Z",
       "sentiment": "neutral"
     },
     {
@@ -186,14 +194,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "Family offices butt heads as they try to boost headcount",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
-      "published": "2026-12-18T15:54:28Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Why Micron\u2019s stock is sliding after earnings \u2014\u00a0and weighing down the broader AI trade",
       "image": "news-images/5afc643a274ee7b469ac2137.jpg",
@@ -322,7 +322,7 @@
       "sentiment": "bearish"
     }
   ],
-  "newest_item_published": "2026-12-18T18:02:29Z",
+  "newest_item_published": "2026-12-18T18:11:45Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-18T18:02:29Z",
+      "newest": "2026-12-18T18:11:45Z",
       "ok": true
     },
     "marketwatch": {
