@@ -1,6 +1,70 @@
 {
-  "generated_at": "2026-12-21T17:12:08Z",
+  "generated_at": "2026-12-21T18:12:09Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "That pre-Christmas bump isn\u2019t a \u2018Santa Claus rally\u2019 \u2014 here\u2019s why the difference matters for your money",
+      "image": "news-images/a8f91dccf2c0f6922c69e622.jpg",
+      "link": "https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0?mod=mw_rss_topstories",
+      "published": "2026-12-21T18:03:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
+      "image": "news-images/278e642fc2ff61b99b8233cd.jpg",
+      "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+      "published": "2026-12-21T18:02:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
+      "image": "news-images/de429afe387cd56672fad7c1.jpg",
+      "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
+      "published": "2026-12-21T17:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
+      "image": "news-images/0b873f297c496c2e12d4480e.jpg",
+      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+      "published": "2026-12-21T17:39:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet",
+      "image": null,
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/?.tsrc=rss",
+      "published": "2026-12-21T17:38:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "image": "news-images/5da2942c2841b7637aa3eab1.jpg",
+      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "published": "2026-12-21T17:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Wired headphones and digital cameras are topping wish lists again. Why the \u2018retro tech\u2019 comeback is just beginning.",
+      "image": "news-images/2a048866fc97a4f6a2bda287.jpg",
+      "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+      "published": "2026-12-21T17:21:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-surge-end-volatility-gauges-171600035.html?.tsrc=rss",
+      "published": "2026-12-21T17:16:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
@@ -35,7 +99,7 @@
     },
     {
       "category": "other",
-      "headline": "I put $5,000 in a 529 for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+      "headline": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
       "image": "news-images/cda7c41c555a922324b70ea3.jpg",
       "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
       "published": "2026-12-21T17:00:00Z",
@@ -47,14 +111,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
       "published": "2026-12-21T16:36:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
-      "image": "news-images/0b873f297c496c2e12d4480e.jpg",
-      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-      "published": "2026-12-21T16:35:00Z",
       "sentiment": "neutral"
     },
     {
@@ -99,58 +155,10 @@
     },
     {
       "category": "other",
-      "headline": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-      "image": "news-images/adc53f660a95372bf4a702a9.jpg",
-      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-      "published": "2026-12-21T15:39:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Anthropic\u2019s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
-      "image": "news-images/d9d631691608f1467f621572.jpg",
-      "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
-      "published": "2026-12-21T15:33:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Is it fair to ask a family member for a loan right before Christmas?",
-      "image": "news-images/a87fbc8f000618b008b1b34e.jpg",
-      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "published": "2026-12-21T15:27:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
       "published": "2026-12-21T15:09:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Forget the dot-com bubble. The AI boom looks eerily like 1969 \u2014 and a 35% S&P 500 drop could be next.",
-      "image": "news-images/b4179ba118bff1c8c6b3bdef.jpg",
-      "link": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
-      "published": "2026-12-21T15:05:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Buy-now-pay-later is a \u2018slippery slope\u2019 for teens learning to use money",
-      "image": "news-images/e9d823e85c3fd6d92b36e1b0.jpg",
-      "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-      "published": "2026-12-21T14:59:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "The firm behind 2026\u2019s viral AI doomsday report says oral health is a good bet for 2027. Here\u2019s what it\u2019s warning investors about.",
-      "image": "news-images/aa105d950b6e3278529bcc24.jpg",
-      "link": "https://www.marketwatch.com/story/the-firm-behind-2026s-viral-ai-doomsday-report-says-oral-health-is-a-good-bet-for-2027-heres-what-its-warning-investors-about-de538a7a?mod=mw_rss_topstories",
-      "published": "2026-12-21T14:59:00Z",
       "sentiment": "neutral"
     },
     {
@@ -191,6 +199,14 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140638797.html?.tsrc=rss",
       "published": "2026-12-21T14:06:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Duke signs jersey patch deal with AI startup Serval",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
+      "published": "2026-12-21T14:00:02Z",
       "sentiment": "neutral"
     },
     {
@@ -242,28 +258,12 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "Dow Jones, Nasdaq, S&P 500 weekly preview: PCE data could shape year-end rally",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-nasdaq-p-500-124212621.html?.tsrc=rss",
-      "published": "2026-12-21T12:42:12Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "federal",
       "headline": "Economic data: GDP, consumer data come this week. Then Santa.",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f89458e6-472d-4232-9a3f-60aeb536c87c&amp;mod=mw_rss_bulletins",
       "published": "2026-12-21T12:00:50Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Is This the Start of a Santa Claus Rally? ETFs in Focus",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/start-santa-claus-rally-etfs-120000283.html?.tsrc=rss",
-      "published": "2026-12-21T12:00:00Z",
-      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -322,11 +322,11 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-21T17:09:46Z",
+  "newest_item_published": "2026-12-21T18:03:00Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
       "fresh": 24,
@@ -335,12 +335,12 @@
       "ok": true
     },
     "marketwatch": {
-      "contributed": 10,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
-      "fresh": 10,
+      "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2026-12-21T17:07:00Z",
+      "newest": "2026-12-21T18:03:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -358,7 +358,7 @@
       "fetched": 17,
       "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-21T14:20:48Z",
+      "newest": "2026-12-21T17:38:49Z",
       "ok": true
     }
   }
