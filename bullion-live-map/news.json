@@ -1,12 +1,76 @@
 {
-  "generated_at": "2026-12-21T16:12:07Z",
+  "generated_at": "2026-12-21T17:12:08Z",
   "headlines": [
     {
       "category": "other",
-      "headline": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+      "headline": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
       "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html",
-      "published": "2026-12-21T16:08:43Z",
+      "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "published": "2026-12-21T17:09:46Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Congress moves to tighten AI chip exports. A trade war could follow.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d38fc2b4-0732-4114-a897-676aaebedc10&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-21T17:07:16Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Coinbase CEO says most crypto tokens are \u2018noise and speculation\u2019",
+      "image": "news-images/0c307cdb80bf1fa0deb9a49e.jpg",
+      "link": "https://www.marketwatch.com/story/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation-cab203dc?mod=mw_rss_topstories",
+      "published": "2026-12-21T17:07:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "10-year Treasury retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "published": "2026-12-21T17:05:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I put $5,000 in a 529 for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+      "image": "news-images/cda7c41c555a922324b70ea3.jpg",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "published": "2026-12-21T17:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Capital One to buy Cars.com for about $993 million",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "published": "2026-12-21T16:36:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
+      "image": "news-images/0b873f297c496c2e12d4480e.jpg",
+      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+      "published": "2026-12-21T16:35:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "We're buying more shares of our other 2 financial stocks",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
+      "published": "2026-12-21T16:15:14Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Washington\u2019s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+      "image": "news-images/1f6af070a04766a101f849a3.jpg",
+      "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
+      "published": "2026-12-21T16:10:00Z",
       "sentiment": "neutral"
     },
     {
@@ -91,14 +155,6 @@
     },
     {
       "category": "other",
-      "headline": "Capital One to buy Cars.com for about $993 million",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "published": "2026-12-21T14:43:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
@@ -122,14 +178,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "How Micron morphed into one of America\u2019s biggest moneymakers \u2014 in three charts",
-      "image": "news-images/8efe8642496b52f0f7a81f1d.jpg",
-      "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
-      "published": "2026-12-21T14:18:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "realestate",
       "headline": "Job seekers are tired of hearing your bad advice: It\u2019s \u2018oblivious to the realities of the current market\u2019",
       "image": null,
@@ -143,22 +191,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140638797.html?.tsrc=rss",
       "published": "2026-12-21T14:06:38Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Treasury yields rise as holiday-shortened week begins",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "published": "2026-12-21T14:05:11Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Duke signs jersey patch deal with AI startup Serval",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
-      "published": "2026-12-21T14:00:02Z",
       "sentiment": "neutral"
     },
     {
@@ -203,14 +235,6 @@
     },
     {
       "category": "other",
-      "headline": "SpaceX is taking another shot at an elusive move that could unlock rocketry\u2019s biggest prize",
-      "image": "news-images/760701b0b4a2085a252aa9f0.jpg",
-      "link": "https://www.marketwatch.com/story/spacex-is-taking-another-shot-at-an-elusive-move-that-could-unlock-rocketrys-biggest-prize-8b077c8e?mod=mw_rss_topstories",
-      "published": "2026-12-21T13:04:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "US Equity Futures Rise Pre-Bell as Traders Assess Holiday-Shortened Week, Santa Claus Rally Potential",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-130138817.html?.tsrc=rss",
@@ -224,22 +248,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-nasdaq-p-500-124212621.html?.tsrc=rss",
       "published": "2026-12-21T12:42:12Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "financials",
-      "headline": "Look past the Santa Claus rally. Here\u2019s where two Wall Street strategists see buying opportunities for 2027.",
-      "image": "news-images/4f6256d077eb8b97ae332cc2.jpg",
-      "link": "https://www.marketwatch.com/story/look-past-the-santa-claus-rally-heres-where-two-wall-street-strategists-see-buying-opportunities-for-2027-0101b463?mod=mw_rss_topstories",
-      "published": "2026-12-21T12:24:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Citadel Securities dodged the AI-stock slump. Now a sudden shift in how companies use the service has it turning bullish.",
-      "image": "news-images/3b853b4e0f141788bcc06045.jpg",
-      "link": "https://www.marketwatch.com/story/is-the-ai-slump-over-citadel-securities-just-turned-bullish-for-the-first-time-since-summer-3196d095?mod=mw_rss_topstories",
-      "published": "2026-12-21T12:24:00Z",
-      "sentiment": "bearish"
     },
     {
       "category": "federal",
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd1c2162-cc3f-44fb-8204-0e43f6f4e2e6&amp;mod=mw_rss_bulletins",
       "published": "2026-12-19T20:02:20Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why wired headphones, digital cameras are topping holiday wish lists this year",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ef671364-43de-4fdf-839e-88a7ce4bee03&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-19T18:36:17Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-21T16:08:43Z",
+  "newest_item_published": "2026-12-21T17:09:46Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 24,
       "label": "CNBC",
-      "newest": "2026-12-21T16:08:43Z",
+      "newest": "2026-12-21T17:09:46Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-21T15:39:00Z",
+      "newest": "2026-12-21T17:07:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-21T14:30:49Z",
+      "newest": "2026-12-21T17:07:16Z",
       "ok": true
     },
     "yahoo_dji": {
