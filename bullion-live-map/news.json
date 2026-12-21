@@ -1,6 +1,102 @@
 {
-  "generated_at": "2026-12-21T19:12:10Z",
+  "generated_at": "2026-12-21T20:12:09Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+      "published": "2026-12-21T20:06:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "The market looks to make it four in a row \u2014 plus, Amazon lets an outside AI agent in",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/21/the-market-looks-to-make-it-four-in-a-row-plus-amazon-lets-an-outside-ai-agent-in.html",
+      "published": "2026-12-21T20:03:45Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Christmas tree indicator points to cautious consumer spending",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "published": "2026-12-21T20:02:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I used air miles to purchase flights for my partner and me. He insists that\u2019s free money. Who\u2019s right?",
+      "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
+      "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
+      "published": "2026-12-21T20:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "2026-12-21T20:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "published": "2026-12-21T19:56:26Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "published": "2026-12-21T19:53:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/shares-of-this-medical-device-maker-are-cheap-while-earnings-are-improving-how-to-trade-it.html",
+      "published": "2026-12-21T19:52:12Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/anthropic-claude-opus-sonnet-5-6-models.html",
+      "published": "2026-12-21T19:31:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "image": "news-images/11332f809dead306a652b458.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "published": "2026-12-21T19:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "published": "2026-12-21T19:17:13Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How to take Buffett\u2019s advice and provide a child with a valuable financial gift",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd8b9d5b-80f2-4a30-bf4f-faaa448a30e1&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-21T19:14:45Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "How wealthy investors use stock market volatility to save on taxes",
@@ -26,11 +122,11 @@
       "sentiment": "bullish"
     },
     {
-      "category": "federal",
-      "headline": "10-year Treasury retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+      "category": "other",
+      "headline": "Equal Weight Beat The S&P 500. Switch Now?",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "published": "2026-12-21T19:03:33Z",
+      "link": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21?.tsrc=rss",
+      "published": "2026-12-21T19:00:09Z",
       "sentiment": "neutral"
     },
     {
@@ -40,14 +136,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-extend-rally-185220435.html?.tsrc=rss",
       "published": "2026-12-21T18:52:20Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "consumer",
-      "headline": "Christmas tree indicator points to cautious consumer spending",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-      "published": "2026-12-21T18:50:52Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -63,14 +151,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-even-anthropic-184246159.html?.tsrc=rss",
       "published": "2026-12-21T18:42:46Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-      "published": "2026-12-21T18:37:32Z",
       "sentiment": "neutral"
     },
     {
@@ -123,26 +203,10 @@
     },
     {
       "category": "other",
-      "headline": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html",
-      "published": "2026-12-21T17:51:04Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
       "headline": "My wife and I bought a beach house in Orange County 15 years ago. Here\u2019s why I regret it.",
       "image": "news-images/de429afe387cd56672fad7c1.jpg",
       "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
       "published": "2026-12-21T17:45:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
-      "image": "news-images/0b873f297c496c2e12d4480e.jpg",
-      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
-      "published": "2026-12-21T17:39:00Z",
       "sentiment": "neutral"
     },
     {
@@ -151,14 +215,6 @@
       "image": null,
       "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/?.tsrc=rss",
       "published": "2026-12-21T17:38:49Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018My wife thinks I\u2019d be foolish to give him money\u2019: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-      "image": "news-images/5da2942c2841b7637aa3eab1.jpg",
-      "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-      "published": "2026-12-21T17:30:00Z",
       "sentiment": "neutral"
     },
     {
@@ -175,46 +231,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d38fc2b4-0732-4114-a897-676aaebedc10&amp;mod=mw_rss_bulletins",
       "published": "2026-12-21T17:07:16Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Jim Cramer's list of stocks to buy \u2014 and names to trim \u2014 right now",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
-      "published": "2026-12-21T16:41:33Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Capital One to buy Cars.com for about $993 million",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-      "published": "2026-12-21T16:36:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-      "published": "2026-12-21T16:02:38Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "published": "2026-12-21T15:53:48Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-      "published": "2026-12-21T15:09:00Z",
       "sentiment": "neutral"
     },
     {
@@ -256,14 +272,6 @@
       "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12212026-12402099?.tsrc=rss",
       "published": "2026-12-21T13:34:02Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "What Is One of the Best Beverage Stocks Besides Coca-Cola to Buy Right Now?",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/21/best-beverage-stocks-besides-coca-cola-to-buy-right-now/?.tsrc=rss",
-      "published": "2026-12-21T13:23:02Z",
-      "sentiment": "neutral"
     },
     {
       "category": "federal",
@@ -312,35 +320,27 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=662b7891-468c-4eda-b174-f08a20723245&amp;mod=mw_rss_bulletins",
       "published": "2026-12-20T01:15:16Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "This bond-market indicator suggests the stock market\u2019s selloff has further to go",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=49a8e504-5c21-4b43-8916-78fa7db1a554&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-19T21:26:33Z",
-      "sentiment": "bearish"
     }
   ],
-  "newest_item_published": "2026-12-21T19:09:18Z",
-  "source_item_count": 68,
+  "newest_item_published": "2026-12-21T20:06:21Z",
+  "source_item_count": 67,
   "sources": {
     "cnbc": {
-      "contributed": 12,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
-      "fresh": 25,
+      "fresh": 27,
       "label": "CNBC",
-      "newest": "2026-12-21T19:09:18Z",
+      "newest": "2026-12-21T20:06:21Z",
       "ok": true
     },
     "marketwatch": {
-      "contributed": 9,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
-      "fresh": 9,
+      "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-21T19:08:00Z",
+      "newest": "2026-12-21T20:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,14 +349,14 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-21T18:31:49Z",
+      "newest": "2026-12-21T19:14:45Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 18,
-      "fresh": 18,
+      "fetched": 17,
+      "fresh": 17,
       "label": "Yahoo Finance",
       "newest": "2026-12-21T19:04:04Z",
       "ok": true
