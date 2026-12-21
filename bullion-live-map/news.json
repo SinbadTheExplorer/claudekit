@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-21T14:12:09Z",
+  "generated_at": "2026-12-21T15:12:10Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "published": "2026-12-21T15:05:13Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Forget the dot-com bubble. The AI boom looks eerily like 1969 \u2014 and a 35% S&P 500 drop could be next.",
+      "image": "news-images/b4179ba118bff1c8c6b3bdef.jpg",
+      "link": "https://www.marketwatch.com/story/forget-the-dot-com-bubble-the-ai-boom-looks-eerily-like-1969-and-a-35-s-p-500-drop-could-be-next-6fb100fb?mod=mw_rss_topstories",
+      "published": "2026-12-21T15:05:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Buy-now-pay-later is a \u2018slippery slope\u2019 for teens learning to use money",
+      "image": "news-images/e9d823e85c3fd6d92b36e1b0.jpg",
+      "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
+      "published": "2026-12-21T14:59:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "The firm behind 2026\u2019s viral AI doomsday report says oral health is a good bet for 2027. Here\u2019s what it\u2019s warning investors about.",
+      "image": "news-images/aa105d950b6e3278529bcc24.jpg",
+      "link": "https://www.marketwatch.com/story/the-firm-behind-2026s-viral-ai-doomsday-report-says-oral-health-is-a-good-bet-for-2027-heres-what-its-warning-investors-about-de538a7a?mod=mw_rss_topstories",
+      "published": "2026-12-21T14:59:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Capital One to buy Cars.com for about $993 million",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+      "published": "2026-12-21T14:43:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
+      "published": "2026-12-21T14:37:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow, S&P 500 and Nasdaq open higher \u2014 set to climb for a fourth day",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0322a2c6-d479-40e9-af05-dc65cc58e0ae&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-21T14:30:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell",
+      "image": null,
+      "link": "https://247wallst.com/investing/2026/12/21/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell-2/?.tsrc=rss",
+      "published": "2026-12-21T14:20:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How Micron morphed into one of America\u2019s biggest moneymakers \u2014 in three charts",
+      "image": "news-images/8efe8642496b52f0f7a81f1d.jpg",
+      "link": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+      "published": "2026-12-21T14:18:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "Job seekers are tired of hearing your bad advice: It\u2019s \u2018oblivious to the realities of the current market\u2019",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
+      "published": "2026-12-21T14:15:01Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "international",
       "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
@@ -59,11 +139,11 @@
     },
     {
       "category": "other",
-      "headline": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+      "headline": "Stock Market Today: Futures Rise After 3 Days of Big Gains for Major Indexes",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-      "published": "2026-12-21T13:45:01Z",
-      "sentiment": "neutral"
+      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12212026-12402099?.tsrc=rss",
+      "published": "2026-12-21T13:34:02Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -170,83 +250,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Beat the Markets the Zacks Way: Lyell, Casey's, Disney in Focus",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/beat-markets-zacks-way-lyell-112400254.html?.tsrc=rss",
-      "published": "2026-12-21T11:24:00Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "financials",
       "headline": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
       "image": "news-images/54e22f113de328a1035158df.jpg",
       "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
       "published": "2026-12-21T11:21:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "image": "news-images/11332f809dead306a652b458.jpg",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "published": "2026-12-21T11:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Tech on Deck to Lift Wall Street Pre-Bell; Asia, Europe Up",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/tech-deck-lift-wall-street-110903561.html?.tsrc=rss",
-      "published": "2026-12-21T11:09:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/2027-bond-market-outlook.html",
-      "published": "2026-12-21T10:29:41Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "The three hurdles holding back stocks are gone, says Morgan Stanley. Here\u2019s where to put your money next.",
-      "image": "news-images/606a4ec0cdeb682147e33960.jpg",
-      "link": "https://www.marketwatch.com/story/the-three-hurdles-holding-back-stocks-are-gone-says-morgan-stanley-heres-where-to-put-your-money-next-c109fccc?mod=mw_rss_topstories",
-      "published": "2026-12-21T10:21:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018I almost blew a gasket\u2019: I put $5,000 in a 529 for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
-      "image": "news-images/cda7c41c555a922324b70ea3.jpg",
-      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "published": "2026-12-21T10:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Nicolas Cage\u2019s beachfront Malibu home is boarded up, still threatened by huge sinkhole",
-      "image": "news-images/2c999ca04d29b961c98b0e85.jpg",
-      "link": "https://www.marketwatch.com/story/nicolas-cages-beachfront-malibu-home-is-boarded-up-still-threatened-by-huge-sinkhole-e69fa937?mod=mw_rss_topstories",
-      "published": "2026-12-21T10:03:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "War, upsets and upheaval: Defining geopolitical moments of 2026",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/top-geopolitics-moments-2026.html",
-      "published": "2026-12-21T07:22:50Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia customer Megaspeed could face further action in Singapore",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-      "published": "2026-12-21T03:38:01Z",
       "sentiment": "neutral"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ef671364-43de-4fdf-839e-88a7ce4bee03&amp;mod=mw_rss_bulletins",
       "published": "2026-12-19T18:36:17Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Cybersecurity stocks are 'an AI winner in nearly every scenario,' BofA says",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6afdfd2c-4870-4fa4-9d72-f2bf6ad768c1&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-19T17:27:55Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-21T14:10:04Z",
+  "newest_item_published": "2026-12-21T15:05:13Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 24,
       "label": "CNBC",
-      "newest": "2026-12-21T14:10:04Z",
+      "newest": "2026-12-21T15:05:13Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-21T13:04:00Z",
+      "newest": "2026-12-21T15:05:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-21T12:00:50Z",
+      "newest": "2026-12-21T14:30:49Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 19,
       "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-21T14:06:38Z",
+      "newest": "2026-12-21T14:20:48Z",
       "ok": true
     }
   }
