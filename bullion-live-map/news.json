@@ -1,12 +1,68 @@
 {
-  "generated_at": "2026-12-21T15:12:10Z",
+  "generated_at": "2026-12-21T16:12:07Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html",
+      "published": "2026-12-21T16:08:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How wealthy investors use stock-market volatility to save on taxes",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+      "published": "2026-12-21T16:05:52Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+      "published": "2026-12-21T16:02:38Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-      "published": "2026-12-21T15:05:13Z",
+      "published": "2026-12-21T15:53:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "image": "news-images/adc53f660a95372bf4a702a9.jpg",
+      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "published": "2026-12-21T15:39:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Anthropic\u2019s stock heads for worst day since IPO as Nasdaq-100 inclusion fails to provide a lift",
+      "image": "news-images/d9d631691608f1467f621572.jpg",
+      "link": "https://www.marketwatch.com/story/anthropics-stock-heads-for-worst-day-since-ipo-as-nasdaq-100-inclusion-fails-to-provide-a-lift-3a2d2f85?mod=mw_rss_topstories",
+      "published": "2026-12-21T15:33:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Is it fair to ask a family member for a loan right before Christmas?",
+      "image": "news-images/a87fbc8f000618b008b1b34e.jpg",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "published": "2026-12-21T15:27:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+      "published": "2026-12-21T15:09:00Z",
       "sentiment": "neutral"
     },
     {
@@ -82,22 +138,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
-      "published": "2026-12-21T14:10:04Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-      "published": "2026-12-21T14:06:43Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Investors Await Key Inflation Data",
       "image": null,
@@ -123,14 +163,6 @@
     },
     {
       "category": "other",
-      "headline": "Jim Cramer's top 10 things to watch in the stock market Monday",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
-      "published": "2026-12-21T13:53:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Update: US Equity Futures Rise Pre-Bell as Traders Assess Holiday-Shortened Week, Santa Claus Rally Potential",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-134929151.html?.tsrc=rss",
@@ -139,7 +171,7 @@
     },
     {
       "category": "other",
-      "headline": "Stock Market Today: Futures Rise After 3 Days of Big Gains for Major Indexes",
+      "headline": "Stock Market Today: Major Indexes Rise in Early Trading Monday After Three Days of Huge Gains",
       "image": null,
       "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12212026-12402099?.tsrc=rss",
       "published": "2026-12-21T13:34:02Z",
@@ -152,6 +184,14 @@
       "link": "https://www.fool.com/investing/2026/12/21/best-beverage-stocks-besides-coca-cola-to-buy-right-now/?.tsrc=rss",
       "published": "2026-12-21T13:23:02Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Gas prices plunged. Will it last?",
+      "image": null,
+      "link": "https://ca.finance.yahoo.com/video/gas-prices-plunged-last-132119689.html?.tsrc=rss",
+      "published": "2026-12-21T13:21:19Z",
+      "sentiment": "bearish"
     },
     {
       "category": "federal",
@@ -186,14 +226,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "tech",
-      "headline": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-      "published": "2026-12-21T12:26:24Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "financials",
       "headline": "Look past the Santa Claus rally. Here\u2019s where two Wall Street strategists see buying opportunities for 2027.",
       "image": "news-images/4f6256d077eb8b97ae332cc2.jpg",
@@ -210,14 +242,6 @@
       "sentiment": "bearish"
     },
     {
-      "category": "tech",
-      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "2026-12-21T12:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Economic data: GDP, consumer data come this week. Then Santa.",
       "image": null,
@@ -232,30 +256,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/start-santa-claus-rally-etfs-120000283.html?.tsrc=rss",
       "published": "2026-12-21T12:00:00Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "How to take Warren Buffett\u2019s advice \u2014 and provide a child with a gift to lower their financial stress, possibly for a lifetime",
-      "image": "news-images/449f7b1633e602f4e7a3ebc2.jpg",
-      "link": "https://www.marketwatch.com/story/how-to-take-warren-buffetts-advice-and-provide-a-child-with-a-gift-to-lower-their-financial-stress-possibly-for-a-lifetime-f4ffcc82?mod=mw_rss_topstories",
-      "published": "2026-12-21T12:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "US Stock Futures Advance as Technology Shares Recover Ahead of Christmas and Key Inflation Data",
-      "image": null,
-      "link": "https://investorshub.advfn.com/market-news/article/42269/us-stock-futures-advance-as-technology-shares-recover-ahead-of-christmas-and-key-inflation-data?.tsrc=rss",
-      "published": "2026-12-21T11:45:37Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "A $1.6 trillion retirement wave is coming for your S&P 500 index fund, Bank of America warns",
-      "image": "news-images/54e22f113de328a1035158df.jpg",
-      "link": "https://www.marketwatch.com/story/a-1-6-trillion-retirement-wave-is-coming-for-your-s-p-500-index-fund-bank-of-america-warns-a89f812f?mod=mw_rss_topstories",
-      "published": "2026-12-21T11:21:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -322,8 +322,8 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-21T15:05:13Z",
-  "source_item_count": 69,
+  "newest_item_published": "2026-12-21T16:08:43Z",
+  "source_item_count": 67,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 24,
       "label": "CNBC",
-      "newest": "2026-12-21T15:05:13Z",
+      "newest": "2026-12-21T16:08:43Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-21T15:05:00Z",
+      "newest": "2026-12-21T15:39:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -355,8 +355,8 @@
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 19,
-      "fresh": 19,
+      "fetched": 17,
+      "fresh": 17,
       "label": "Yahoo Finance",
       "newest": "2026-12-21T14:20:48Z",
       "ok": true
