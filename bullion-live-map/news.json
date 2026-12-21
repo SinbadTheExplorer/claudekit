@@ -1,6 +1,62 @@
 {
-  "generated_at": "2026-12-21T21:12:08Z",
+  "generated_at": "2026-12-21T21:38:20Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "published": "2026-12-21T21:37:21Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "AST SpaceMobile\u2019s stock just got a huge boost from America\u2019s biggest wireless carriers",
+      "image": "news-images/0b873f297c496c2e12d4480e.jpg",
+      "link": "https://www.marketwatch.com/story/ast-spacemobiles-stock-just-got-a-huge-boost-from-americas-biggest-wireless-carriers-84d64701?mod=mw_rss_topstories",
+      "published": "2026-12-21T21:32:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
+      "image": "news-images/278e642fc2ff61b99b8233cd.jpg",
+      "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+      "published": "2026-12-21T21:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How major US stock indexes fared Monday 12/21/2026",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211854375.html?.tsrc=rss",
+      "published": "2026-12-21T21:18:54Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Medicare Advantage to cut back on drugstore freebies. What's next?",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d9e6b649-22d0-4120-960d-7c3b7da6b1dd&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-21T21:14:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
+      "published": "2026-12-21T21:13:10Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks close higher to start the holiday week",
+      "image": null,
+      "link": "https://finance.yahoo.com/video/stocks-close-higher-to-start-the-holiday-week-210943117.html?.tsrc=rss",
+      "published": "2026-12-21T21:09:43Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "federal",
       "headline": "10-year Treasury yield retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
@@ -16,6 +72,14 @@
       "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
       "published": "2026-12-21T21:05:55Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Tech Stocks Rebound For the Fourth Straight Session. Markets Rose Again.",
+      "image": null,
+      "link": "https://www.ibtimes.com/stocks-rise-bank-america-oversold-signal-ai-risks-3811156?.tsrc=rss",
+      "published": "2026-12-21T21:05:01Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -114,14 +178,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
-      "published": "2026-12-21T19:56:26Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
       "image": null,
@@ -143,14 +199,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd8b9d5b-80f2-4a30-bf4f-faaa448a30e1&amp;mod=mw_rss_bulletins",
       "published": "2026-12-21T19:14:45Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "How wealthy investors use stock market volatility to save on taxes",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-      "published": "2026-12-21T19:09:18Z",
       "sentiment": "neutral"
     },
     {
@@ -218,35 +266,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "That pre-Christmas bump isn\u2019t a \u2018Santa Claus rally\u2019 \u2014 here\u2019s why the difference matters for your money",
-      "image": "news-images/a8f91dccf2c0f6922c69e622.jpg",
-      "link": "https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0?mod=mw_rss_topstories",
-      "published": "2026-12-21T18:03:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Alphabet\u2019s stock gets a much-needed jolt from rapid-fire AI launches",
-      "image": "news-images/278e642fc2ff61b99b8233cd.jpg",
-      "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
-      "published": "2026-12-21T18:02:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet",
       "image": null,
       "link": "https://www.fool.com/coverage/stock-market-today/2026/12/21/stock-market-midday-dec-21-markets-edge-higher-google-s-gemini-helium-lifts-alphabet/?.tsrc=rss",
       "published": "2026-12-21T17:38:49Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-surge-end-volatility-gauges-171600035.html?.tsrc=rss",
-      "published": "2026-12-21T17:16:00Z",
       "sentiment": "neutral"
     },
     {
@@ -259,26 +283,10 @@
     },
     {
       "category": "other",
-      "headline": "Is Loews Stock Underperforming the Dow?",
-      "image": null,
-      "link": "https://www.barchart.com/story/news/9379962/is-loews-stock-underperforming-the-dow?.tsrc=rss",
-      "published": "2026-12-21T14:39:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Dow, S&P 500 and Nasdaq open higher \u2014 set to climb for a fourth day",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0322a2c6-d479-40e9-af05-dc65cc58e0ae&amp;mod=mw_rss_bulletins",
       "published": "2026-12-21T14:30:49Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Dow Jones Today: What Investors Should Watch Ahead of the Opening Bell",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/21/dow-jones-today-what-investors-should-watch-ahead-of-the-opening-bell-2/?.tsrc=rss",
-      "published": "2026-12-21T14:20:48Z",
       "sentiment": "neutral"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b524529e-1c05-45ad-a0f3-54fe842cc274&amp;mod=mw_rss_bulletins",
       "published": "2026-12-20T13:54:45Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Ready to retire? Answer these 5 questions to make sure life after work is good.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6a6d4f82-1bef-4606-87c1-c04be2d9477e&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-20T01:52:07Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-21T21:07:17Z",
+  "newest_item_published": "2026-12-21T21:37:21Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 28,
       "label": "CNBC",
-      "newest": "2026-12-21T21:07:17Z",
+      "newest": "2026-12-21T21:37:21Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-21T20:15:00Z",
+      "newest": "2026-12-21T21:32:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-21T21:04:53Z",
+      "newest": "2026-12-21T21:14:31Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 17,
       "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-21T21:03:35Z",
+      "newest": "2026-12-21T21:18:54Z",
       "ok": true
     }
   }
