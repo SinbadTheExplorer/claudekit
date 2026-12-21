@@ -1,6 +1,110 @@
 {
-  "generated_at": "2026-12-21T18:12:09Z",
+  "generated_at": "2026-12-21T19:12:10Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "How wealthy investors use stock market volatility to save on taxes",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+      "published": "2026-12-21T19:09:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
+      "image": "news-images/6d719deba150867502e90b2a.jpg",
+      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "published": "2026-12-21T19:08:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Gain Monday Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-monday-190404925.html?.tsrc=rss",
+      "published": "2026-12-21T19:04:04Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "federal",
+      "headline": "10-year Treasury retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+      "published": "2026-12-21T19:03:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Extend Rally Despite AI Chip Export Curbs",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-extend-rally-185220435.html?.tsrc=rss",
+      "published": "2026-12-21T18:52:20Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "consumer",
+      "headline": "Christmas tree indicator points to cautious consumer spending",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "published": "2026-12-21T18:50:52Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+      "published": "2026-12-21T18:45:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Update: Equities Rise Intraday Even as Anthropic Declines",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-rise-intraday-even-anthropic-184246159.html?.tsrc=rss",
+      "published": "2026-12-21T18:42:46Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "published": "2026-12-21T18:37:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+      "image": "news-images/d778b2e058ff123794afed8d.jpg",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "published": "2026-12-21T18:32:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+      "published": "2026-12-21T18:27:13Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "More Epstein files may be released in days. Here\u2019s how it could hit stocks.",
+      "image": "news-images/bed35eb0de7bd24ed090758e.jpg",
+      "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
+      "published": "2026-12-21T18:16:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Is it fair to ask a family member for a loan right before Christmas?",
+      "image": "news-images/a87fbc8f000618b008b1b34e.jpg",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "published": "2026-12-21T18:15:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "That pre-Christmas bump isn\u2019t a \u2018Santa Claus rally\u2019 \u2014 here\u2019s why the difference matters for your money",
@@ -16,6 +120,14 @@
       "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
       "published": "2026-12-21T18:02:00Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html",
+      "published": "2026-12-21T17:51:04Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -50,27 +162,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Wired headphones and digital cameras are topping wish lists again. Why the \u2018retro tech\u2019 comeback is just beginning.",
-      "image": "news-images/2a048866fc97a4f6a2bda287.jpg",
-      "link": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-      "published": "2026-12-21T17:21:00Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "tech",
       "headline": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/stocks-surge-end-volatility-gauges-171600035.html?.tsrc=rss",
       "published": "2026-12-21T17:16:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
-      "published": "2026-12-21T17:09:46Z",
       "sentiment": "neutral"
     },
     {
@@ -82,27 +178,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "crypto",
-      "headline": "Coinbase CEO says most crypto tokens are \u2018noise and speculation\u2019",
-      "image": "news-images/0c307cdb80bf1fa0deb9a49e.jpg",
-      "link": "https://www.marketwatch.com/story/coinbase-ceo-says-most-crypto-tokens-are-noise-and-speculation-cab203dc?mod=mw_rss_topstories",
-      "published": "2026-12-21T17:07:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "10-year Treasury retakes 5%. Here\u2019s why it\u2019s rising before the holidays",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-      "published": "2026-12-21T17:05:01Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
-      "headline": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
-      "image": "news-images/cda7c41c555a922324b70ea3.jpg",
-      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-      "published": "2026-12-21T17:00:00Z",
+      "headline": "Jim Cramer's list of stocks to buy \u2014 and names to trim \u2014 right now",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
+      "published": "2026-12-21T16:41:33Z",
       "sentiment": "neutral"
     },
     {
@@ -111,30 +191,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
       "published": "2026-12-21T16:36:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "We're buying more shares of our other 2 financial stocks",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/21/were-buying-more-shares-of-our-other-2-financial-stocks.html",
-      "published": "2026-12-21T16:15:14Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Washington\u2019s on track to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
-      "image": "news-images/1f6af070a04766a101f849a3.jpg",
-      "link": "https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories",
-      "published": "2026-12-21T16:10:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "How wealthy investors use stock-market volatility to save on taxes",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
-      "published": "2026-12-21T16:05:52Z",
       "sentiment": "neutral"
     },
     {
@@ -163,14 +219,6 @@
     },
     {
       "category": "other",
-      "headline": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/openai-launches-voyager-program-select-companies-researchers.html",
-      "published": "2026-12-21T14:37:49Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Dow, S&P 500 and Nasdaq open higher \u2014 set to climb for a fourth day",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0322a2c6-d479-40e9-af05-dc65cc58e0ae&amp;mod=mw_rss_bulletins",
@@ -186,27 +234,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "realestate",
-      "headline": "Job seekers are tired of hearing your bad advice: It\u2019s \u2018oblivious to the realities of the current market\u2019",
-      "image": null,
-      "link": "https://www.cnbc.com/make-it/2026/12/21/job-search-advice-job-seekers-are-tired-of-hiring.html",
-      "published": "2026-12-21T14:15:01Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Monday as Investors Await Key Inflation Data",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140638797.html?.tsrc=rss",
       "published": "2026-12-21T14:06:38Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Duke signs jersey patch deal with AI startup Serval",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/duke-signs-jersey-patch-deal-with-ai-startup-serval-.html",
-      "published": "2026-12-21T14:00:02Z",
       "sentiment": "neutral"
     },
     {
@@ -218,8 +250,8 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "Stock Market Today: Major Indexes Rise in Early Trading Monday After Three Days of Huge Gains",
+      "category": "tech",
+      "headline": "Stock Market Today: Major Indexes Tick Higher as Market Looks to Extend Rally; Alphabet, Microsoft Lead Tech Gains",
       "image": null,
       "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12212026-12402099?.tsrc=rss",
       "published": "2026-12-21T13:34:02Z",
@@ -232,30 +264,6 @@
       "link": "https://www.fool.com/investing/2026/12/21/best-beverage-stocks-besides-coca-cola-to-buy-right-now/?.tsrc=rss",
       "published": "2026-12-21T13:23:02Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Gas prices plunged. Will it last?",
-      "image": null,
-      "link": "https://ca.finance.yahoo.com/video/gas-prices-plunged-last-132119689.html?.tsrc=rss",
-      "published": "2026-12-21T13:21:19Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Stock Futures Rise as Traders Await Key Inflation Report",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-traders-await-131359501.html?.tsrc=rss",
-      "published": "2026-12-21T13:13:59Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "US Equity Futures Rise Pre-Bell as Traders Assess Holiday-Shortened Week, Santa Claus Rally Potential",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-130138817.html?.tsrc=rss",
-      "published": "2026-12-21T13:01:38Z",
-      "sentiment": "bullish"
     },
     {
       "category": "federal",
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=49a8e504-5c21-4b43-8916-78fa7db1a554&amp;mod=mw_rss_bulletins",
       "published": "2026-12-19T21:26:33Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "Democrats will soon control Congress. Here are 3 stocks that could benefit.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cd1c2162-cc3f-44fb-8204-0e43f6f4e2e6&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-19T20:02:20Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-21T18:03:00Z",
-  "source_item_count": 67,
+  "newest_item_published": "2026-12-21T19:09:18Z",
+  "source_item_count": 68,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 12,
       "error": null,
       "fetched": 30,
-      "fresh": 24,
+      "fresh": 25,
       "label": "CNBC",
-      "newest": "2026-12-21T17:09:46Z",
+      "newest": "2026-12-21T19:09:18Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2026-12-21T18:03:00Z",
+      "newest": "2026-12-21T19:08:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 10,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-21T17:07:16Z",
+      "newest": "2026-12-21T18:31:49Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 17,
-      "fresh": 17,
+      "fetched": 18,
+      "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-21T17:38:49Z",
+      "newest": "2026-12-21T19:04:04Z",
       "ok": true
     }
   }
