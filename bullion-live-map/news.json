@@ -1,13 +1,77 @@
 {
-  "generated_at": "2026-12-22T15:12:08Z",
+  "generated_at": "2026-12-22T16:12:12Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
+      "image": "news-images/83000d6cce5fe91cb22488e2.jpg",
+      "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
+      "published": "2026-12-22T16:10:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "published": "2026-12-22T15:59:30Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Chip stocks fall after House passes bill tightening AI export controls",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "published": "2026-12-22T15:04:08Z",
+      "published": "2026-12-22T15:58:51Z",
       "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "published": "2026-12-22T15:46:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "\u2018She has no plans for marriage\u2019: My daughter, 39, earns $115,000, lives rent-free \u2014 but only has $30,000 for retirement. What should she do?",
+      "image": "news-images/2677e29cbc8e745ff02b3113.jpg",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "published": "2026-12-22T15:31:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "image": "news-images/adc53f660a95372bf4a702a9.jpg",
+      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "published": "2026-12-22T15:29:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Christmas tree indicator points to cautious consumer spending",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+      "published": "2026-12-22T15:27:35Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
+      "image": null,
+      "link": "https://app.moby.co/home/news/news-chip-stocks-sink-as-congress-mails-trump-a-331-0-export-bill?utm_source=yahoo_finance&amp;utm_medium=rss&amp;.tsrc=rss",
+      "published": "2026-12-22T15:17:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+      "image": "news-images/cda7c41c555a922324b70ea3.jpg",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "published": "2026-12-22T15:15:00Z",
+      "sentiment": "neutral"
     },
     {
       "category": "financials",
@@ -90,14 +154,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "published": "2026-12-22T14:08:55Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
       "image": null,
@@ -138,14 +194,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "healthcare",
-      "headline": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
-      "image": "news-images/6d719deba150867502e90b2a.jpg",
-      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-      "published": "2026-12-22T13:54:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Stock Market Today: Nasdaq, S&P 500 Tumble as Chip Stocks Plunge After Congress Approves Measure to Curb Exports",
       "image": null,
@@ -163,42 +211,10 @@
     },
     {
       "category": "other",
-      "headline": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
-      "image": "news-images/0187ef654fa84dd536548569.jpg",
-      "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-      "published": "2026-12-22T13:27:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
       "published": "2026-12-22T13:12:44Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Nvidia and ASML\u2019s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-      "image": "news-images/1d2684fb9e41a22f49b961c2.jpg",
-      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "published": "2026-12-22T13:11:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "An S&P 500 drop of 12% usually triggers fund outflows. Here\u2019s what kept investors from flinching this time.",
-      "image": "news-images/73b432972127bef00aeb6857.jpg",
-      "link": "https://www.marketwatch.com/story/an-s-p-500-drop-of-12-usually-triggers-fund-outflows-heres-what-kept-investors-from-flinching-this-time-88e8ddc7?mod=mw_rss_topstories",
-      "published": "2026-12-22T13:03:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "consumer",
-      "headline": "Christmas tree indicator points to cautious consumer spending",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-      "published": "2026-12-22T13:02:22Z",
       "sentiment": "neutral"
     },
     {
@@ -240,22 +256,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-mostly-down-traders-115019021.html?.tsrc=rss",
       "published": "2026-12-22T11:50:19Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "financials",
-      "headline": "Wall Street\u2019s 2026 boom has given way to a rare market reversal not seen since 1987, when stocks plunged 33%",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/wall-street-2026-boom-given-111500098.html?.tsrc=rss",
-      "published": "2026-12-22T11:15:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-      "published": "2026-12-22T09:23:27Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -322,7 +322,7 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-22T15:04:08Z",
+  "newest_item_published": "2026-12-22T16:10:00Z",
   "source_item_count": 70,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-22T15:04:08Z",
+      "newest": "2026-12-22T15:59:30Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-22T15:00:00Z",
+      "newest": "2026-12-22T16:10:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -358,7 +358,7 @@
       "fetched": 20,
       "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-22T14:45:06Z",
+      "newest": "2026-12-22T15:17:02Z",
       "ok": true
     }
   }
