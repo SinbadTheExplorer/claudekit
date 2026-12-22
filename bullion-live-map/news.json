@@ -1,12 +1,116 @@
 {
-  "generated_at": "2026-12-22T14:12:11Z",
+  "generated_at": "2026-12-22T15:12:08Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Chip stocks fall after House passes bill tightening AI export controls",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+      "published": "2026-12-22T15:04:08Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "financials",
+      "headline": "Is it fair to ask a family member for a loan right before Christmas?",
+      "image": "news-images/a87fbc8f000618b008b1b34e.jpg",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "published": "2026-12-22T15:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
+      "published": "2026-12-22T14:59:50Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+      "published": "2026-12-22T14:56:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Could 2026 be the year for a Santa Claus Rally?",
+      "image": null,
+      "link": "https://finance.yahoo.com/video/could-2026-be-the-year-for-a-santa-claus-rally-144506824.html?.tsrc=rss",
+      "published": "2026-12-22T14:45:06Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "2026-12-22T14:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "You could have over $400 in unused perks hiding in your subscriptions",
+      "image": "news-images/573dda9aa5fef8f6ffbb919e.jpg",
+      "link": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
+      "published": "2026-12-22T14:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "My friend of 35 years is obsessed with other people\u2019s mortgages and house prices. Should I end the friendship?",
+      "image": "news-images/08ea6ddca85fdf463d8acf07.jpg",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "published": "2026-12-22T14:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "The Best Blue Chip Stock for First-Time Investors to Buy Before the New Year",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/22/the-best-blue-chip-stock-for-first-time-investors-to-buy-before-the-new-year/?.tsrc=rss",
+      "published": "2026-12-22T14:40:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow, S&P 500 and Nasdaq see mixed start as rebound rally runs out of steam",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c4d774fc-324f-472b-95cc-0a28bb7efbe9&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-22T14:31:27Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Exchange-Traded Funds Down, Equity Futures Mixed Pre-Bell Tuesday as Chip Stocks Slide Amid Export Curbs",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-down-equity-141329887.html?.tsrc=rss",
+      "published": "2026-12-22T14:13:29Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "federal",
       "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
       "published": "2026-12-22T14:08:55Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+      "published": "2026-12-22T14:06:24Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "The Dogs of the Dow Buys the Dow\u2019s 10 Highest Yielders Once a Year and Ignores Everything Else. Would That Pay a Retiree Enough on $300,000?",
+      "image": null,
+      "link": "https://247wallst.com/personal-finance/2026/12/22/the-dogs-of-the-dow-buys-the-dows-10-highest-yielders-once-a-year-and-ignores-everything-else-would-that-pay-a-retiree-enough-on-300000/?.tsrc=rss",
+      "published": "2026-12-22T14:05:10Z",
       "sentiment": "neutral"
     },
     {
@@ -40,6 +144,14 @@
       "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
       "published": "2026-12-22T13:54:00Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Stock Market Today: Nasdaq, S&P 500 Tumble as Chip Stocks Plunge After Congress Approves Measure to Curb Exports",
+      "image": null,
+      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12222026-12405887?.tsrc=rss",
+      "published": "2026-12-22T13:37:04Z",
+      "sentiment": "bearish"
     },
     {
       "category": "tech",
@@ -98,14 +210,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Why four trading days could put 8,500 in play for the S&P 500 by mid-2027",
-      "image": "news-images/9ca3adc29cd77bfbbc17b302.jpg",
-      "link": "https://www.marketwatch.com/story/why-four-trading-days-could-put-8-500-in-play-for-the-s-p-500-by-mid-2027-bef6274c?mod=mw_rss_topstories",
-      "published": "2026-12-22T12:37:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Timoth\u00e9e Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
       "image": null,
@@ -122,35 +226,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "healthcare",
-      "headline": "Medicare Advantage\u2019s biggest winner in 2026? Humana\u2019s stock.",
-      "image": "news-images/c9425dd6cb6fc66662d9cbe1.jpg",
-      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
-      "published": "2026-12-22T12:31:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Chip stocks fall after House passes bill tightening AI export controls",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-      "published": "2026-12-22T12:26:53Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and History Says 2 Things Are Certain Right Now",
       "image": null,
       "link": "https://www.fool.com/investing/2026/12/22/the-stock-market-is-flashing-a-warning-signal-for-only-the-2nd-time-in-156-years-and-history-says-2-things-are-certain-right-now/?.tsrc=rss",
       "published": "2026-12-22T12:20:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Investors are bullish on AI returns \u2014 even as 73% think spending peaks in two years",
-      "image": "news-images/a3b841fb9f552356a0812acd.jpg",
-      "link": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
-      "published": "2026-12-22T12:10:00Z",
       "sentiment": "neutral"
     },
     {
@@ -171,82 +251,10 @@
     },
     {
       "category": "other",
-      "headline": "Stock Market News for Dec 22, 2026",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-22-105700499.html?.tsrc=rss",
-      "published": "2026-12-22T10:57:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Futures Mixed After Four-Day Rally \u2014 NVDA, ORCL, INTC, VKTX In Focus",
-      "image": null,
-      "link": "https://stocktwits.com/news-articles/markets/equity/stock-futures-mixed-after-four-day-rally-nvda-orcl-intc-vktx-in-focus/cNdhfVzRa4m?.tsrc=rss",
-      "published": "2026-12-22T10:53:03Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Will the Stock Market Crash in 2027? Here's What the Data Suggests Will Happen.",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/22/will-the-stock-market-crash-in-2027-here-s-what-the-data-suggests-will-happen/?.tsrc=rss",
-      "published": "2026-12-22T10:35:01Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
       "headline": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
       "published": "2026-12-22T09:23:27Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall Street's AI-Driven Stock Market.",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/22/uh-oh-new-fed-rate-hike-forecast-for-2027-has-arrived-its-a-doozy-for-wall-street-ai-driven-stock-market/?.tsrc=rss",
-      "published": "2026-12-22T09:21:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock market today: Dow futures rise, S&P 500 and Nasdaq slip as chip stock rally pauses",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html?.tsrc=rss",
-      "published": "2026-12-22T09:04:06Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-      "published": "2026-12-22T08:03:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Ni\u00f1o",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-      "published": "2026-12-22T05:53:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Chipmakers drag Wall Street broadly lower after US approves chip exports controls on China",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-fall-us-041823743.html?.tsrc=rss",
-      "published": "2026-12-22T04:18:23Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/us-iran-war-trump-defense-bill-hormuz.html",
-      "published": "2026-12-22T04:04:18Z",
       "sentiment": "neutral"
     },
     {
@@ -312,18 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=36801744-8297-47c5-87fa-d5d7c2cc20f2&amp;mod=mw_rss_bulletins",
       "published": "2026-12-21T18:31:49Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Congress moves to tighten AI chip exports. A trade war could follow.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d38fc2b4-0732-4114-a897-676aaebedc10&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-21T17:07:16Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-22T14:08:55Z",
-  "source_item_count": 68,
+  "newest_item_published": "2026-12-22T15:04:08Z",
+  "source_item_count": 70,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,16 +331,16 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-22T14:08:55Z",
+      "newest": "2026-12-22T15:04:08Z",
       "ok": true
     },
     "marketwatch": {
-      "contributed": 9,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
-      "fresh": 9,
+      "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-22T14:00:00Z",
+      "newest": "2026-12-22T15:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-22T12:31:37Z",
+      "newest": "2026-12-22T14:31:27Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
-      "fetched": 18,
-      "fresh": 18,
+      "fetched": 20,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-22T14:02:16Z",
+      "newest": "2026-12-22T14:45:06Z",
       "ok": true
     }
   }
