@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-22T18:12:10Z",
+  "generated_at": "2026-12-22T19:12:10Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+      "published": "2026-12-22T19:03:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+      "published": "2026-12-22T18:49:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Rise Tuesday Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-tuesday-184615472.html?.tsrc=rss",
+      "published": "2026-12-22T18:46:15Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+      "published": "2026-12-22T18:44:50Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: Equities Fall Intraday as Nvidia, Other Chip Makers Drive Tech Sell-Off",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-nvidia-other-184247992.html?.tsrc=rss",
+      "published": "2026-12-22T18:42:47Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "published": "2026-12-22T18:40:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Cybersecurity is the next big AI trade after an \u2018unprecedented\u2019 wave of attacks",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d80422f0-12a3-4b26-83c8-6f1d787df766&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-22T18:32:54Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "published": "2026-12-22T18:25:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
+      "image": null,
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/?.tsrc=rss",
+      "published": "2026-12-22T18:24:03Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "federal",
+      "headline": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
+      "published": "2026-12-22T18:18:48Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
@@ -10,27 +90,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-      "published": "2026-12-22T18:06:12Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "What \u2018Trump accounts\u2019 can teach children about investing",
       "image": "news-images/72d9b8148d20d293c219d9e8.jpg",
       "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
       "published": "2026-12-22T18:05:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-      "published": "2026-12-22T17:55:44Z",
       "sentiment": "neutral"
     },
     {
@@ -55,22 +119,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-ai-174653080.html?.tsrc=rss",
       "published": "2026-12-22T17:46:53Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-      "published": "2026-12-22T17:45:45Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "published": "2026-12-22T17:44:30Z",
       "sentiment": "neutral"
     },
     {
@@ -111,14 +159,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
       "published": "2026-12-22T17:03:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-      "published": "2026-12-22T17:02:55Z",
       "sentiment": "neutral"
     },
     {
@@ -194,14 +234,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "realestate",
-      "headline": "\u2018She has no plans for marriage\u2019: My daughter, 39, earns $115,000, lives rent-free \u2014 but only has $30,000 for retirement. What should she do?",
-      "image": "news-images/2677e29cbc8e745ff02b3113.jpg",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "published": "2026-12-22T15:31:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
       "image": null,
@@ -250,30 +282,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Update: US Equity Futures Mostly Lower on Looming China Chip Woes",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-140216989.html?.tsrc=rss",
-      "published": "2026-12-22T14:02:16Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Stock Market Today: Nasdaq, S&P 500 Slide as Chip Stocks Plunge After Congress Approves Measure to Limit Exports; Four-Day Winning Streak in Jeopardy",
-      "image": null,
-      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12222026-12405887?.tsrc=rss",
-      "published": "2026-12-22T13:37:04Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "US Equity Futures Mostly Lower on Looming China Chip Woes",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-132928866.html?.tsrc=rss",
-      "published": "2026-12-22T13:29:28Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Economic calendar: Consumer-confidence data comes out at 10 a.m.",
       "image": null,
@@ -312,35 +320,27 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=18c0ff3b-69ba-4213-a6ee-9eb20d9aca17&amp;mod=mw_rss_bulletins",
       "published": "2026-12-21T21:53:59Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "Medicare Advantage to cut back on drugstore freebies. What's next?",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d9e6b649-22d0-4120-960d-7c3b7da6b1dd&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-21T21:14:31Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-22T18:10:00Z",
-  "source_item_count": 70,
+  "newest_item_published": "2026-12-22T19:03:40Z",
+  "source_item_count": 69,
   "sources": {
     "cnbc": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 30,
-      "fresh": 30,
+      "fresh": 29,
       "label": "CNBC",
-      "newest": "2026-12-22T18:06:12Z",
+      "newest": "2026-12-22T19:03:40Z",
       "ok": true
     },
     "marketwatch": {
-      "contributed": 10,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
-      "fresh": 10,
+      "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2026-12-22T18:10:00Z",
+      "newest": "2026-12-22T18:21:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-22T17:54:30Z",
+      "newest": "2026-12-22T18:32:54Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 20,
-      "fresh": 19,
+      "fetched": 19,
+      "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-22T17:46:53Z",
+      "newest": "2026-12-22T18:46:15Z",
       "ok": true
     }
   }
