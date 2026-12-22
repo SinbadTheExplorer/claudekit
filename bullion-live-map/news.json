@@ -1,12 +1,36 @@
 {
-  "generated_at": "2026-12-22T19:12:10Z",
+  "generated_at": "2026-12-22T19:53:29Z",
   "headlines": [
     {
       "category": "tech",
-      "headline": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
+      "headline": "Another setback for Nvidia \u2014 plus, what to make of Meta's latest move in AI",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
+      "published": "2026-12-22T19:45:25Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+      "image": "news-images/d778b2e058ff123794afed8d.jpg",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "published": "2026-12-22T19:32:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-      "published": "2026-12-22T19:03:40Z",
+      "published": "2026-12-22T19:14:27Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Social Security could run out of money sooner than expected. Here\u2019s how much your monthly check could get cut.",
+      "image": "news-images/9f5d8eed4f78773d6ae5165a.jpg",
+      "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
+      "published": "2026-12-22T19:13:00Z",
       "sentiment": "neutral"
     },
     {
@@ -103,14 +127,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b0657ae-ad59-45a8-afd7-7025d6f3bda0&amp;mod=mw_rss_bulletins",
       "published": "2026-12-22T17:54:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why Jim Cramer is warming up to the idea of owning Elon Musk\u2019s SpaceX",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/22/why-jim-cramer-is-warming-up-to-the-idea-of-owning-elon-musks-spacex-.html",
-      "published": "2026-12-22T17:52:32Z",
       "sentiment": "neutral"
     },
     {
@@ -218,22 +234,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "I\u2019m 32 and want to invest in prediction markets. Is this a bad way to diversify my portfolio?",
-      "image": "news-images/26d8309ff5f00f5aba8ec660.jpg",
-      "link": "https://www.marketwatch.com/story/im-32-and-want-to-invest-in-prediction-markets-is-this-a-bad-way-to-diversify-my-portfolio-a2a20088?mod=mw_rss_topstories",
-      "published": "2026-12-22T16:11:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-      "image": "news-images/83000d6cce5fe91cb22488e2.jpg",
-      "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-      "published": "2026-12-22T16:10:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
       "image": null,
@@ -322,7 +322,7 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-22T19:03:40Z",
+  "newest_item_published": "2026-12-22T19:45:25Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 29,
       "label": "CNBC",
-      "newest": "2026-12-22T19:03:40Z",
+      "newest": "2026-12-22T19:45:25Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2026-12-22T18:21:00Z",
+      "newest": "2026-12-22T19:32:00Z",
       "ok": true
     },
     "mw_bulletins": {
