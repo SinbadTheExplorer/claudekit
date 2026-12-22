@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-22T13:12:10Z",
+  "generated_at": "2026-12-22T14:12:11Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "published": "2026-12-22T14:08:55Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Futures Mostly Lower on Looming China Chip Woes",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-140216989.html?.tsrc=rss",
+      "published": "2026-12-22T14:02:16Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How Dell\u2019s stock defied the doubters to become one of the S&P 500\u2019s biggest winners this year",
+      "image": "news-images/b7e6727cdb79a41171ca989d.jpg",
+      "link": "https://www.marketwatch.com/story/how-dells-stock-defied-the-doubters-to-become-one-of-the-s-p-500s-biggest-winners-this-year-aab24a51?mod=mw_rss_topstories",
+      "published": "2026-12-22T14:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+      "image": "news-images/d778b2e058ff123794afed8d.jpg",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "published": "2026-12-22T13:55:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
+      "image": "news-images/6d719deba150867502e90b2a.jpg",
+      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "published": "2026-12-22T13:54:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "US Equity Futures Mostly Lower on Looming China Chip Woes",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-mostly-lower-132928866.html?.tsrc=rss",
+      "published": "2026-12-22T13:29:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
+      "image": "news-images/0187ef654fa84dd536548569.jpg",
+      "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
+      "published": "2026-12-22T13:27:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "What 20 years of CNBC polling reveal about how Americans see the economy and themselves",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
+      "published": "2026-12-22T13:12:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Nvidia and ASML\u2019s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
+      "image": "news-images/1d2684fb9e41a22f49b961c2.jpg",
+      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "published": "2026-12-22T13:11:00Z",
+      "sentiment": "bearish"
+    },
     {
       "category": "other",
       "headline": "An S&P 500 drop of 12% usually triggers fund outflows. Here\u2019s what kept investors from flinching this time.",
@@ -19,26 +91,10 @@
     },
     {
       "category": "other",
-      "headline": "What 20 years of CNBC polling reveal",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/all-america-survey-20-years.html",
-      "published": "2026-12-22T13:01:09Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "OpenAI and Anthropic end year with dizzying number of model rollouts, setting stage for chaotic 2027",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/22/openai-anthropic-prep-for-chaotic-2027-with-numerous-model-rollouts.html",
       "published": "2026-12-22T12:54:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Four investing themes emerging on Wall Street for 2027",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/wall-street-investing-themes-2027.html",
-      "published": "2026-12-22T12:41:13Z",
       "sentiment": "neutral"
     },
     {
@@ -74,14 +130,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "published": "2026-12-22T12:29:11Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Chip stocks fall after House passes bill tightening AI export controls",
       "image": null,
@@ -103,14 +151,6 @@
       "image": "news-images/a3b841fb9f552356a0812acd.jpg",
       "link": "https://www.marketwatch.com/story/investors-are-bullish-on-artificial-intelligence-returns-even-as-73-think-spending-peaks-in-two-years-f6be1957?mod=mw_rss_topstories",
       "published": "2026-12-22T12:10:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why history suggests the S&P 500 can reach 8,500 by May, according to Tom Lee",
-      "image": "news-images/a50ddda13b02d65fe87fb681.jpg",
-      "link": "https://www.marketwatch.com/story/why-history-suggests-the-s-p-500-can-reach-8-500-by-may-according-to-tom-lee-8bc9ed12?mod=mw_rss_topstories",
-      "published": "2026-12-22T11:57:00Z",
       "sentiment": "neutral"
     },
     {
@@ -138,14 +178,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Nvidia and ASML\u2019s stocks fall after Congress passes the Match Act. Why Beijing may hold its fire.",
-      "image": "news-images/1d2684fb9e41a22f49b961c2.jpg",
-      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "published": "2026-12-22T10:57:00Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "Stock Futures Mixed After Four-Day Rally \u2014 NVDA, ORCL, INTC, VKTX In Focus",
       "image": null,
@@ -159,30 +191,6 @@
       "image": null,
       "link": "https://www.fool.com/investing/2026/12/22/will-the-stock-market-crash-in-2027-here-s-what-the-data-suggests-will-happen/?.tsrc=rss",
       "published": "2026-12-22T10:35:01Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Goldman\u2019s economics team got more right than wrong \u2014 except the part that mattered most to your wallet",
-      "image": "news-images/684863e9a20db6d01814d145.jpg",
-      "link": "https://www.marketwatch.com/story/goldmans-economics-team-got-more-right-than-wrong-except-the-part-that-mattered-most-to-your-wallet-026dc1c2?mod=mw_rss_topstories",
-      "published": "2026-12-22T10:18:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "My friend of 35 years is obsessed with other people\u2019s mortgages and house values. Is it time to end the friendship?",
-      "image": "news-images/08ea6ddca85fdf463d8acf07.jpg",
-      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-      "published": "2026-12-22T10:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why Citi says stocks have room to breathe right now, yet are missing a crucial spark",
-      "image": "news-images/834e5896cd475cd5a62f5f1a.jpg",
-      "link": "https://www.marketwatch.com/story/why-citi-says-stocks-have-room-to-breathe-right-now-yet-are-missing-a-crucial-spark-9c095461?mod=mw_rss_topstories",
-      "published": "2026-12-22T10:13:00Z",
       "sentiment": "bearish"
     },
     {
@@ -250,14 +258,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "tech",
-      "headline": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally \u2014 NVDA, ANT, DKNG, AMZN, UBER In Focus",
-      "image": null,
-      "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss",
-      "published": "2026-12-22T00:17:46Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "other",
       "headline": "Here's the best use for SpaceX shares that are now hitting \u2018Trump accounts\u2019",
       "image": null,
@@ -322,16 +322,16 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-22T13:03:00Z",
+  "newest_item_published": "2026-12-22T14:08:55Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-22T13:02:22Z",
+      "newest": "2026-12-22T14:08:55Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2026-12-22T13:03:00Z",
+      "newest": "2026-12-22T14:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -353,12 +353,12 @@
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 18,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-22T12:20:02Z",
+      "newest": "2026-12-22T14:02:16Z",
       "ok": true
     }
   }
