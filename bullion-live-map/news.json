@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-22T19:53:29Z",
+  "generated_at": "2026-12-22T20:12:09Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Nasdaq leading stocks lower in final hour as rebound rally runs out of steam",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a86c150-46c4-4cbe-ad08-96d85607aac7&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-22T20:09:05Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+      "published": "2026-12-22T19:59:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "It\u2019s a buyer\u2019s market for condos in much of the U.S.\u2014even in cities with housing shortages",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
+      "published": "2026-12-22T19:55:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "published": "2026-12-22T19:53:29Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Another setback for Nvidia \u2014 plus, what to make of Meta's latest move in AI",
@@ -31,14 +63,6 @@
       "image": "news-images/9f5d8eed4f78773d6ae5165a.jpg",
       "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
       "published": "2026-12-22T19:13:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-      "published": "2026-12-22T18:49:03Z",
       "sentiment": "neutral"
     },
     {
@@ -79,14 +103,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d80422f0-12a3-4b26-83c8-6f1d787df766&amp;mod=mw_rss_bulletins",
       "published": "2026-12-22T18:32:54Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-      "published": "2026-12-22T18:25:04Z",
       "sentiment": "neutral"
     },
     {
@@ -135,14 +151,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-ai-174653080.html?.tsrc=rss",
       "published": "2026-12-22T17:46:53Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "It\u2019s a buyer\u2019s market for condos in much of the U.S.\u2014even in cities with housing shortages",
-      "image": null,
-      "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-      "published": "2026-12-22T17:30:01Z",
       "sentiment": "neutral"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=27aae2f1-75be-44d8-8324-8203af88d09a&amp;mod=mw_rss_bulletins",
       "published": "2026-12-21T22:11:48Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Anthropic dips back below $2 trillion market-cap mark",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=18c0ff3b-69ba-4213-a6ee-9eb20d9aca17&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-21T21:53:59Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-22T19:45:25Z",
+  "newest_item_published": "2026-12-22T20:09:05Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 29,
       "label": "CNBC",
-      "newest": "2026-12-22T19:45:25Z",
+      "newest": "2026-12-22T19:59:33Z",
       "ok": true
     },
     "marketwatch": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-22T18:32:54Z",
+      "newest": "2026-12-22T20:09:05Z",
       "ok": true
     },
     "yahoo_dji": {
