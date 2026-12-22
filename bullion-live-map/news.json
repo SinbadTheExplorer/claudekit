@@ -1,6 +1,118 @@
 {
-  "generated_at": "2026-12-22T20:12:09Z",
+  "generated_at": "2026-12-22T21:12:07Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Dow ends flat, Nasdaq sharply lower as chip stocks fall on new export controls",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=682a1b02-8d21-4248-944b-eb7e457000c0&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-22T21:06:23Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "published": "2026-12-22T21:06:10Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "published": "2026-12-22T21:02:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Gain Late Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-afternoon-210006614.html?.tsrc=rss",
+      "published": "2026-12-22T21:00:06Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "2026-12-22T21:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "My friend of 35 years is obsessed with other people\u2019s mortgages and homes. Should I end the friendship?",
+      "image": "news-images/08ea6ddca85fdf463d8acf07.jpg",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "published": "2026-12-22T21:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "SpaceX achieves its \u2018holy grail\u2019 \u2014 and Wall Street should pay attention",
+      "image": "news-images/7f1bcf7acfc40866d1f843e5.jpg",
+      "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
+      "published": "2026-12-22T21:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Fall as Chips Export Control Legislation Knocks Out Semiconductors",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-chips-205701012.html?.tsrc=rss",
+      "published": "2026-12-22T20:57:01Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+      "published": "2026-12-22T20:56:26Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+      "published": "2026-12-22T20:53:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+      "image": "news-images/7c178a94d59124ed82bd0766.jpg",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "published": "2026-12-22T20:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Moderna is leading the S&P 500 this year. Here\u2019s what next for its personalized cancer vaccine.",
+      "image": "news-images/ff9af7969df7baa823f9f424.jpg",
+      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "published": "2026-12-22T20:19:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
+      "published": "2026-12-22T20:17:23Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Starbucks is once again betting on its social media buzz to draw consumers in",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html",
+      "published": "2026-12-22T20:15:02Z",
+      "sentiment": "bullish"
+    },
     {
       "category": "other",
       "headline": "Nasdaq leading stocks lower in final hour as rebound rally runs out of steam",
@@ -11,10 +123,10 @@
     },
     {
       "category": "other",
-      "headline": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+      "headline": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-      "published": "2026-12-22T19:59:33Z",
+      "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "published": "2026-12-22T20:08:17Z",
       "sentiment": "neutral"
     },
     {
@@ -23,22 +135,6 @@
       "image": null,
       "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
       "published": "2026-12-22T19:55:42Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-      "published": "2026-12-22T19:53:29Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Another setback for Nvidia \u2014 plus, what to make of Meta's latest move in AI",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
-      "published": "2026-12-22T19:45:25Z",
       "sentiment": "neutral"
     },
     {
@@ -59,7 +155,7 @@
     },
     {
       "category": "federal",
-      "headline": "Social Security could run out of money sooner than expected. Here\u2019s how much your monthly check could get cut.",
+      "headline": "\u2018Jarring\u2019 new forecast shows Social Security\u2019s insolvency arriving even earlier in 2032, with deeper cuts",
       "image": "news-images/9f5d8eed4f78773d6ae5165a.jpg",
       "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
       "published": "2026-12-22T19:13:00Z",
@@ -88,14 +184,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-nvidia-other-184247992.html?.tsrc=rss",
       "published": "2026-12-22T18:42:47Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "published": "2026-12-22T18:40:49Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -154,54 +242,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Buy-now-pay-later may push teens to overspend. Here\u2019s how to prepare them.",
-      "image": "news-images/e9d823e85c3fd6d92b36e1b0.jpg",
-      "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-      "published": "2026-12-22T17:29:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Inside the Nordics\u2019 \u2018total defense\u2019 model, as the rest of the world takes notice",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/nordics-total-defense-cyberattacks-hybrid-warfare.html",
-      "published": "2026-12-22T17:22:19Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "Humana\u2019s stock is surging thanks to Medicare Advantage. Here\u2019s what could test it next year.",
-      "image": "news-images/c9425dd6cb6fc66662d9cbe1.jpg",
-      "link": "https://www.marketwatch.com/story/medicare-advantages-biggest-winner-in-2026-humanas-stock-930c862f?mod=mw_rss_topstories",
-      "published": "2026-12-22T17:12:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Kevin Durant lawyer says Nike \u2018will have to answer\u2019 for terminating NBA star\u2019s lifetime contract",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
-      "published": "2026-12-22T17:03:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Scams are still big business: How to prevent fraud and put a wall around your assets",
-      "image": "news-images/e824b18446526a62cfcf1e1c.jpg",
-      "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
-      "published": "2026-12-22T17:02:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "30-year-old helped grow his father\u2019s Mexican ice pop company into a $2 million-a-year business",
-      "image": null,
-      "link": "https://www.cnbc.com/make-it/2026/12/22/father-and-son-ice-pop-company-brings-in-over-2-million-annually.html",
-      "published": "2026-12-22T16:54:39Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Jensen Huang details Nvidia's plan in case he's 'hit by a bus'",
       "image": null,
@@ -215,22 +255,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/article/citi-is-bullish-on-the-sp-500-for-2027-the-damage-beneath-the-surface-says-be-careful-164403214.html?.tsrc=rss",
       "published": "2026-12-22T16:44:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Cybersecurity is turning into the next big AI trade after an \u2018unprecedented\u2019 wave of attacks",
-      "image": "news-images/8d29295fefbe3fc483297982.jpg",
-      "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
-      "published": "2026-12-22T16:40:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "What happens if Jensen Huang gets \u2018hit by a bus\u2019? Nvidia now has a partial answer on succession.",
-      "image": "news-images/120278bfdd128de08f3d5d69.jpg",
-      "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-      "published": "2026-12-22T16:25:00Z",
       "sentiment": "neutral"
     },
     {
@@ -250,6 +274,14 @@
       "sentiment": "neutral"
     },
     {
+      "category": "tech",
+      "headline": "Stocks Pressured as Chipmakers Retreat on US Export Restrictions",
+      "image": null,
+      "link": "https://www.barchart.com/story/news/9396412/stocks-pressured-as-chipmakers-retreat-on-us-export-restrictions?.tsrc=rss",
+      "published": "2026-12-22T15:07:24Z",
+      "sentiment": "neutral"
+    },
+    {
       "category": "other",
       "headline": "Could 2026 be the year for a Santa Claus Rally?",
       "image": null,
@@ -258,36 +290,12 @@
       "sentiment": "bullish"
     },
     {
-      "category": "tech",
-      "headline": "The Best Blue Chip Stock for First-Time Investors to Buy Before the New Year",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/22/the-best-blue-chip-stock-for-first-time-investors-to-buy-before-the-new-year/?.tsrc=rss",
-      "published": "2026-12-22T14:40:02Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Dow, S&P 500 and Nasdaq see mixed start as rebound rally runs out of steam",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c4d774fc-324f-472b-95cc-0a28bb7efbe9&amp;mod=mw_rss_bulletins",
       "published": "2026-12-22T14:31:27Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Exchange-Traded Funds Down, Equity Futures Mixed Pre-Bell Tuesday as Chip Stocks Slide Amid Export Curbs",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-down-equity-141329887.html?.tsrc=rss",
-      "published": "2026-12-22T14:13:29Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The Dogs of the Dow Buys the Dow\u2019s 10 Highest Yielders Once a Year and Ignores Everything Else. Would That Pay a Retiree Enough on $300,000?",
-      "image": null,
-      "link": "https://247wallst.com/personal-finance/2026/12/22/the-dogs-of-the-dow-buys-the-dows-10-highest-yielders-once-a-year-and-ignores-everything-else-would-that-pay-a-retiree-enough-on-300000/?.tsrc=rss",
-      "published": "2026-12-22T14:05:10Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=acfcca1a-973d-4a6d-ac09-29e1cc0c7d73&amp;mod=mw_rss_bulletins",
       "published": "2026-12-21T23:32:26Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Congress moves to curb foreign access to AI chips. Here's what it means.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=27aae2f1-75be-44d8-8324-8203af88d09a&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-21T22:11:48Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-22T20:09:05Z",
+  "newest_item_published": "2026-12-22T21:06:23Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 11,
       "error": null,
       "fetched": 30,
-      "fresh": 29,
+      "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-22T19:59:33Z",
+      "newest": "2026-12-22T21:06:10Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2026-12-22T19:32:00Z",
+      "newest": "2026-12-22T21:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-22T20:09:05Z",
+      "newest": "2026-12-22T21:06:23Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 19,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-22T18:46:15Z",
+      "newest": "2026-12-22T21:00:06Z",
       "ok": true
     }
   }
