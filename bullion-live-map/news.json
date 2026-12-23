@@ -1,13 +1,109 @@
 {
-  "generated_at": "2026-12-23T20:12:09Z",
+  "generated_at": "2026-12-23T21:12:10Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "10-year Treasury yield rises to 5.02% as inflation remains elevated",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "published": "2026-12-23T21:10:57Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow reclaims 50,000, S&P 500 turns positive for December as stocks end on gains",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c6fb1a24-f5fc-4863-b563-9af3d9b72313&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-23T21:05:23Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "I don\u2019t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+      "image": "news-images/30cea7e576e6950d2f6b46bb.jpg",
+      "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+      "published": "2026-12-23T21:04:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Edge Higher Late Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-210324030.html?.tsrc=rss",
+      "published": "2026-12-23T21:03:24Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Markets Shake Off Higher-Than-Expected Inflation Gauge. Stocks Climb.",
+      "image": null,
+      "link": "https://www.ibtimes.com/us-stocks-rise-despite-inflation-chipmakers-recover-3811277?.tsrc=rss",
+      "published": "2026-12-23T21:03:17Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "published": "2026-12-23T21:02:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+      "image": "news-images/cda7c41c555a922324b70ea3.jpg",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "published": "2026-12-23T21:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "It pays to book your spring-break flight now \u2014 yes, during the holidays \u2014 if you use this travel hack",
+      "image": "news-images/de90263621dae3b822f804fa.jpg",
+      "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+      "published": "2026-12-23T20:54:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "realestate",
       "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
-      "published": "2026-12-23T20:04:52Z",
+      "published": "2026-12-23T20:36:29Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/23/goldman-sachs-once-hot-stock-has-cooled-off-what-could-drive-a-rebound-in-2027.html",
+      "published": "2026-12-23T20:23:56Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "international",
+      "headline": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "published": "2026-12-23T20:22:45Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "Retailers are patenting tech that could use your data to set in-store prices \u2014 and takes it further online",
+      "image": "news-images/c04a7c62b801cd618f1f2b54.jpg",
+      "link": "https://www.marketwatch.com/story/retailers-are-patenting-tech-that-could-use-your-data-to-set-in-store-prices-and-takes-it-further-online-de179efa?mod=mw_rss_topstories",
+      "published": "2026-12-23T20:21:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow, S&P 500 and Nasdaq rising in final hour as stock market's rebound continues",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8b40d82f-160d-4028-a014-8c3c5d8a583c&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-23T20:20:07Z",
+      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -15,14 +111,6 @@
       "image": "news-images/4607739bc06a3e7065798b01.jpg",
       "link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
       "published": "2026-12-23T19:51:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "published": "2026-12-23T19:49:30Z",
       "sentiment": "neutral"
     },
     {
@@ -47,14 +135,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7440fb1-4bcc-404d-8089-f5db465537aa&amp;mod=mw_rss_bulletins",
       "published": "2026-12-23T19:12:21Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
-      "published": "2026-12-23T19:04:58Z",
       "sentiment": "neutral"
     },
     {
@@ -106,14 +186,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-      "published": "2026-12-23T18:46:41Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "realestate",
       "headline": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "image": "news-images/7093e7c3e8430a89f7ecae16.jpg",
@@ -130,27 +202,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Anthropic\u2019s stock jumps 10% as analysts chart a path to more gains in 2027",
-      "image": "news-images/7ba5cb096d8d90c2a388315e.jpg",
-      "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-      "published": "2026-12-23T18:16:00Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "tech",
       "headline": "Software engineers face an AI identity crisis: \u2018No one\u2019s writing code anymore\u2019",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=61fc0e4a-0a12-4be3-bc10-dcd027ffcec7&amp;mod=mw_rss_bulletins",
       "published": "2026-12-23T18:14:35Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
-      "image": "news-images/279963adffc2c0209385ad06.jpg",
-      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-      "published": "2026-12-23T18:08:00Z",
       "sentiment": "neutral"
     },
     {
@@ -162,36 +218,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
-      "published": "2026-12-23T17:48:13Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Stock Market Midday, Dec. 23: Markets Edge Higher, Disney Sets New 52-Week High",
       "image": null,
       "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high/?.tsrc=rss",
       "published": "2026-12-23T17:47:19Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "How AI helped us plan our 55th anniversary trip to Italy",
-      "image": "news-images/300e2eeb4109a161ae7d319e.jpg",
-      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-      "published": "2026-12-23T17:44:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-      "image": "news-images/efb67f29346753abec1cb925.jpg",
-      "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
-      "published": "2026-12-23T17:36:00Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -282,47 +314,15 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Applied Digital\u2019s $41 Billion in Lease Commitments Isn\u2019t Enough for Jim Cramer",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-41-billion-lease-151420923.html?.tsrc=rss",
-      "published": "2026-12-23T15:14:20Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Jim Cramer Would Sell Fidelity National Information Services on One Condition",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sell-fidelity-national-151402559.html?.tsrc=rss",
-      "published": "2026-12-23T15:14:02Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Nasdaq, S&P 500 open lower, Dow climbs after latest inflation report",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2fec8155-fa4b-453b-8bea-c5b477349994&amp;mod=mw_rss_bulletins",
       "published": "2026-12-23T14:31:33Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Cheaper gas eased inflation in November, but price pressures linger",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c77e865-bc03-4a98-b680-edbf8b985b14&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-23T13:41:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Economic calendar: GDP, inflation data, new-home sales",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9c1b4842-5b6f-4c50-8d4d-86d5eafd71d4&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-23T12:15:33Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-23T20:04:52Z",
+  "newest_item_published": "2026-12-23T21:10:57Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-23T20:04:52Z",
+      "newest": "2026-12-23T21:10:57Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-23T19:51:00Z",
+      "newest": "2026-12-23T21:04:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-23T19:45:52Z",
+      "newest": "2026-12-23T21:05:23Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 17,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-23T19:03:19Z",
+      "newest": "2026-12-23T21:03:24Z",
       "ok": true
     }
   }
