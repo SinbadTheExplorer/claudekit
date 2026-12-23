@@ -1,12 +1,92 @@
 {
-  "generated_at": "2026-12-23T16:12:10Z",
+  "generated_at": "2026-12-23T17:12:07Z",
   "headlines": [
     {
       "category": "federal",
-      "headline": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+      "headline": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-      "published": "2026-12-23T16:05:09Z",
+      "published": "2026-12-23T17:10:51Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "published": "2026-12-23T17:10:38Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "international",
+      "headline": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+      "image": "news-images/f3b9409ca3669f3037fefeda.jpg",
+      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+      "published": "2026-12-23T16:59:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "AI is hungry for energy and debt \u2014 and individual investors could help feed it in 2027",
+      "image": "news-images/712e468be51e4569772952c8.jpg",
+      "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
+      "published": "2026-12-23T16:55:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+      "image": "news-images/adc53f660a95372bf4a702a9.jpg",
+      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+      "published": "2026-12-23T16:43:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "published": "2026-12-23T16:40:33Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
+      "image": "news-images/7d8adb94ed39cbc3434e9bf2.jpg",
+      "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
+      "published": "2026-12-23T16:35:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+      "published": "2026-12-23T16:30:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year",
+      "image": "news-images/cdf9d89bae68e2198425e65a.jpg",
+      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
+      "published": "2026-12-23T16:23:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
+      "published": "2026-12-23T16:22:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "We may be stuck with 7%-plus mortgage rates in 2027. And AI deserves some blame.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=50179fd4-2da6-4a13-b14a-1cdbbe5662a3&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-23T16:17:47Z",
       "sentiment": "neutral"
     },
     {
@@ -24,22 +104,6 @@
       "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
       "published": "2026-12-23T16:00:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
-      "published": "2026-12-23T15:52:08Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
-      "published": "2026-12-23T15:46:24Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -154,14 +218,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "healthcare",
-      "headline": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
-      "image": "news-images/ff9af7969df7baa823f9f424.jpg",
-      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-      "published": "2026-12-23T14:37:00Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "other",
       "headline": "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
       "image": null,
@@ -179,22 +235,6 @@
     },
     {
       "category": "federal",
-      "headline": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-      "image": "news-images/3fe6f31b6bc0de8f2300f49f.jpg",
-      "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-      "published": "2026-12-23T14:25:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
-      "image": "news-images/7c178a94d59124ed82bd0766.jpg",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "published": "2026-12-23T14:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
       "headline": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653432.html?.tsrc=rss",
@@ -207,22 +247,6 @@
       "image": null,
       "link": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
       "published": "2026-12-23T14:05:59Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Xerox and Kodak shares are suddenly hot as cyberattacks fuel interest in paper and microfilm",
-      "image": "news-images/d36083863d77f8e43b56e6de.jpg",
-      "link": "https://www.marketwatch.com/story/xerox-and-kodak-shares-are-suddenly-hot-as-cyberattacks-fuel-interest-in-paper-and-microfilm-835322d7?mod=mw_rss_topstories",
-      "published": "2026-12-23T14:04:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Here\u2019s something to talk about around the table this holiday: Your will and final wishes",
-      "image": "news-images/28ab29f789f35470b807be4f.jpg",
-      "link": "https://www.marketwatch.com/story/heres-something-to-talk-about-around-the-table-this-holiday-your-will-and-final-wishes-174e2253?mod=mw_rss_topstories",
-      "published": "2026-12-23T14:00:00Z",
       "sentiment": "neutral"
     },
     {
@@ -247,22 +271,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c77e865-bc03-4a98-b680-edbf8b985b14&amp;mod=mw_rss_bulletins",
       "published": "2026-12-23T13:41:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-      "published": "2026-12-23T13:27:10Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "States launch home energy rebates after hiatus \u2014 some consumers can get $14,000 or more",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
-      "published": "2026-12-23T13:15:02Z",
       "sentiment": "neutral"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a86c150-46c4-4cbe-ad08-96d85607aac7&amp;mod=mw_rss_bulletins",
       "published": "2026-12-22T20:09:05Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Cybersecurity is the next big AI trade after an \u2018unprecedented\u2019 wave of attacks",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d80422f0-12a3-4b26-83c8-6f1d787df766&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-22T18:32:54Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-23T16:05:09Z",
+  "newest_item_published": "2026-12-23T17:10:51Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-23T16:05:09Z",
+      "newest": "2026-12-23T17:10:51Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-23T16:00:00Z",
+      "newest": "2026-12-23T16:59:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-23T15:20:46Z",
+      "newest": "2026-12-23T16:17:47Z",
       "ok": true
     },
     "yahoo_dji": {
