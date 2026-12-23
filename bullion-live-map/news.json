@@ -1,12 +1,52 @@
 {
-  "generated_at": "2026-12-23T14:12:07Z",
+  "generated_at": "2026-12-23T15:12:11Z",
   "headlines": [
     {
-      "category": "federal",
-      "headline": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+      "category": "other",
+      "headline": "Republicans are losing faith in the economy under Trump, surveys show",
       "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-      "published": "2026-12-23T14:10:57Z",
+      "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
+      "published": "2026-12-23T15:03:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html",
+      "published": "2026-12-23T14:53:32Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "healthcare",
+      "headline": "This healthcare stock crushed Micron and every other S&P 500 stock this year with a 700% gain",
+      "image": "news-images/ff9af7969df7baa823f9f424.jpg",
+      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
+      "published": "2026-12-23T14:37:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
+      "published": "2026-12-23T14:34:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Nasdaq, S&P 500 open lower, Dow climbs after latest inflation report",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2fec8155-fa4b-453b-8bea-c5b477349994&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-23T14:31:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
+      "image": "news-images/3fe6f31b6bc0de8f2300f49f.jpg",
+      "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
+      "published": "2026-12-23T14:25:00Z",
       "sentiment": "neutral"
     },
     {
@@ -14,7 +54,23 @@
       "headline": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-      "published": "2026-12-23T14:07:33Z",
+      "published": "2026-12-23T14:23:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "published": "2026-12-23T14:20:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+      "image": "news-images/7c178a94d59124ed82bd0766.jpg",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "published": "2026-12-23T14:15:00Z",
       "sentiment": "neutral"
     },
     {
@@ -23,6 +79,14 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653432.html?.tsrc=rss",
       "published": "2026-12-23T14:06:53Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Our top 10 things to watch in the stock market Wednesday",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "published": "2026-12-23T14:05:59Z",
       "sentiment": "neutral"
     },
     {
@@ -63,22 +127,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5c77e865-bc03-4a98-b680-edbf8b985b14&amp;mod=mw_rss_bulletins",
       "published": "2026-12-23T13:41:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Cheaper gas took the edge off inflation in November, but price pressures still bedevil the economy",
-      "image": "news-images/3fe6f31b6bc0de8f2300f49f.jpg",
-      "link": "https://www.marketwatch.com/story/cheaper-gas-took-the-edge-off-inflation-in-november-but-price-pressures-still-bedevil-the-economy-96e96df3?mod=mw_rss_topstories",
-      "published": "2026-12-23T13:36:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Republicans are losing faith in the economy under Trump, surveys show",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-      "published": "2026-12-23T13:33:26Z",
       "sentiment": "neutral"
     },
     {
@@ -154,28 +202,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "healthcare",
-      "headline": "Moderna is leading the S&P 500 this year. Here\u2019s what next for its personalized cancer vaccine.",
-      "image": "news-images/ff9af7969df7baa823f9f424.jpg",
-      "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
-      "published": "2026-12-23T12:31:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Elon Musk\u2019s SpaceX is reportedly buying $250 billion of Nvidia chips. Wall Street isn\u2019t celebrating yet.",
-      "image": "news-images/3caa1c436ce1492ff2710016.jpg",
-      "link": "https://www.marketwatch.com/story/elon-musks-spacex-is-reportedly-buying-250-billion-of-nvidia-chips-wall-street-isnt-celebrating-yet-72a75639?mod=mw_rss_topstories",
-      "published": "2026-12-23T12:20:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "MARKETS LIVE: FTSE 100 gains nearly 93 points as US futures rise and oil prices retreat",
+      "category": "federal",
+      "headline": "MARKETS LIVE: Wall Street shrugs off stubborn inflation to open higher",
       "image": null,
       "link": "https://www.proactiveinvestors.com/companies/news/1104015/markets-live-ftse-100-gains-nearly-93-points-as-us-futures-rise-and-oil-prices-retreat-1104015.html?.tsrc=rss",
       "published": "2026-12-23T12:16:00Z",
-      "sentiment": "bullish"
+      "sentiment": "neutral"
     },
     {
       "category": "federal",
@@ -191,14 +223,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/23/openai-anthropic-meta-expand-ai-voice-tools.html",
       "published": "2026-12-23T12:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-      "published": "2026-12-23T11:40:56Z",
       "sentiment": "neutral"
     },
     {
@@ -226,36 +250,20 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "Ukrainian debt \u2018unsustainable,\u2019 IMF warns, ahead of holiday ceasefire with Russia",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-      "published": "2026-12-23T09:44:20Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq waver as PCE inflation data comes in hotter-than-expected",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq rise as PCE inflation data comes in hotter-than-expected",
       "image": null,
       "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html?.tsrc=rss",
       "published": "2026-12-23T09:06:42Z",
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Nvidia\u2019s $70 billion investment spree in 2026 deepens AI companies\u2019 reliance on chipmaker",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/nvidia-investment-spree-2026.html",
-      "published": "2026-12-23T08:46:15Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "World shares are mixed after chip stocks sank on Wall Street, while Brent crude falls 3%",
+      "category": "financials",
+      "headline": "Wall Street drifts in quiet, mixed trading in its last full day of the week",
       "image": null,
       "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-chip-stocks-053049813.html?.tsrc=rss",
       "published": "2026-12-23T05:30:49Z",
-      "sentiment": "bearish"
+      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -312,18 +320,10 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b0657ae-ad59-45a8-afd7-7025d6f3bda0&amp;mod=mw_rss_bulletins",
       "published": "2026-12-22T17:54:30Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Jensen Huang details Nvidia's plan in case he's 'hit by a bus'",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd5f701d-254e-4757-94f1-69d0d2c14322&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-22T16:47:24Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-23T14:10:57Z",
-  "source_item_count": 68,
+  "newest_item_published": "2026-12-23T15:03:18Z",
+  "source_item_count": 67,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-23T14:10:57Z",
+      "newest": "2026-12-23T15:03:18Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-23T14:04:00Z",
+      "newest": "2026-12-23T14:37:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,14 +349,14 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-23T13:41:01Z",
+      "newest": "2026-12-23T14:31:33Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 10,
       "error": null,
-      "fetched": 18,
-      "fresh": 18,
+      "fetched": 17,
+      "fresh": 16,
       "label": "Yahoo Finance",
       "newest": "2026-12-23T14:06:53Z",
       "ok": true
