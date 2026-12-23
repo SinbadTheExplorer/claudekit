@@ -1,6 +1,238 @@
 {
-  "generated_at": "2026-12-22T21:12:07Z",
+  "generated_at": "2026-12-23T00:24:31Z",
   "headlines": [
+    {
+      "category": "realestate",
+      "headline": "My friend of 35 years is obsessed with other people\u2019s mortgages and homes. Should I end the friendship?",
+      "image": "news-images/08ea6ddca85fdf463d8acf07.jpg",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "published": "2026-12-23T00:16:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+      "image": "news-images/cda7c41c555a922324b70ea3.jpg",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "published": "2026-12-23T00:10:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+      "image": "news-images/7c178a94d59124ed82bd0766.jpg",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "published": "2026-12-23T00:01:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/jim-cramer-these-5-stocks-could-be-the-best-christmas-gifts-for-kids.html",
+      "published": "2026-12-22T23:56:51Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Cramer's lightning round: Buy IBM",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/cramers-lightning-round-buy-ibm.html",
+      "published": "2026-12-22T23:55:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+      "published": "2026-12-22T23:45:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+      "published": "2026-12-22T23:24:32Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today, Dec. 22: AI Stocks Tumble as Congress Passes Sweeping China Chip Restrictions",
+      "image": null,
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-ai-stocks-tumble-as-congress-passes-sweeping-china-chip-restrictions/?.tsrc=rss",
+      "published": "2026-12-22T23:14:02Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Jim Cramer identifies 5 stock market \u2018no-fly zones\u2019 for investors to avoid",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+      "published": "2026-12-22T23:12:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "You could have over $400 in unused perks hiding in your subscriptions",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3723e03-427c-44f1-a4fb-dda380caa3ce&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-22T23:02:13Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
+      "image": "news-images/a96470cd42a15af7aae6bfef.jpg",
+      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+      "published": "2026-12-22T22:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+      "published": "2026-12-22T22:38:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Fall as Semiconductor Manufacturers Slide After House Passes Chips Export Control Legislation",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-semiconductor-223624112.html?.tsrc=rss",
+      "published": "2026-12-22T22:36:24Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Paccar (PCAR) Increases Despite Market Slip: Here's What You Need to Know",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/paccar-pcar-increases-despite-market-221505002.html?.tsrc=rss",
+      "published": "2026-12-22T22:15:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Teradyne (TER) Dips More Than Broader Market: What You Should Know",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/teradyne-ter-dips-more-broader-221505143.html?.tsrc=rss",
+      "published": "2026-12-22T22:15:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Shell (SHEL) Advances While Market Declines: Some Information for Investors",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/shell-shel-advances-while-market-221505998.html?.tsrc=rss",
+      "published": "2026-12-22T22:15:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Snap (SNAP) Increases Despite Market Slip: Here's What You Need to Know",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/snap-snap-increases-despite-market-221505619.html?.tsrc=rss",
+      "published": "2026-12-22T22:15:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why the Market Dipped But MPLX LP (MPLX) Gained Today",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-market-dipped-mplx-lp-221505825.html?.tsrc=rss",
+      "published": "2026-12-22T22:15:05Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "consumer",
+      "headline": "United Airlines (UAL) Suffers a Larger Drop Than the General Market: Key Insights",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/united-airlines-ual-suffers-larger-221505222.html?.tsrc=rss",
+      "published": "2026-12-22T22:15:05Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Kyndryl Holdings, Inc. (KD) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/kyndryl-holdings-inc-kd-sees-221504976.html?.tsrc=rss",
+      "published": "2026-12-22T22:15:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Hasbro (HAS) Advances While Market Declines: Some Information for Investors",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/hasbro-advances-while-market-declines-221504610.html?.tsrc=rss",
+      "published": "2026-12-22T22:15:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Jumia Technologies (JMIA) Gains As Market Dips: What You Should Know",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/jumia-technologies-jmia-gains-market-221504397.html?.tsrc=rss",
+      "published": "2026-12-22T22:15:04Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "realestate",
+      "headline": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "image": "news-images/11332f809dead306a652b458.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "published": "2026-12-22T21:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "\u2018Jarring\u2019 new forecast shows Social Security\u2019s insolvency arriving even earlier",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=39ca3c03-73e6-4e63-bee5-05de5e68b296&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-22T21:37:15Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Is it fair to ask a family member for a loan right before Christmas?",
+      "image": "news-images/a87fbc8f000618b008b1b34e.jpg",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "published": "2026-12-22T21:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
+      "published": "2026-12-22T21:22:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
+      "published": "2026-12-22T21:20:44Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
+      "published": "2026-12-22T21:19:22Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "What happens if Jensen Huang gets \u2018hit by a bus\u2019? Nvidia now has a partial answer on succession.",
+      "image": "news-images/120278bfdd128de08f3d5d69.jpg",
+      "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+      "published": "2026-12-22T21:18:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Dow ends flat, Nasdaq sharply lower as chip stocks fall on new export controls",
@@ -8,14 +240,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=682a1b02-8d21-4248-944b-eb7e457000c0&amp;mod=mw_rss_bulletins",
       "published": "2026-12-22T21:06:23Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-      "published": "2026-12-22T21:06:10Z",
-      "sentiment": "neutral"
     },
     {
       "category": "federal",
@@ -26,26 +250,10 @@
       "sentiment": "neutral"
     },
     {
-      "category": "energy",
-      "headline": "Sector Update: Energy Stocks Gain Late Afternoon",
-      "image": null,
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-afternoon-210006614.html?.tsrc=rss",
-      "published": "2026-12-22T21:00:06Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "tech",
       "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
       "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
       "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "2026-12-22T21:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "My friend of 35 years is obsessed with other people\u2019s mortgages and homes. Should I end the friendship?",
-      "image": "news-images/08ea6ddca85fdf463d8acf07.jpg",
-      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
       "published": "2026-12-22T21:00:00Z",
       "sentiment": "neutral"
     },
@@ -58,60 +266,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Update: US Equity Indexes Fall as Chips Export Control Legislation Knocks Out Semiconductors",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-chips-205701012.html?.tsrc=rss",
-      "published": "2026-12-22T20:57:01Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
-      "published": "2026-12-22T20:56:26Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-      "published": "2026-12-22T20:53:09Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
-      "image": "news-images/7c178a94d59124ed82bd0766.jpg",
-      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-      "published": "2026-12-22T20:45:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "healthcare",
       "headline": "Moderna is leading the S&P 500 this year. Here\u2019s what next for its personalized cancer vaccine.",
       "image": "news-images/ff9af7969df7baa823f9f424.jpg",
       "link": "https://www.marketwatch.com/story/moderna-is-this-years-top-stock-heres-what-next-for-its-personalized-cancer-vaccine-08fabd3c?mod=mw_rss_topstories",
       "published": "2026-12-22T20:19:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/the-sp-500s-biggest-winner-this-year-isnt-an-ai-name-how-to-trade-it-from-here.html",
-      "published": "2026-12-22T20:17:23Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Starbucks is once again betting on its social media buzz to draw consumers in",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/22/starbucks-viral-drinks-app-turnaround.html",
-      "published": "2026-12-22T20:15:02Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -122,107 +282,11 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "SpaceX recovers Starship\u2019s booster and spacecraft for the first time in test flight",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-      "published": "2026-12-22T20:08:17Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "It\u2019s a buyer\u2019s market for condos in much of the U.S.\u2014even in cities with housing shortages",
-      "image": null,
-      "link": "https://www.cnbc.com/make-it/2026/12/22/why-the-us-condo-market-favors-buyers.html",
-      "published": "2026-12-22T19:55:42Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
-      "image": "news-images/d778b2e058ff123794afed8d.jpg",
-      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "published": "2026-12-22T19:32:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
-      "published": "2026-12-22T19:14:27Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "\u2018Jarring\u2019 new forecast shows Social Security\u2019s insolvency arriving even earlier in 2032, with deeper cuts",
-      "image": "news-images/9f5d8eed4f78773d6ae5165a.jpg",
-      "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
-      "published": "2026-12-22T19:13:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Sector Update: Energy Stocks Rise Tuesday Afternoon",
-      "image": null,
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-tuesday-184615472.html?.tsrc=rss",
-      "published": "2026-12-22T18:46:15Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
-      "published": "2026-12-22T18:44:50Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Update: Equities Fall Intraday as Nvidia, Other Chip Makers Drive Tech Sell-Off",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-nvidia-other-184247992.html?.tsrc=rss",
-      "published": "2026-12-22T18:42:47Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "tech",
       "headline": "Cybersecurity is the next big AI trade after an \u2018unprecedented\u2019 wave of attacks",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d80422f0-12a3-4b26-83c8-6f1d787df766&amp;mod=mw_rss_bulletins",
       "published": "2026-12-22T18:32:54Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
-      "image": null,
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/?.tsrc=rss",
-      "published": "2026-12-22T18:24:03Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/irs-treasury-cuts-tax-credits-immigrants.html",
-      "published": "2026-12-22T18:18:48Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Nvidia and other chip stocks slide after the Match Act passes. China\u2019s next move is the big question.",
-      "image": "news-images/a96470cd42a15af7aae6bfef.jpg",
-      "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
-      "published": "2026-12-22T18:10:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "What \u2018Trump accounts\u2019 can teach children about investing",
-      "image": "news-images/72d9b8148d20d293c219d9e8.jpg",
-      "link": "https://www.marketwatch.com/story/what-trump-accounts-can-teach-children-about-investing-095cbbce?mod=mw_rss_topstories",
-      "published": "2026-12-22T18:05:00Z",
       "sentiment": "neutral"
     },
     {
@@ -235,26 +299,10 @@
     },
     {
       "category": "tech",
-      "headline": "Update: US Equity Indexes Fall as AI Export Bill Derails Stock Rally",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-ai-174653080.html?.tsrc=rss",
-      "published": "2026-12-22T17:46:53Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "Jensen Huang details Nvidia's plan in case he's 'hit by a bus'",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=fd5f701d-254e-4757-94f1-69d0d2c14322&amp;mod=mw_rss_bulletins",
       "published": "2026-12-22T16:47:24Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Citi is bullish on the S&P 500 for 2027. The damage beneath the surface says be careful.",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/article/citi-is-bullish-on-the-sp-500-for-2027-the-damage-beneath-the-surface-says-be-careful-164403214.html?.tsrc=rss",
-      "published": "2026-12-22T16:44:03Z",
       "sentiment": "neutral"
     },
     {
@@ -266,99 +314,51 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
-      "image": null,
-      "link": "https://app.moby.co/home/news/news-chip-stocks-sink-as-congress-mails-trump-a-331-0-export-bill?utm_source=yahoo_finance&amp;utm_medium=rss&amp;.tsrc=rss",
-      "published": "2026-12-22T15:17:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stocks Pressured as Chipmakers Retreat on US Export Restrictions",
-      "image": null,
-      "link": "https://www.barchart.com/story/news/9396412/stocks-pressured-as-chipmakers-retreat-on-us-export-restrictions?.tsrc=rss",
-      "published": "2026-12-22T15:07:24Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Could 2026 be the year for a Santa Claus Rally?",
-      "image": null,
-      "link": "https://finance.yahoo.com/video/could-2026-be-the-year-for-a-santa-claus-rally-144506824.html?.tsrc=rss",
-      "published": "2026-12-22T14:45:06Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "other",
       "headline": "Dow, S&P 500 and Nasdaq see mixed start as rebound rally runs out of steam",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c4d774fc-324f-472b-95cc-0a28bb7efbe9&amp;mod=mw_rss_bulletins",
       "published": "2026-12-22T14:31:27Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Economic calendar: Consumer-confidence data comes out at 10 a.m.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=658e27ac-a30a-4fbb-8922-5f09572ae4fc&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-22T12:31:37Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "These 13 bargain stocks may be prime plays on the AI buildout",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5b8585eb-04d2-4835-8670-e1a3161d281e&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-22T00:23:20Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Here's the best use for SpaceX shares that are now hitting \u2018Trump accounts\u2019",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=acfcca1a-973d-4a6d-ac09-29e1cc0c7d73&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-21T23:32:26Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-22T21:06:23Z",
+  "newest_item_published": "2026-12-23T00:16:00Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-22T21:06:10Z",
+      "newest": "2026-12-22T23:56:51Z",
       "ok": true
     },
     "marketwatch": {
-      "contributed": 9,
-      "error": null,
-      "fetched": 10,
-      "fresh": 9,
-      "label": "MarketWatch",
-      "newest": "2026-12-22T21:00:00Z",
-      "ok": true
-    },
-    "mw_bulletins": {
       "contributed": 10,
       "error": null,
       "fetched": 10,
       "fresh": 10,
+      "label": "MarketWatch",
+      "newest": "2026-12-23T00:16:00Z",
+      "ok": true
+    },
+    "mw_bulletins": {
+      "contributed": 9,
+      "error": null,
+      "fetched": 10,
+      "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-22T21:06:23Z",
+      "newest": "2026-12-22T23:02:13Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 10,
+      "contributed": 11,
       "error": null,
       "fetched": 19,
-      "fresh": 18,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-22T21:00:06Z",
+      "newest": "2026-12-22T23:14:02Z",
       "ok": true
     }
   }
