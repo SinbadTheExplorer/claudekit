@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-23T17:12:07Z",
+  "generated_at": "2026-12-23T18:12:11Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
+      "image": "news-images/279963adffc2c0209385ad06.jpg",
+      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+      "published": "2026-12-23T18:08:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "published": "2026-12-23T18:02:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+      "published": "2026-12-23T17:54:37Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
+      "published": "2026-12-23T17:48:13Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "We're scooping up more of this unloved consumer staples stock",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
+      "published": "2026-12-23T17:47:23Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Midday, Dec. 23: Markets Edge Higher, Disney Sets New 52-Week High",
+      "image": null,
+      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-midday-dec-23-markets-edge-higher-disney-sets-new-52-week-high/?.tsrc=rss",
+      "published": "2026-12-23T17:47:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "How AI helped us plan our 55th anniversary trip to Italy",
+      "image": "news-images/300e2eeb4109a161ae7d319e.jpg",
+      "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+      "published": "2026-12-23T17:44:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+      "image": "news-images/efb67f29346753abec1cb925.jpg",
+      "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+      "published": "2026-12-23T17:36:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Old-school stocks Kodak and Xerox are back in fashion. Here\u2019s why.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e1ce532-eac1-426a-a1b3-c943ef49f2b9&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-23T17:22:39Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "\u2018Jarring\u2019 new forecast shows Social Security\u2019s insolvency arriving even earlier in 2032, with deeper cuts",
+      "image": "news-images/9f5d8eed4f78773d6ae5165a.jpg",
+      "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
+      "published": "2026-12-23T17:17:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Software engineers are having an identity crisis: \u2018No one here is writing code anymore\u2019",
+      "image": "news-images/86953b33003daa3242b7f71f.jpg",
+      "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+      "published": "2026-12-23T17:12:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "federal",
       "headline": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
@@ -16,6 +104,14 @@
       "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
       "published": "2026-12-23T17:10:38Z",
       "sentiment": "bullish"
+    },
+    {
+      "category": "international",
+      "headline": "Rare-earth stocks surge as China weighs mineral-export ban",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=76ca830a-a479-4f97-a823-a83dea94e141&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-23T17:10:12Z",
+      "sentiment": "bearish"
     },
     {
       "category": "international",
@@ -98,38 +194,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Home buyers may be stuck with 7% mortgage rates next year. Blame the AI borrowing spree.",
-      "image": "news-images/83000d6cce5fe91cb22488e2.jpg",
-      "link": "https://www.marketwatch.com/story/home-buyers-may-be-stuck-with-7-mortgage-rates-next-year-blame-the-ai-borrowing-spree-affb14c2?mod=mw_rss_topstories",
-      "published": "2026-12-23T16:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "You could have over $400 in unused perks hiding in your subscriptions",
-      "image": "news-images/573dda9aa5fef8f6ffbb919e.jpg",
-      "link": "https://www.marketwatch.com/story/you-could-have-over-400-in-unused-perks-hiding-in-your-subscriptions-0ad86fa0?mod=mw_rss_topstories",
-      "published": "2026-12-23T15:46:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "SpaceX shares are landing in \u2018Trump accounts.\u2019 This is the best way to use that investment.",
-      "image": "news-images/0187ef654fa84dd536548569.jpg",
-      "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-      "published": "2026-12-23T15:40:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
-      "image": "news-images/d778b2e058ff123794afed8d.jpg",
-      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "published": "2026-12-23T15:39:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "The Fed's Preferred Inflation Gauge Was Higher Than Expected. Odds of a Rate Hike Climbed.",
       "image": null,
@@ -143,22 +207,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=532b1b81-7f06-4e42-8db2-31b5ef1b6945&amp;mod=mw_rss_bulletins",
       "published": "2026-12-23T15:20:46Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
-      "image": "news-images/23afee3d6f9fb2413eb243cc.jpg",
-      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "published": "2026-12-23T15:18:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-      "published": "2026-12-23T15:16:06Z",
       "sentiment": "neutral"
     },
     {
@@ -210,22 +258,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Republicans are losing faith in the economy under Trump, surveys show",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/republicans-economy-confidence-trump.html",
-      "published": "2026-12-23T15:03:18Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "OpenAI\u2019s poetry-writing agents just proved that bots aren\u2019t superior to us in this small way",
-      "image": null,
-      "link": "https://www.cnbc.com/make-it/2026/12/23/openai-ai-agents-virtual-wedding-procrastination.html",
-      "published": "2026-12-23T14:34:02Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Nasdaq, S&P 500 open lower, Dow climbs after latest inflation report",
       "image": null,
@@ -242,27 +274,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Our top 10 things to watch in the stock market Wednesday",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "published": "2026-12-23T14:05:59Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "The Fed's Preferred Inflation Gauge Climbed More Than Expected Last Month, Cementing Rate Hike Forecasts",
       "image": null,
       "link": "https://www.ibtimes.com/inflation-consumer-confidence-fed-rate-hike-2027-3811245?.tsrc=rss",
       "published": "2026-12-23T13:54:25Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html",
-      "published": "2026-12-23T13:51:38Z",
       "sentiment": "neutral"
     },
     {
@@ -275,18 +291,18 @@
     },
     {
       "category": "federal",
-      "headline": "Stock Futures Rise Ahead of Key Inflation Data",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-key-125634952.html?.tsrc=rss",
-      "published": "2026-12-23T12:56:34Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
       "headline": "Economic calendar: GDP, inflation data, new-home sales",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9c1b4842-5b6f-4c50-8d4d-86d5eafd71d4&amp;mod=mw_rss_bulletins",
       "published": "2026-12-23T12:15:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "You could have over $400 in unused perks hiding in your subscriptions",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3723e03-427c-44f1-a4fb-dda380caa3ce&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-22T23:02:13Z",
       "sentiment": "neutral"
     },
     {
@@ -304,34 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=39ca3c03-73e6-4e63-bee5-05de5e68b296&amp;mod=mw_rss_bulletins",
       "published": "2026-12-22T21:37:15Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Dow ends flat, Nasdaq sharply lower as chip stocks fall on new export controls",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=682a1b02-8d21-4248-944b-eb7e457000c0&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-22T21:06:23Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Nasdaq leading stocks lower in final hour as rebound rally runs out of steam",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a86c150-46c4-4cbe-ad08-96d85607aac7&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-22T20:09:05Z",
-      "sentiment": "bullish"
     }
   ],
-  "newest_item_published": "2026-12-23T17:10:51Z",
+  "newest_item_published": "2026-12-23T18:08:00Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-23T17:10:51Z",
+      "newest": "2026-12-23T18:02:21Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,16 +340,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-23T16:59:00Z",
+      "newest": "2026-12-23T18:08:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 9,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-23T16:17:47Z",
+      "newest": "2026-12-23T17:22:39Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 17,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-23T15:38:52Z",
+      "newest": "2026-12-23T17:47:19Z",
       "ok": true
     }
   }
