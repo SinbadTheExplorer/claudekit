@@ -1,12 +1,92 @@
 {
-  "generated_at": "2026-12-23T18:12:11Z",
+  "generated_at": "2026-12-23T19:12:08Z",
   "headlines": [
     {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Edge Higher in Afternoon Trading",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-190319015.html?.tsrc=rss",
+      "published": "2026-12-23T19:03:19Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "My friend of 35 years is obsessed with other people\u2019s mortgages and homes. Should I end the friendship?",
+      "image": "news-images/08ea6ddca85fdf463d8acf07.jpg",
+      "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+      "published": "2026-12-23T19:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+      "image": "news-images/7c178a94d59124ed82bd0766.jpg",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "published": "2026-12-23T19:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Correction: Update: US Equity Indexes Rise Despite AI Trade Volatility as November Inflation Cools",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/correction-us-equity-indexes-rise-185826035.html?.tsrc=rss",
+      "published": "2026-12-23T18:58:26Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Altimeter\u2019s Gerstner got back into buying Nvidia and CoreWeave after stocks got \u2018too cheap to ignore\u2019",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+      "published": "2026-12-23T18:50:01Z",
+      "sentiment": "neutral"
+    },
+    {
       "category": "other",
-      "headline": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
-      "image": "news-images/279963adffc2c0209385ad06.jpg",
-      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-      "published": "2026-12-23T18:08:00Z",
+      "headline": "Scams are still big business: How to prevent fraud and put a wall around your assets",
+      "image": "news-images/e824b18446526a62cfcf1e1c.jpg",
+      "link": "https://www.marketwatch.com/story/scams-are-still-big-business-how-to-prevent-fraud-and-put-a-wall-around-your-assets-c70cafbb?mod=mw_rss_topstories",
+      "published": "2026-12-23T18:47:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "published": "2026-12-23T18:46:41Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+      "image": "news-images/7093e7c3e8430a89f7ecae16.jpg",
+      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+      "published": "2026-12-23T18:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-182923363.html?.tsrc=rss",
+      "published": "2026-12-23T18:29:23Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Anthropic\u2019s stock jumps 10% as analysts chart a path to more gains in 2027",
+      "image": "news-images/7ba5cb096d8d90c2a388315e.jpg",
+      "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+      "published": "2026-12-23T18:16:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Software engineers face an AI identity crisis: \u2018No one\u2019s writing code anymore\u2019",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=61fc0e4a-0a12-4be3-bc10-dcd027ffcec7&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-23T18:14:35Z",
       "sentiment": "neutral"
     },
     {
@@ -14,7 +94,15 @@
       "headline": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "published": "2026-12-23T18:02:21Z",
+      "published": "2026-12-23T18:14:15Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
+      "image": "news-images/279963adffc2c0209385ad06.jpg",
+      "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+      "published": "2026-12-23T18:08:00Z",
       "sentiment": "neutral"
     },
     {
@@ -90,14 +178,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-      "published": "2026-12-23T17:10:51Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
       "image": null,
@@ -114,30 +194,6 @@
       "sentiment": "bearish"
     },
     {
-      "category": "international",
-      "headline": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
-      "image": "news-images/f3b9409ca3669f3037fefeda.jpg",
-      "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-      "published": "2026-12-23T16:59:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "AI is hungry for energy and debt \u2014 and individual investors could help feed it in 2027",
-      "image": "news-images/712e468be51e4569772952c8.jpg",
-      "link": "https://www.marketwatch.com/story/ai-is-hungry-for-energy-and-debt-and-individual-investors-could-help-feed-it-in-2027-fb6291e3?mod=mw_rss_topstories",
-      "published": "2026-12-23T16:55:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
-      "image": "news-images/adc53f660a95372bf4a702a9.jpg",
-      "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
-      "published": "2026-12-23T16:43:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "crypto",
       "headline": "UAE \u2018Spy Sheikh\u2019 gives up 49% Trump crypto stake weeks before Democrats gain power",
       "image": null,
@@ -146,27 +202,11 @@
       "sentiment": "bullish"
     },
     {
-      "category": "tech",
-      "headline": "The AI investment boom drove the economy in 2026. Is it running out of steam?",
-      "image": "news-images/7d8adb94ed39cbc3434e9bf2.jpg",
-      "link": "https://www.marketwatch.com/story/the-ai-investment-boom-drove-the-economy-in-2026-is-it-running-out-of-steam-c8f7725c?mod=mw_rss_topstories",
-      "published": "2026-12-23T16:35:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "financials",
       "headline": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
       "image": null,
       "link": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
       "published": "2026-12-23T16:30:04Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year",
-      "image": "news-images/cdf9d89bae68e2198425e65a.jpg",
-      "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
-      "published": "2026-12-23T16:23:00Z",
       "sentiment": "neutral"
     },
     {
@@ -183,14 +223,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=50179fd4-2da6-4a13-b14a-1cdbbe5662a3&amp;mod=mw_rss_bulletins",
       "published": "2026-12-23T16:17:47Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Trump leaves open whether he\u2019ll sign AI chip export control bill",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
-      "published": "2026-12-23T16:04:16Z",
       "sentiment": "neutral"
     },
     {
@@ -250,35 +282,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "crypto",
-      "headline": "Coinbase\u2019s Return to Profitability Offers Little Comfort to Jim Cramer",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/coinbase-return-profitability-offers-little-151340480.html?.tsrc=rss",
-      "published": "2026-12-23T15:13:40Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Nasdaq, S&P 500 open lower, Dow climbs after latest inflation report",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=2fec8155-fa4b-453b-8bea-c5b477349994&amp;mod=mw_rss_bulletins",
       "published": "2026-12-23T14:31:33Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Wednesday Amid New Inflation Data Release",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-140653432.html?.tsrc=rss",
-      "published": "2026-12-23T14:06:53Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "The Fed's Preferred Inflation Gauge Climbed More Than Expected Last Month, Cementing Rate Hike Forecasts",
-      "image": null,
-      "link": "https://www.ibtimes.com/inflation-consumer-confidence-fed-rate-hike-2027-3811245?.tsrc=rss",
-      "published": "2026-12-23T13:54:25Z",
       "sentiment": "neutral"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3e462bcd-5e90-4e05-a44d-ea1af558812c&amp;mod=mw_rss_bulletins",
       "published": "2026-12-22T22:16:33Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "\u2018Jarring\u2019 new forecast shows Social Security\u2019s insolvency arriving even earlier",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=39ca3c03-73e6-4e63-bee5-05de5e68b296&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-22T21:37:15Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-23T18:08:00Z",
+  "newest_item_published": "2026-12-23T19:03:19Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-23T18:02:21Z",
+      "newest": "2026-12-23T18:50:01Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-23T18:08:00Z",
+      "newest": "2026-12-23T19:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-23T17:22:39Z",
+      "newest": "2026-12-23T18:14:35Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 17,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-23T17:47:19Z",
+      "newest": "2026-12-23T19:03:19Z",
       "ok": true
     }
   }
