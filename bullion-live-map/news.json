@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-23T19:32:56Z",
+  "generated_at": "2026-12-23T20:12:09Z",
   "headlines": [
+    {
+      "category": "realestate",
+      "headline": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+      "published": "2026-12-23T20:04:52Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Meta headlines Citi\u2019s list of top tech picks for 2027 \u2014\u00a0alongside these under-the-radar stocks",
+      "image": "news-images/4607739bc06a3e7065798b01.jpg",
+      "link": "https://www.marketwatch.com/story/meta-headlines-citis-list-of-top-tech-picks-for-2027-alongside-these-under-the-radar-stocks-5a0ed194?mod=mw_rss_topstories",
+      "published": "2026-12-23T19:51:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+      "published": "2026-12-23T19:49:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Anthropic\u2019s stock jumping 10% as analysts chart a path to more gains in 2027",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3befa860-9b6c-4697-91ce-f64dc2e04675&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-23T19:45:52Z",
+      "sentiment": "bullish"
+    },
     {
       "category": "realestate",
       "headline": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -15,6 +47,14 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c7440fb1-4bcc-404d-8089-f5db465537aa&amp;mod=mw_rss_bulletins",
       "published": "2026-12-23T19:12:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Palo Alto makes another acquisition to bolster its AI-era security toolkit",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/23/palo-alto-makes-another-buy-to-bolster-its-ai-era-security-toolkit-.html",
+      "published": "2026-12-23T19:04:58Z",
       "sentiment": "neutral"
     },
     {
@@ -106,14 +146,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "SpaceX says it found \u2018extensive\u2019 unauthorized drone use by Ukraine after Starlink speed limits",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
-      "published": "2026-12-23T18:14:15Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "As Trump signs farm bill into law, there\u2019s a boost in it for grocery stocks",
       "image": "news-images/279963adffc2c0209385ad06.jpg",
@@ -135,14 +167,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/23/bitcoin-four-year-cycle-2027-outlook.html",
       "published": "2026-12-23T17:48:13Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "We're scooping up more of this unloved consumer staples stock",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
-      "published": "2026-12-23T17:47:23Z",
       "sentiment": "neutral"
     },
     {
@@ -178,14 +202,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "\u2018Jarring\u2019 new forecast shows Social Security\u2019s insolvency arriving even earlier in 2032, with deeper cuts",
-      "image": "news-images/9f5d8eed4f78773d6ae5165a.jpg",
-      "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
-      "published": "2026-12-23T17:17:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
       "image": null,
@@ -215,14 +231,6 @@
       "image": null,
       "link": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
       "published": "2026-12-23T16:30:04Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
-      "published": "2026-12-23T16:22:33Z",
       "sentiment": "neutral"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9c1b4842-5b6f-4c50-8d4d-86d5eafd71d4&amp;mod=mw_rss_bulletins",
       "published": "2026-12-23T12:15:33Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "You could have over $400 in unused perks hiding in your subscriptions",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3723e03-427c-44f1-a4fb-dda380caa3ce&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-22T23:02:13Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-23T19:16:00Z",
+  "newest_item_published": "2026-12-23T20:04:52Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 30,
       "label": "CNBC",
-      "newest": "2026-12-23T18:50:01Z",
+      "newest": "2026-12-23T20:04:52Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-23T19:16:00Z",
+      "newest": "2026-12-23T19:51:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-23T19:12:21Z",
+      "newest": "2026-12-23T19:45:52Z",
       "ok": true
     },
     "yahoo_dji": {
