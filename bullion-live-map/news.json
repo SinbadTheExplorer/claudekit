@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-24T19:12:12Z",
+  "generated_at": "2026-12-24T19:29:12Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Investors feel holiday cheer, but how long will the good times last?",
+      "image": null,
+      "link": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/?.tsrc=rss",
+      "published": "2026-12-24T19:20:07Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "SpaceX stands to be the biggest contributor to the AI buildout \u2014\u00a0and these stocks could benefit",
@@ -8,6 +16,14 @@
       "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
       "published": "2026-12-24T19:08:00Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks Climb in Shortened Session as Markets Continue Year-End Rally",
+      "image": null,
+      "link": "https://www.ibtimes.com/us-stocks-rise-china-trade-truce-extension-3811286?.tsrc=rss",
+      "published": "2026-12-24T19:02:12Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -146,14 +162,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "Investors feel holiday cheer, but how long will the good times last?",
-      "image": null,
-      "link": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/?.tsrc=rss",
-      "published": "2026-12-24T16:44:02Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
       "image": null,
@@ -223,14 +231,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b55eb14-a576-4395-8479-a5b6c78bb5c3&amp;mod=mw_rss_bulletins",
       "published": "2026-12-24T14:44:33Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Wow, it's the Dow back above 50K \u2014 what investors should glean from this rally",
-      "image": null,
-      "link": "https://finance.yahoo.com/video/wow-its-the-dow-back-above-50k--what-investors-should-glean-from-this-rally-143953135.html?.tsrc=rss",
-      "published": "2026-12-24T14:39:53Z",
       "sentiment": "bullish"
     },
     {
@@ -322,7 +322,7 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-24T19:08:00Z",
+  "newest_item_published": "2026-12-24T19:20:07Z",
   "source_item_count": 67,
   "sources": {
     "cnbc": {
@@ -358,7 +358,7 @@
       "fetched": 17,
       "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-24T18:48:48Z",
+      "newest": "2026-12-24T19:20:07Z",
       "ok": true
     }
   }
