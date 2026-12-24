@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-24T20:12:10Z",
+  "generated_at": "2026-12-24T21:12:20Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "An inside look at OpenAI\u2019s viral wedding of AI agents: \u2018These are alien minds\u2019",
+      "image": "news-images/80899cc304a343e3d527f034.jpg",
+      "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
+      "published": "2026-12-24T21:03:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Is the stock market open on Christmas? Will the post office deliver mail?",
+      "image": "news-images/8681caa7eec0f08775b2a6c2.jpg",
+      "link": "https://www.marketwatch.com/story/does-the-stock-market-close-early-tomorrow-for-christmas-eve-whats-open-on-christmas-day-cb31faa4?mod=mw_rss_topstories",
+      "published": "2026-12-24T21:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "Mortgage rates inch higher above 7%, offering no help for home buyers in 2027",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0084c92b-4024-4dd4-b256-7d8ef7415832&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-24T20:41:16Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "I put $5,000 in a 529 plan for my nephew \u2014 his mother then adopted a $1,000 dog. Do I retaliate?",
+      "image": "news-images/cda7c41c555a922324b70ea3.jpg",
+      "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
+      "published": "2026-12-24T20:30:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "consumer",
       "headline": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
@@ -67,7 +99,7 @@
     },
     {
       "category": "other",
-      "headline": "This new $2,000 charitable tax deduction is another great reason to donate on Giving Tuesday \u2014 and beyond",
+      "headline": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
       "image": "news-images/c77bd09eb55d1973246a1bbd.jpg",
       "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
       "published": "2026-12-24T18:33:00Z",
@@ -98,6 +130,14 @@
       "sentiment": "bullish"
     },
     {
+      "category": "other",
+      "headline": "S&P 500 Takes Off on a Christmas Eve Flight: Stock Market Today",
+      "image": null,
+      "link": "https://www.kiplinger.com/investing/stocks/s-and-p-500-takes-off-on-a-christmas-eve-flight-stock-market-today?.tsrc=rss",
+      "published": "2026-12-24T18:11:46Z",
+      "sentiment": "neutral"
+    },
+    {
       "category": "tech",
       "headline": "How Nvidia tumbled from its perch as the world\u2019s most valuable company \u2014 in one chart",
       "image": "news-images/c415506da3cb703507e41e1c.jpg",
@@ -112,30 +152,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ccd5535b-fa0a-4ffd-8d93-88a018b783f5&amp;mod=mw_rss_bulletins",
       "published": "2026-12-24T18:06:36Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "An inside look at OpenAI\u2019s viral wedding of AI agents: \u2018These are alien minds\u2019",
-      "image": "news-images/80899cc304a343e3d527f034.jpg",
-      "link": "https://www.marketwatch.com/story/an-inside-look-at-openais-viral-wedding-of-ai-agents-these-are-alien-minds-453683f1?mod=mw_rss_topstories",
-      "published": "2026-12-24T18:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
-      "image": "news-images/0f430a92540be1e2e80a4e91.jpg",
-      "link": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
-      "published": "2026-12-24T17:59:00Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "realestate",
-      "headline": "Mortgage rates inch higher above 7%, offering no help for home buyers limping into 2027",
-      "image": "news-images/45fa310bed10e4d1db91ec6d.jpg",
-      "link": "https://www.marketwatch.com/story/mortgage-rates-inch-higher-offering-no-help-for-home-buyers-limping-into-2027-736a25ec?mod=mw_rss_topstories",
-      "published": "2026-12-24T17:53:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "international",
@@ -227,14 +243,6 @@
     },
     {
       "category": "other",
-      "headline": "Investors Await a Santa Claus Rally",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/investors-await-santa-claus-rally-144700522.html?.tsrc=rss",
-      "published": "2026-12-24T14:47:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
       "headline": "Stock-market \u2018Santa Claus rally\u2019 period kicks off with gains \u2014 live updates",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0b55eb14-a576-4395-8479-a5b6c78bb5c3&amp;mod=mw_rss_bulletins",
@@ -282,14 +290,6 @@
       "sentiment": "bearish"
     },
     {
-      "category": "other",
-      "headline": "It\u2019s Christmas Eve. Here\u2019s what that means for the stock and bond markets.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=7b407e00-4faf-44b2-8188-9487bb00ea68&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-24T12:34:46Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
       "image": null,
@@ -322,7 +322,7 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-24T20:00:00Z",
+  "newest_item_published": "2026-12-24T21:03:00Z",
   "source_item_count": 66,
   "sources": {
     "cnbc": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-24T20:00:00Z",
+      "newest": "2026-12-24T21:03:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-24T19:37:59Z",
+      "newest": "2026-12-24T20:41:16Z",
       "ok": true
     },
     "yahoo_dji": {
