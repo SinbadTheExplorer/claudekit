@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-24T19:29:12Z",
+  "generated_at": "2026-12-24T20:12:10Z",
   "headlines": [
+    {
+      "category": "consumer",
+      "headline": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "2026-12-24T20:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Diesel drops below $5 a gallon for first time since July, easing inflation fears",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a5471530-acf3-4136-92e7-2f9fa6e6135c&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-24T19:37:59Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "realestate",
+      "headline": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "image": "news-images/11332f809dead306a652b458.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "published": "2026-12-24T19:30:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Investors feel holiday cheer, but how long will the good times last?",
@@ -136,22 +160,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=986612f1-1ff2-4508-afea-cb6f0dac8440&amp;mod=mw_rss_bulletins",
       "published": "2026-12-24T17:07:17Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "financials",
-      "headline": "Is it fair to ask a family member for a loan right before Christmas?",
-      "image": "news-images/a87fbc8f000618b008b1b34e.jpg",
-      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-      "published": "2026-12-24T16:46:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Cyberattacks are driving the next big AI trade",
-      "image": "news-images/86e25b6588546c12c857e0f8.jpg",
-      "link": "https://www.marketwatch.com/story/cyberattacks-are-driving-the-next-big-ai-trade-c839e3c0?mod=mw_rss_topstories",
-      "published": "2026-12-24T16:45:00Z",
-      "sentiment": "neutral"
     },
     {
       "category": "tech",
@@ -312,18 +320,10 @@
       "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
       "published": "2026-12-24T00:27:47Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "How can I get out of the annual holiday gift exchange with my friends?",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d97c97c5-0eff-49ca-bd26-b22ae3ef6403&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-23T23:13:25Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-24T19:20:07Z",
-  "source_item_count": 67,
+  "newest_item_published": "2026-12-24T20:00:00Z",
+  "source_item_count": 66,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-24T19:08:00Z",
+      "newest": "2026-12-24T20:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,14 +349,14 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-24T18:06:36Z",
+      "newest": "2026-12-24T19:37:59Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 11,
       "error": null,
-      "fetched": 17,
-      "fresh": 17,
+      "fetched": 16,
+      "fresh": 16,
       "label": "Yahoo Finance",
       "newest": "2026-12-24T19:20:07Z",
       "ok": true
