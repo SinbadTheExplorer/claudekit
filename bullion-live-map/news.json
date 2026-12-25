@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-25T16:12:10Z",
+  "generated_at": "2026-12-25T17:12:08Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/25/market-volatility-is-accelerating-as-the-year-nears-a-close-3-consumer-stocks-that-have-what-it-takes-to-weather-the-storm/?.tsrc=rss",
+      "published": "2026-12-25T16:50:02Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "financials",
       "headline": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -162,14 +170,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Equinix (EQIX) Laps the Stock Market: Here's Why",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equinix-eqix-laps-stock-market-221503810.html?.tsrc=rss",
-      "published": "2026-12-24T22:15:03Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "An inside look at OpenAI\u2019s viral wedding of AI agents: \u2018These are alien minds\u2019",
       "image": "news-images/80899cc304a343e3d527f034.jpg",
@@ -322,14 +322,14 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-25T14:30:00Z",
+  "newest_item_published": "2026-12-25T16:50:02Z",
   "source_item_count": 70,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 21,
+      "fresh": 18,
       "label": "CNBC",
       "newest": "2026-12-25T12:00:01Z",
       "ok": true
@@ -358,7 +358,7 @@
       "fetched": 20,
       "fresh": 20,
       "label": "Yahoo Finance",
-      "newest": "2026-12-25T11:28:26Z",
+      "newest": "2026-12-25T16:50:02Z",
       "ok": true
     }
   }
