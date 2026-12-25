@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-25T20:12:07Z",
+  "generated_at": "2026-12-25T21:12:10Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "2026-12-25T20:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "My daughter, 39, earns $115,000, lives rent-free \u2014 and has $30,000 for retirement. Is it too late to catch up?",
+      "image": "news-images/7c178a94d59124ed82bd0766.jpg",
+      "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+      "published": "2026-12-25T20:12:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
@@ -210,22 +226,6 @@
       "sentiment": "bearish"
     },
     {
-      "category": "realestate",
-      "headline": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "image": "news-images/11332f809dead306a652b458.jpg",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "published": "2026-12-24T19:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "SpaceX stands to be the biggest contributor to the AI buildout \u2014\u00a0and these stocks could benefit",
-      "image": "news-images/8c5a71da8454ed2d8c842253.jpg",
-      "link": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16?mod=mw_rss_topstories",
-      "published": "2026-12-24T19:08:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Dow ends holiday-shortened session up 430 points as 'Santa rally' period begins",
       "image": null,
@@ -322,14 +322,14 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-25T19:15:00Z",
+  "newest_item_published": "2026-12-25T20:30:00Z",
   "source_item_count": 70,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 18,
+      "fresh": 17,
       "label": "CNBC",
       "newest": "2026-12-25T12:00:01Z",
       "ok": true
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-25T19:15:00Z",
+      "newest": "2026-12-25T20:30:00Z",
       "ok": true
     },
     "mw_bulletins": {
