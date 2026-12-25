@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-25T14:12:11Z",
+  "generated_at": "2026-12-25T15:12:09Z",
   "headlines": [
+    {
+      "category": "financials",
+      "headline": "Is it fair to ask a family member for a loan right before Christmas?",
+      "image": "news-images/a87fbc8f000618b008b1b34e.jpg",
+      "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+      "published": "2026-12-25T14:30:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "realestate",
       "headline": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
@@ -219,14 +227,6 @@
     },
     {
       "category": "other",
-      "headline": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
-      "image": "news-images/c77bd09eb55d1973246a1bbd.jpg",
-      "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
-      "published": "2026-12-24T18:33:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Dow ends holiday-shortened session up 430 points as 'Santa rally' period begins",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ccd5535b-fa0a-4ffd-8d93-88a018b783f5&amp;mod=mw_rss_bulletins",
@@ -322,14 +322,14 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-25T13:30:00Z",
+  "newest_item_published": "2026-12-25T14:30:00Z",
   "source_item_count": 70,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 23,
+      "fresh": 22,
       "label": "CNBC",
       "newest": "2026-12-25T12:00:01Z",
       "ok": true
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-25T13:30:00Z",
+      "newest": "2026-12-25T14:30:00Z",
       "ok": true
     },
     "mw_bulletins": {
