@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:12:09Z",
+  "generated_at": "2026-12-25T19:16:17Z",
   "headlines": [
     {
       "category": "financials",
@@ -7,6 +7,14 @@
       "image": "news-images/a87fbc8f000618b008b1b34e.jpg",
       "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
       "published": "2026-12-25T18:33:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Market Volatility Is Accelerating as the Year Nears a Close. 3 Consumer Stocks That Have What It Takes to Weather the Storm.",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/25/market-volatility-is-accelerating-as-the-year-nears-a-close-3-consumer-stocks-that-have-what-it-takes-to-weather-the-storm/?.tsrc=rss",
+      "published": "2026-12-25T16:50:02Z",
       "sentiment": "neutral"
     },
     {
@@ -158,14 +166,6 @@
       "headline": "Dow Inc. (DOW) Laps the Stock Market: Here's Why",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/dow-inc-dow-laps-stock-221503815.html?.tsrc=rss",
-      "published": "2026-12-24T22:15:03Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Equinix (EQIX) Laps the Stock Market: Here's Why",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/equinix-eqix-laps-stock-market-221503810.html?.tsrc=rss",
       "published": "2026-12-24T22:15:03Z",
       "sentiment": "neutral"
     },
@@ -323,7 +323,7 @@
     }
   ],
   "newest_item_published": "2026-12-25T18:33:00Z",
-  "source_item_count": 69,
+  "source_item_count": 70,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -355,10 +355,10 @@
     "yahoo_dji": {
       "contributed": 11,
       "error": null,
-      "fetched": 19,
-      "fresh": 19,
+      "fetched": 20,
+      "fresh": 20,
       "label": "Yahoo Finance",
-      "newest": "2026-12-25T11:28:26Z",
+      "newest": "2026-12-25T16:50:02Z",
       "ok": true
     }
   }
