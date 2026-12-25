@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-25T00:06:37Z",
+  "generated_at": "2026-12-25T13:12:11Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
+      "image": "news-images/e756487f96dfa946072af4c8.jpg",
+      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+      "published": "2026-12-25T12:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "AI is accelerating cyberattacks. The playbook looks familiar",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
+      "published": "2026-12-25T12:00:01Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "2026-12-25T11:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "CleanSpark (CLSK) Joins the Santa Claus Rally. Is More Upside Ahead?",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cleanspark-clsk-joins-santa-claus-112826461.html?.tsrc=rss",
+      "published": "2026-12-25T11:28:26Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Johnny Depp\u2019s property portfolio: From L.A. and the Bahamas to a French estate",
+      "image": "news-images/68fff53c5605eebeabf872ee.jpg",
+      "link": "https://www.marketwatch.com/story/johnny-depps-property-portfolio-from-l-a-and-the-bahamas-to-a-french-estate-21fa2581?mod=mw_rss_topstories",
+      "published": "2026-12-25T10:05:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/25/donald-trump-told-fed-there-is-no-inflation-economists-link-2-of-3-biggest-inflation-drivers-to-president/?.tsrc=rss",
+      "published": "2026-12-25T09:26:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Copper faces a $332 billion mining investment gap even as prices slide",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+      "published": "2026-12-25T02:26:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "The Weekly Bond Spread: Sticky Inflation Keeps Treasuries Boxed In This Week As Fed Rate-Hike Bets Hold Firm",
+      "image": null,
+      "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-sticky-inflation-keeps-treasuries-boxed-in-this-week-as-fed-rate-hike-bets-hold-firm/cNdN1JlRaJv?.tsrc=rss",
+      "published": "2026-12-25T00:22:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+      "published": "2026-12-25T00:22:25Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally \u2014 SPCX, MRNA, ANT, BE, VKTX In Focus",
@@ -8,14 +80,6 @@
       "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss",
       "published": "2026-12-24T23:48:01Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "financials",
-      "headline": "UAE \u2018Spy Sheikh\u2019 gives up 49% stake in Trump family\u2019s proposed crypto bank, source says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
-      "published": "2026-12-24T23:09:22Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -90,38 +154,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Pacific Biosciences of California (PACB) Laps the Stock Market: Here's Why",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/pacific-biosciences-california-pacb-laps-221502293.html?.tsrc=rss",
-      "published": "2026-12-24T22:15:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why Astrazeneca (AZN) Outpaced the Stock Market Today",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-astrazeneca-azn-outpaced-stock-221502222.html?.tsrc=rss",
-      "published": "2026-12-24T22:15:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Why SolarEdge Technologies (SEDG) Outpaced the Stock Market Today",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-solaredge-technologies-sedg-outpaced-221502631.html?.tsrc=rss",
-      "published": "2026-12-24T22:15:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "I\u2019m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of \u2018How to Win Friends and Influence People\u2019?",
-      "image": "news-images/e756487f96dfa946072af4c8.jpg",
-      "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-      "published": "2026-12-24T22:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "realestate",
       "headline": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
       "image": "news-images/7093e7c3e8430a89f7ecae16.jpg",
@@ -162,14 +194,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "consumer",
-      "headline": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "published": "2026-12-24T20:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Diesel drops below $5 a gallon for first time since July, easing inflation fears",
       "image": null,
@@ -199,14 +223,6 @@
       "image": "news-images/c77bd09eb55d1973246a1bbd.jpg",
       "link": "https://www.marketwatch.com/story/this-new-1-000-tax-break-is-another-great-reason-to-donate-on-giving-tuesday-and-beyond-b5491de2?mod=mw_rss_topstories",
       "published": "2026-12-24T18:33:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Sound smart at your holiday table with these conversation starters around AI, wealth and more",
-      "image": "news-images/7a152e086c45b1f85c8ea139.jpg",
-      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-      "published": "2026-12-24T18:24:00Z",
       "sentiment": "neutral"
     },
     {
@@ -304,34 +320,18 @@
       "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
       "published": "2026-12-24T06:41:17Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
-      "published": "2026-12-24T06:07:43Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "AI is accelerating cyberattacks \u2014 experts warn of even more damage in 2027",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/24/ai-cyberattacks-hackers-defense-2027-outlook.html",
-      "published": "2026-12-24T06:00:02Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-24T23:48:01Z",
+  "newest_item_published": "2026-12-25T12:30:00Z",
   "source_item_count": 70,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 28,
+      "fresh": 25,
       "label": "CNBC",
-      "newest": "2026-12-24T23:09:22Z",
+      "newest": "2026-12-25T12:00:01Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-24T22:15:00Z",
+      "newest": "2026-12-25T12:30:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -358,7 +358,7 @@
       "fetched": 20,
       "fresh": 20,
       "label": "Yahoo Finance",
-      "newest": "2026-12-24T23:48:01Z",
+      "newest": "2026-12-25T11:28:26Z",
       "ok": true
     }
   }
