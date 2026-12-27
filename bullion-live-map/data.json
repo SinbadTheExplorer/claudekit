@@ -30,7 +30,7 @@
       "published": "2026-12-24",
       "ref_date": "2026-12-24",
       "source": "Yahoo DX-Y.NYB",
-      "value": 106.06
+      "value": 106.12
     },
     "fed_bs": {
       "cadence": "weekly",
@@ -43,16 +43,16 @@
     "fed_decision_kalshi": {
       "cadence": "fomc",
       "class": "measured",
-      "published": "2026-12-26",
-      "ref_date": "2026-12-26",
+      "published": "2026-12-27",
+      "ref_date": "2026-12-27",
       "source": "Kalshi KXFED ladder, bucketed against FRED DFEDTARU",
       "value": {
         "buckets": {
           "cut25": 0.0,
-          "cut50plus": 0.015,
-          "hike25": 0.855,
+          "cut50plus": 0.01,
+          "hike25": 0.895,
           "hike50plus": 0.025,
-          "hold": 0.115
+          "hold": 0.08
         },
         "current_upper": 4.25,
         "event": "KXFED-27JAN",
@@ -73,7 +73,7 @@
       "published": "2026-12-24",
       "ref_date": "2026-12-24",
       "source": "Yahoo GC=F",
-      "value": 3646.7
+      "value": 3651.5
     },
     "hy_oas": {
       "cadence": "daily",
@@ -236,7 +236,7 @@
       "value": 89.01
     }
   },
-  "generated_at": "2026-12-26T16:12:50Z",
+  "generated_at": "2026-12-27T16:52:55Z",
   "history": {
     "2025-12-01": {
       "cpi_yoy": 2.6,
@@ -245,21 +245,8 @@
     },
     "2025-12-26": {
       "dow": 48710.97,
-      "dxy": 98.02,
-      "ffr": 3.64,
-      "gold_px": 4552.7,
-      "hy_oas": 2.86,
-      "ig_oas": 0.79,
       "nasdaq": 23593.1,
-      "nfci": -0.54,
-      "rrp": 20.3,
-      "sofr": 3.76,
       "spx": 6929.94,
-      "tbill_3m": 3.56,
-      "us10y": 4.14,
-      "us2y": 3.46,
-      "vix": 13.6,
-      "wti_px": 56.6,
       "xle": 44.2,
       "xlf": 55.62,
       "xlk": 146.53,
@@ -6053,7 +6040,7 @@
     "2026-12-24": {
       "dow": 50539.15,
       "dxy": 106.06,
-      "gold_px": 3646.7,
+      "gold_px": 3651.5,
       "mortgage_30y": 7.21,
       "nasdaq": 25187.15,
       "rrp": 0.8,
