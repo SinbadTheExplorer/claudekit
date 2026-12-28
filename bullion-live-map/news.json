@@ -1,12 +1,60 @@
 {
-  "generated_at": "2026-12-28T20:12:30Z",
+  "generated_at": "2026-12-28T21:12:10Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-28T21:01:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Trump calls the Fed America\u2019s biggest enemy. Here\u2019s why \u2014 and why he can\u2019t stop rate hikes.",
+      "image": "news-images/96dfbc510b9ca758f5af9aaa.jpg",
+      "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+      "published": "2026-12-28T20:59:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+      "image": "news-images/1ec1c655eb3c8e8d8b9c2189.jpg",
+      "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "published": "2026-12-28T20:55:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Rise Late Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-afternoon-205310631.html?.tsrc=rss",
+      "published": "2026-12-28T20:53:10Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: US Equity Indexes Fall as Big Tech Wobbles After Trump Clears Path for Chip Controls",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-big-202243078.html?.tsrc=rss",
+      "published": "2026-12-28T20:22:43Z",
+      "sentiment": "bearish"
+    },
     {
       "category": "other",
       "headline": "Dow flat, Nasdaq and S&P 500 down in final hour after U.S. strikes Cuba \u2014 live",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=deedd363-7c35-4fd1-ae7f-508d5e0aa9bf&amp;mod=mw_rss_bulletins",
       "published": "2026-12-28T20:07:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks are hit with a double-whammy \u2014 plus, our Anthropic investment case",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html",
+      "published": "2026-12-28T20:02:19Z",
       "sentiment": "neutral"
     },
     {
@@ -63,14 +111,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
       "published": "2026-12-28T19:13:57Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "This map shows why the strike on Cuba is rattling the natural-gas market",
-      "image": "news-images/1ec1c655eb3c8e8d8b9c2189.jpg",
-      "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
-      "published": "2026-12-28T19:10:00Z",
       "sentiment": "neutral"
     },
     {
@@ -218,14 +258,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Cuba strike, chip stocks, and initiations \u2014 it's a busy Monday for investors",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html",
-      "published": "2026-12-28T16:54:21Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
       "image": null,
@@ -258,14 +290,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "energy",
-      "headline": "Dow slips 190 points, oil prices rise slightly as US strikes Cuba",
-      "image": null,
-      "link": "https://nypost.com/2026/12/28/business/dow-slips-190-points-as-us-strikes-cuba/?.tsrc=rss",
-      "published": "2026-12-28T16:04:37Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year",
       "image": "news-images/cdf9d89bae68e2198425e65a.jpg",
@@ -283,14 +307,6 @@
     },
     {
       "category": "other",
-      "headline": "Markets face two new threats as a wild year draws to a close",
-      "image": "news-images/f5b1ee98f67de37e21e612ab.jpg",
-      "link": "https://www.marketwatch.com/story/markets-face-two-new-threats-as-a-wild-year-draws-to-a-close-6f5c72ff?mod=mw_rss_topstories",
-      "published": "2026-12-28T15:39:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Here's when it may make sense to reduce your 401(k) contributions",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/28/when-to-reduce-401k-contributions.html",
@@ -299,30 +315,14 @@
     },
     {
       "category": "tech",
-      "headline": "US Stocks Fall In Morning Trade \u2013  NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike",
-      "image": null,
-      "link": "https://stocktwits.com/news-articles/markets/equity/us-stocks-fall-in-morning-trade-nvda-intc-usar-crml-shares-in-focus-amid-chip-export-control-cuba-strike/cNdMYLERaa2?.tsrc=rss",
-      "published": "2026-12-28T15:11:22Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
       "headline": "Chip-export curbs and strikes on Cuba are factors as U.S. stocks open lower",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3da49173-d5ef-492c-9afe-de426ed08723&amp;mod=mw_rss_bulletins",
       "published": "2026-12-28T14:35:20Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Wall Street \u2018fear gauge\u2019 heads for biggest one-day rise since early December",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f4ece833-c4da-45e4-9524-26f17046d29f&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-28T13:39:45Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-28T20:07:40Z",
+  "newest_item_published": "2026-12-28T21:01:58Z",
   "source_item_count": 65,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 20,
       "label": "CNBC",
-      "newest": "2026-12-28T19:56:55Z",
+      "newest": "2026-12-28T20:02:19Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-28T19:31:00Z",
+      "newest": "2026-12-28T20:59:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-28T20:07:40Z",
+      "newest": "2026-12-28T21:01:58Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 15,
       "fresh": 15,
       "label": "Yahoo Finance",
-      "newest": "2026-12-28T19:31:14Z",
+      "newest": "2026-12-28T20:53:10Z",
       "ok": true
     }
   }
