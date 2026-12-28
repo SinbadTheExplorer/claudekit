@@ -1,12 +1,84 @@
 {
-  "generated_at": "2026-12-28T14:12:09Z",
+  "generated_at": "2026-12-28T15:12:12Z",
   "headlines": [
     {
       "category": "other",
       "headline": "FAA bars U.S. commercial flights from Cuba airspace after attack",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "published": "2026-12-28T14:07:55Z",
+      "published": "2026-12-28T15:08:28Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "published": "2026-12-28T15:08:12Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Two Fed hikes, then a surprise cut? Here\u2019s Goldman Sachs\u2019s new 2027 playbook.",
+      "image": "news-images/f07c8444aa66146faabc2f4e.jpg",
+      "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
+      "published": "2026-12-28T15:01:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "2026-12-28T15:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Here are the painful amounts you need to save in 2027 if you really want to be wealthy \u2014 15% won\u2019t cut it",
+      "image": "news-images/1659996c822c256ff78d55cd.jpg",
+      "link": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
+      "published": "2026-12-28T15:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Wall Street slips and dollar rises after US strikes on Cuba",
+      "image": null,
+      "link": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba?.tsrc=rss",
+      "published": "2026-12-28T14:45:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
+      "image": "news-images/1b5c66fe29d14e472e53ace3.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "published": "2026-12-28T14:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Chip-export curbs and strikes on Cuba are factors as U.S. stocks open lower",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3da49173-d5ef-492c-9afe-de426ed08723&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-28T14:35:20Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock market sinks after U.S. airstrikes against Cuba",
+      "image": null,
+      "link": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss",
+      "published": "2026-12-28T14:33:32Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Our top 10 things to watch in the stock market Monday",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/28/our-top-10-things-to-watch-in-the-stock-market-monday.html",
+      "published": "2026-12-28T14:33:30Z",
       "sentiment": "neutral"
     },
     {
@@ -14,8 +86,40 @@
       "headline": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "published": "2026-12-28T13:54:01Z",
+      "published": "2026-12-28T14:33:25Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "2026-12-28T14:32:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Trump says he will let export control bill become law without his signature",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "published": "2026-12-28T14:21:13Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
+      "image": "news-images/11332f809dead306a652b458.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
+      "published": "2026-12-28T14:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Stock Market Today: Futures Fall After U.S. Launches Strikes Against Cuba; Nvidia Leads Chip Stocks Lower",
+      "image": null,
+      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12282026-12423672?.tsrc=rss",
+      "published": "2026-12-28T13:52:50Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -24,22 +128,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-military-attack-cuba-weighs-135106008.html?.tsrc=rss",
       "published": "2026-12-28T13:51:06Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Stock futures sink after U.S. airstrikes against Cuba",
-      "image": null,
-      "link": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss",
-      "published": "2026-12-28T13:50:03Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Trump says U.S. launched a \u2018precision strike\u2019 against Cuba",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-      "published": "2026-12-28T13:45:44Z",
-      "sentiment": "bullish"
     },
     {
       "category": "realestate",
@@ -90,14 +178,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "consumer",
-      "headline": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
-      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "published": "2026-12-28T13:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "US Military Attack on Cuba Weighs on Equity Futures Pre-Bell",
       "image": null,
@@ -131,9 +211,9 @@
     },
     {
       "category": "other",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures slip following US strike on Cuba",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba",
       "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html?.tsrc=rss",
+      "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html?.tsrc=rss",
       "published": "2026-12-28T12:28:57Z",
       "sentiment": "neutral"
     },
@@ -195,34 +275,10 @@
     },
     {
       "category": "other",
-      "headline": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
-      "image": "news-images/1b5c66fe29d14e472e53ace3.jpg",
-      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "published": "2026-12-28T10:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "My Top 10 Portfolio Holdings for 2027",
       "image": null,
       "link": "https://www.fool.com/investing/2026/12/28/my-top-10-portfolio-holdings-for-2027/?.tsrc=rss",
       "published": "2026-12-28T10:22:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Check out the holiday decor of Jonathan Scott\u2019s and Zooey Deschanel\u2019s $9.5 million L.A. home",
-      "image": "news-images/2c2d0d82ffbfb1ddd54929b3.jpg",
-      "link": "https://www.marketwatch.com/story/check-out-the-holiday-decor-of-jonathan-scotts-and-zooey-deschanels-9-5-million-l-a-home-4aa5e4e8?mod=mw_rss_topstories",
-      "published": "2026-12-28T10:02:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Singer James Taylor reveals likely cause of fire that destroyed his Massachusetts home",
-      "image": "news-images/40b09c0520654adc9c7bf1cb.jpg",
-      "link": "https://www.marketwatch.com/story/singer-james-taylor-reveals-likely-cause-of-fire-that-destroyed-his-massachusetts-home-6188b72b?mod=mw_rss_topstories",
-      "published": "2026-12-28T09:58:00Z",
       "sentiment": "neutral"
     },
     {
@@ -235,66 +291,10 @@
     },
     {
       "category": "other",
-      "headline": "Is KKR & Co. Stock Underperforming the Dow?",
-      "image": null,
-      "link": "https://www.barchart.com/story/news/9449637/is-kkr-co-stock-underperforming-the-dow?.tsrc=rss",
-      "published": "2026-12-28T06:56:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market News for Dec 28, 2026",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-28-065500909.html?.tsrc=rss",
-      "published": "2026-12-28T06:55:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "How the world\u2019s super rich are investing in 2027 \u2014 and what they\u2019re avoiding",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
       "published": "2026-12-28T06:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "US futures slip following strikes on Cuba as investors move assets to safe havens",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-us-futures-slip-051340805.html?.tsrc=rss",
-      "published": "2026-12-28T05:13:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "published": "2026-12-28T04:04:59Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-      "published": "2026-12-28T03:51:54Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "\u2018I\u2019m no Warren Buffett\u2019: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-      "image": "news-images/7093e7c3e8430a89f7ecae16.jpg",
-      "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-      "published": "2026-12-28T01:02:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "2026-12-28T00:30:00Z",
       "sentiment": "neutral"
     },
     {
@@ -322,16 +322,16 @@
       "sentiment": "bearish"
     }
   ],
-  "newest_item_published": "2026-12-28T14:07:55Z",
-  "source_item_count": 69,
+  "newest_item_published": "2026-12-28T15:08:28Z",
+  "source_item_count": 68,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 15,
+      "fresh": 16,
       "label": "CNBC",
-      "newest": "2026-12-28T14:07:55Z",
+      "newest": "2026-12-28T15:08:28Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-28T13:45:00Z",
+      "newest": "2026-12-28T15:01:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 5,
+      "contributed": 6,
       "error": null,
       "fetched": 10,
-      "fresh": 5,
+      "fresh": 6,
       "label": "MW Bulletins",
-      "newest": "2026-12-28T13:39:45Z",
+      "newest": "2026-12-28T14:35:20Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 15,
+      "contributed": 14,
       "error": null,
-      "fetched": 19,
-      "fresh": 19,
+      "fetched": 18,
+      "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-28T13:51:06Z",
+      "newest": "2026-12-28T14:45:40Z",
       "ok": true
     }
   }
