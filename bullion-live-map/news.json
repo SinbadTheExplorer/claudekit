@@ -1,12 +1,84 @@
 {
-  "generated_at": "2026-12-28T18:12:10Z",
+  "generated_at": "2026-12-28T19:12:10Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "This map shows why the strike on Cuba is rattling the natural-gas market",
+      "image": "news-images/1ec1c655eb3c8e8d8b9c2189.jpg",
+      "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+      "published": "2026-12-28T19:10:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My brother took in our father \u2014 now he\u2019s evicting my sisters from our family home. What can I do?",
+      "image": "news-images/1b5c66fe29d14e472e53ace3.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "published": "2026-12-28T19:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Rise Monday Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-monday-185911865.html?.tsrc=rss",
+      "published": "2026-12-28T18:59:11Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Update: Big Tech Sends US Equity Indexes Lower as Trump Clears Path for Chip Controls",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/big-tech-sends-us-equity-184304941.html?.tsrc=rss",
+      "published": "2026-12-28T18:43:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "The housing market is still struggling, but prices keep rising. Here's why",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/28/the-housing-market-is-still-struggling-but-prices-keep-rising-heres-why.html",
+      "published": "2026-12-28T18:35:11Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Not just chips: How new controls on China exports could hit the broader AI trade",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a42ef146-e190-495d-b036-056c8a8a83ff&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-28T18:18:37Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "It\u2019s not just chips \u2014 how new controls on exports to China could hit the broader AI trade",
+      "image": "news-images/844ec86073df31f6ebf77cf0.jpg",
+      "link": "https://www.marketwatch.com/story/its-not-just-chips-how-new-controls-on-exports-to-china-could-hit-the-broader-ai-trade-7a982943?mod=mw_rss_topstories",
+      "published": "2026-12-28T18:13:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
       "published": "2026-12-28T18:11:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Update: Equities Fall Intraday as Investors Weigh US Strike on Cuba",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-investors-weigh-180448282.html?.tsrc=rss",
+      "published": "2026-12-28T18:04:48Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "The Worst Stock Of The Year: Nike",
+      "image": null,
+      "link": "https://247wallst.com/investing/2026/12/28/the-worst-stock-of-the-year-nike/?.tsrc=rss",
+      "published": "2026-12-28T18:03:53Z",
       "sentiment": "neutral"
     },
     {
@@ -23,6 +95,14 @@
       "image": "news-images/23afee3d6f9fb2413eb243cc.jpg",
       "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
       "published": "2026-12-28T17:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Two Fed hikes, then a surprise cut? Here\u2019s Goldman Sachs\u2019s new 2027 playbook.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=49fd0660-df61-4575-ac4b-a0e5e7ae4aae&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-28T17:41:34Z",
       "sentiment": "neutral"
     },
     {
@@ -82,6 +162,14 @@
       "sentiment": "neutral"
     },
     {
+      "category": "tech",
+      "headline": "Cuba strike, chip stocks, and initiations \u2014 it's a busy Monday for investors",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/28/cuba-strike-chip-stocks-and-initiations-its-a-busy-monday-for-investors.html",
+      "published": "2026-12-28T16:54:21Z",
+      "sentiment": "neutral"
+    },
+    {
       "category": "other",
       "headline": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
       "image": null,
@@ -103,14 +191,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=28faba9b-5935-4b8c-b0c1-0df2809b8490&amp;mod=mw_rss_bulletins",
       "published": "2026-12-28T16:43:59Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "We\u2019re starting positions in what Jim Cramer calls two generational stocks",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
-      "published": "2026-12-28T16:39:30Z",
       "sentiment": "neutral"
     },
     {
@@ -194,46 +274,6 @@
       "sentiment": "bearish"
     },
     {
-      "category": "financials",
-      "headline": "Two Fed hikes, then a surprise cut? Here\u2019s Goldman Sachs\u2019s new 2027 playbook.",
-      "image": "news-images/f07c8444aa66146faabc2f4e.jpg",
-      "link": "https://www.marketwatch.com/story/two-fed-hikes-then-a-surprise-cut-heres-goldman-sachss-new-2027-playbook-06ca0f1c?mod=mw_rss_topstories",
-      "published": "2026-12-28T15:01:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
-      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
-      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-      "published": "2026-12-28T15:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Here are the amounts you need to save \u2014 by income level \u2014 in 2027 if you want to be wealthy",
-      "image": "news-images/1659996c822c256ff78d55cd.jpg",
-      "link": "https://www.marketwatch.com/story/here-are-the-painful-amounts-you-need-to-save-in-2027-if-you-really-want-to-be-wealthy-15-wont-cut-it-ba1ab0f4?mod=mw_rss_topstories",
-      "published": "2026-12-28T15:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Wall Street slips and dollar rises after US strikes on Cuba",
-      "image": null,
-      "link": "https://www.euronews.com/2026/12/28/wall-street-slips-and-dollar-rises-after-us-strikes-on-cuba?.tsrc=rss",
-      "published": "2026-12-28T14:45:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stocks fall after US military strike on Cuba, renewed AI trade concerns",
-      "image": null,
-      "link": "https://www.foxbusiness.com/markets/stocks-12-28-2026?.tsrc=rss",
-      "published": "2026-12-28T14:42:39Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "tech",
       "headline": "Chip-export curbs and strikes on Cuba are factors as U.S. stocks open lower",
       "image": null,
@@ -258,43 +298,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "tech",
-      "headline": "Stock Market Today: Major Indexes Fall After U.S. Launches Strikes Against Cuba; Nvidia Leads Chip Stocks Lower",
-      "image": null,
-      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12282026-12423672?.tsrc=rss",
-      "published": "2026-12-28T13:52:50Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Update: US Military Attack on Cuba Weighs on Equity Futures Pre-Bell",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-military-attack-cuba-weighs-135106008.html?.tsrc=rss",
-      "published": "2026-12-28T13:51:06Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "financials",
       "headline": "Wall Street \u2018fear gauge\u2019 heads for biggest one-day rise since early December",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f4ece833-c4da-45e4-9524-26f17046d29f&amp;mod=mw_rss_bulletins",
       "published": "2026-12-28T13:39:45Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132342864.html?.tsrc=rss",
-      "published": "2026-12-28T13:23:42Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
-      "published": "2026-12-28T13:00:41Z",
       "sentiment": "neutral"
     },
     {
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cbe37581-1f04-4acb-9cc1-1b84faac1226&amp;mod=mw_rss_bulletins",
       "published": "2026-12-27T14:57:43Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Economic calendar: New Year\u2019s Eve brings jobless-claims data",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b128a44a-18a1-47bf-a167-9d622d525edc&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-27T13:56:01Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-28T18:11:48Z",
-  "source_item_count": 66,
+  "newest_item_published": "2026-12-28T19:10:00Z",
+  "source_item_count": 65,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 17,
+      "fresh": 18,
       "label": "CNBC",
-      "newest": "2026-12-28T18:11:48Z",
+      "newest": "2026-12-28T18:35:11Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-28T17:45:00Z",
+      "newest": "2026-12-28T19:10:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 9,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-28T17:41:34Z",
+      "newest": "2026-12-28T18:18:37Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 11,
+      "contributed": 10,
       "error": null,
-      "fetched": 16,
-      "fresh": 16,
+      "fetched": 15,
+      "fresh": 15,
       "label": "Yahoo Finance",
-      "newest": "2026-12-28T18:01:41Z",
+      "newest": "2026-12-28T18:59:11Z",
       "ok": true
     }
   }
