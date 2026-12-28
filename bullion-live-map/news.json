@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-28T16:12:11Z",
+  "generated_at": "2026-12-28T17:12:09Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+      "published": "2026-12-28T17:10:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Social Security\u2019s new name for age 62 comes with a warning \u2014 a \u2018minimum\u2019 claim could now lock in a 45% cut for life",
+      "image": "news-images/ade817a043b9073b759b41d1.jpg",
+      "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
+      "published": "2026-12-28T17:06:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/28/nvidia-may-be-a-coiled-spring-heres-how-mike-khouw-is-trading-it.html",
+      "published": "2026-12-28T16:59:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "Nasdaq and S&P 500 Falls as Cuba Strike Sends Shockwaves Through Global Markets",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-p-500-falls-cuba-165709158.html?.tsrc=rss",
+      "published": "2026-12-28T16:57:09Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "The retirement cost families aren\u2019t talking about",
+      "image": "news-images/c77bb5c363f697510b38c7b3.jpg",
+      "link": "https://www.marketwatch.com/story/the-retirement-cost-families-arent-talking-about-c7625d53?mod=mw_rss_topstories",
+      "published": "2026-12-28T16:55:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
+      "published": "2026-12-28T16:52:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stock market sinks after U.S. airstrikes against Cuba",
+      "image": null,
+      "link": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss",
+      "published": "2026-12-28T16:47:34Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "How much money you need to save \u2014 by income level \u2014 next year to become wealthy",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=28faba9b-5935-4b8c-b0c1-0df2809b8490&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-28T16:43:59Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "We\u2019re starting positions in what Jim Cramer calls two generational stocks",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
+      "published": "2026-12-28T16:39:30Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Trump suggests U.S. is \u2018not finished\u2019 with Cuba",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=499ef1b9-c8bd-4b1a-bdee-fc80c5f2a942&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-28T16:27:48Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "published": "2026-12-28T16:16:31Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "consumer",
       "headline": "Cruise stocks take a hit as U.S. strikes on Cuba fuel new travel concerns",
@@ -11,7 +99,7 @@
     },
     {
       "category": "energy",
-      "headline": "Dow slips 190 points, oil prices raise slightly as US strikes Cuba",
+      "headline": "Dow slips 190 points, oil prices rise slightly as US strikes Cuba",
       "image": null,
       "link": "https://nypost.com/2026/12/28/business/dow-slips-190-points-as-us-strikes-cuba/?.tsrc=rss",
       "published": "2026-12-28T16:04:37Z",
@@ -23,14 +111,6 @@
       "image": "news-images/cdf9d89bae68e2198425e65a.jpg",
       "link": "https://www.marketwatch.com/story/should-i-retire-to-become-a-babysitting-grandma-was-our-most-popular-retirement-question-this-year-40f5587e?mod=mw_rss_topstories",
       "published": "2026-12-28T15:58:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Trump says Cuba posed \u2018direct threat to our homeland\u2019 after U.S. attacks island",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
-      "published": "2026-12-28T15:54:58Z",
       "sentiment": "neutral"
     },
     {
@@ -82,14 +162,6 @@
       "sentiment": "bearish"
     },
     {
-      "category": "other",
-      "headline": "FAA bars U.S. commercial flights from Cuba airspace after attack",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "published": "2026-12-28T15:08:28Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "financials",
       "headline": "Two Fed hikes, then a surprise cut? Here\u2019s Goldman Sachs\u2019s new 2027 playbook.",
       "image": "news-images/f07c8444aa66146faabc2f4e.jpg",
@@ -131,26 +203,18 @@
     },
     {
       "category": "tech",
+      "headline": "Stocks fall after US military strike on Cuba, renewed AI trade concerns",
+      "image": null,
+      "link": "https://www.foxbusiness.com/markets/stocks-12-28-2026?.tsrc=rss",
+      "published": "2026-12-28T14:42:39Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
       "headline": "Chip-export curbs and strikes on Cuba are factors as U.S. stocks open lower",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3da49173-d5ef-492c-9afe-de426ed08723&amp;mod=mw_rss_bulletins",
       "published": "2026-12-28T14:35:20Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock market sinks after U.S. airstrikes against Cuba",
-      "image": null,
-      "link": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/?.tsrc=rss",
-      "published": "2026-12-28T14:33:32Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Our top 10 things to watch in the stock market Monday",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/28/our-top-10-things-to-watch-in-the-stock-market-monday.html",
-      "published": "2026-12-28T14:33:30Z",
       "sentiment": "neutral"
     },
     {
@@ -162,14 +226,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "consumer",
-      "headline": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "published": "2026-12-28T14:32:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Trump says he will let export control bill become law without his signature",
       "image": null,
@@ -178,16 +234,8 @@
       "sentiment": "neutral"
     },
     {
-      "category": "realestate",
-      "headline": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-      "image": "news-images/11332f809dead306a652b458.jpg",
-      "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-      "published": "2026-12-28T14:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
-      "headline": "Stock Market Today: Futures Fall After U.S. Launches Strikes Against Cuba; Nvidia Leads Chip Stocks Lower",
+      "headline": "Stock Market Today: Major Indexes Fall After U.S. Launches Strikes Against Cuba; Nvidia Leads Chip Stocks Lower",
       "image": null,
       "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12282026-12423672?.tsrc=rss",
       "published": "2026-12-28T13:52:50Z",
@@ -207,14 +255,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f4ece833-c4da-45e4-9524-26f17046d29f&amp;mod=mw_rss_bulletins",
       "published": "2026-12-28T13:39:45Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "From AI bets to oil shocks: turbulent 2026 in six charts",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
-      "published": "2026-12-28T13:29:58Z",
       "sentiment": "neutral"
     },
     {
@@ -243,42 +283,10 @@
     },
     {
       "category": "other",
-      "headline": "Beat the Market the Zacks Way: LSCC, BR, ZIM in Focus",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/beat-market-zacks-way-lscc-130000664.html?.tsrc=rss",
-      "published": "2026-12-28T13:00:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "U.S. stocks fall as Cuba strikes, AI chip curbs weigh on tech shares",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html?.tsrc=rss",
-      "published": "2026-12-28T12:57:29Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
       "headline": "Economic calendar: Trade-gap and business-inventories data on tap",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=15d00f01-ba67-4c7c-a187-46296b27db15&amp;mod=mw_rss_bulletins",
       "published": "2026-12-28T12:43:32Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq slip following US strike on Cuba",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html?.tsrc=rss",
-      "published": "2026-12-28T12:28:57Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Wall Street Futures Decline Premarket Monday as US Strike on Cuba Fuels Geopolitical Tensions",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-decline-premarket-120022997.html?.tsrc=rss",
-      "published": "2026-12-28T12:00:22Z",
       "sentiment": "neutral"
     },
     {
@@ -288,14 +296,6 @@
       "link": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
       "published": "2026-12-28T11:00:01Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "How the world\u2019s super rich are investing in 2027 \u2014 and what they\u2019re avoiding",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/28/billionaire-investing-2027.html",
-      "published": "2026-12-28T06:00:01Z",
-      "sentiment": "neutral"
     },
     {
       "category": "financials",
@@ -322,16 +322,16 @@
       "sentiment": "bearish"
     }
   ],
-  "newest_item_published": "2026-12-28T16:08:00Z",
+  "newest_item_published": "2026-12-28T17:10:40Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 16,
+      "fresh": 17,
       "label": "CNBC",
-      "newest": "2026-12-28T15:54:58Z",
+      "newest": "2026-12-28T17:10:40Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-28T15:58:00Z",
+      "newest": "2026-12-28T17:06:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 8,
+      "contributed": 10,
       "error": null,
       "fetched": 10,
-      "fresh": 8,
+      "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-28T16:08:00Z",
+      "newest": "2026-12-28T16:43:59Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 12,
+      "contributed": 10,
       "error": null,
       "fetched": 18,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-28T16:04:37Z",
+      "newest": "2026-12-28T16:57:09Z",
       "ok": true
     }
   }
