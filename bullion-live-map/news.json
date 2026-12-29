@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-12-29T20:12:10Z",
+  "generated_at": "2026-12-29T20:44:20Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Dow turns positive in final hour, Nasdaq and S&P 500 down as tech stocks retreat",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3ce1e6ae-78ee-4bda-8514-aad6debb7855&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-29T20:33:27Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Dow and S&P 500 on track for their first \u2018death crosses\u2019 since April 2025",
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b1d1d903-657b-40e3-8af6-219dc3ab4e89&amp;mod=mw_rss_bulletins",
       "published": "2026-12-29T00:06:22Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "What student-loan borrowers should be watching in 2027",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3bc1cdec-60e9-4061-954f-9b3e479ccf50&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-28T22:58:27Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-29T19:59:15Z",
+  "newest_item_published": "2026-12-29T20:33:27Z",
   "source_item_count": 66,
   "sources": {
     "cnbc": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-29T19:59:15Z",
+      "newest": "2026-12-29T20:33:27Z",
       "ok": true
     },
     "yahoo_dji": {
