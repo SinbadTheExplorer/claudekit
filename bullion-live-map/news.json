@@ -1,6 +1,38 @@
 {
-  "generated_at": "2026-12-29T20:44:20Z",
+  "generated_at": "2026-12-29T21:12:08Z",
   "headlines": [
+    {
+      "category": "tech",
+      "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "published": "2026-12-29T21:08:46Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=790d976c-d4bd-4b8b-a1ef-5f166674eae3&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-29T21:07:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Gain Late Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-gain-afternoon-210130758.html?.tsrc=rss",
+      "published": "2026-12-29T21:01:30Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-204309534.html?.tsrc=rss",
+      "published": "2026-12-29T20:43:09Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "tech",
       "headline": "Dow turns positive in final hour, Nasdaq and S&P 500 down as tech stocks retreat",
@@ -15,14 +47,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&amp;mod=mw_rss_bulletins",
       "published": "2026-12-29T19:59:15Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-      "published": "2026-12-29T19:44:35Z",
       "sentiment": "neutral"
     },
     {
@@ -266,27 +290,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Update: US Equity Futures Drop Slightly Pre-Bell as Traders Continue to Assess Impact of US Attack on Cuba",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-drop-slightly-134904039.html?.tsrc=rss",
-      "published": "2026-12-29T13:49:04Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "federal",
       "headline": "Stocks bounce back from premarket lows as Treasury yields retreat \u2014 follow live",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=d5639afd-7f11-42b7-8be1-d379ad96c072&amp;mod=mw_rss_bulletins",
       "published": "2026-12-29T13:43:04Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-134109778.html?.tsrc=rss",
-      "published": "2026-12-29T13:41:09Z",
       "sentiment": "neutral"
     },
     {
@@ -312,17 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f9683a98-4b08-4061-8419-fffa5d5ce122&amp;mod=mw_rss_bulletins",
       "published": "2026-12-29T12:41:48Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The big retirement cost that families aren\u2019t talking about",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b1d1d903-657b-40e3-8af6-219dc3ab4e89&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-29T00:06:22Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-29T20:33:27Z",
+  "newest_item_published": "2026-12-29T21:08:46Z",
   "source_item_count": 66,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 27,
       "label": "CNBC",
-      "newest": "2026-12-29T19:44:35Z",
+      "newest": "2026-12-29T21:08:46Z",
       "ok": true
     },
     "marketwatch": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-29T20:33:27Z",
+      "newest": "2026-12-29T21:07:08Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 16,
       "fresh": 16,
       "label": "Yahoo Finance",
-      "newest": "2026-12-29T19:05:25Z",
+      "newest": "2026-12-29T21:01:30Z",
       "ok": true
     }
   }
