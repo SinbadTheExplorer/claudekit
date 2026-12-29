@@ -1,6 +1,78 @@
 {
-  "generated_at": "2026-12-29T16:12:09Z",
+  "generated_at": "2026-12-29T17:12:26Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
+      "image": "news-images/d778b2e058ff123794afed8d.jpg",
+      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+      "published": "2026-12-29T17:04:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Update: US Equity Indexes Fall Amid Thin Trading Volumes, Higher Treasury Yields",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-amid-170038085.html?.tsrc=rss",
+      "published": "2026-12-29T17:00:38Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "consumer",
+      "headline": "Amazon shares are doing something unusual",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/29/amazon-shares-are-doing-something-unusual.html",
+      "published": "2026-12-29T16:55:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Should I start tax-loss harvesting and sell my mutual funds by Dec. 31? My financial adviser says yes.",
+      "image": "news-images/7664f974abffabc7a7c364d5.jpg",
+      "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+      "published": "2026-12-29T16:35:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-29T16:31:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Cyber stocks are up on Alphabet's AI breach \u2014 plus, our next moves on Anthropic, SpaceX",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
+      "published": "2026-12-29T16:16:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+      "published": "2026-12-29T16:12:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
+      "image": "news-images/6d719deba150867502e90b2a.jpg",
+      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "published": "2026-12-29T16:12:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Google says attacker stole code of Gemini AI models in cyber breach",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+      "published": "2026-12-29T16:11:44Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "\u2018Should I retire to become a babysitting grandma?\u2019 was our most popular retirement question this year",
@@ -23,14 +95,6 @@
       "image": "news-images/a0551a9d52f765a3b5945e01.jpg",
       "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
       "published": "2026-12-29T16:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-      "published": "2026-12-29T15:55:32Z",
       "sentiment": "neutral"
     },
     {
@@ -82,43 +146,11 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "image": "news-images/917b8e52967ff323e6d983b9.jpg",
-      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-      "published": "2026-12-29T14:45:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "These are the surprising, affordable places with strong job markets that young families are moving to as living costs climb",
-      "image": "news-images/e521de6925fd1d29d8983437.jpg",
-      "link": "https://www.marketwatch.com/story/these-are-the-surprising-affordable-places-with-strong-job-markets-that-young-families-are-moving-to-as-living-costs-climb-7584188d?mod=mw_rss_topstories",
-      "published": "2026-12-29T14:44:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Gold could bottom well before the Fed stops raising rates \u2014 if it hasn\u2019t already",
-      "image": "news-images/52464f73bc40a60d30edc19b.jpg",
-      "link": "https://www.marketwatch.com/story/gold-could-bottom-well-before-the-fed-stops-raising-rates-if-it-hasnt-already-b78d6126?mod=mw_rss_topstories",
-      "published": "2026-12-29T14:41:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b932ded4-f3f0-4b5b-a04c-6a3d936c9dd9&amp;mod=mw_rss_bulletins",
       "published": "2026-12-29T14:36:12Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Our top 10 things to watch in the stock market Tuesday",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/29/our-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-      "published": "2026-12-29T14:16:41Z",
       "sentiment": "neutral"
     },
     {
@@ -227,7 +259,7 @@
     },
     {
       "category": "other",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq little changed as investors weigh Trump's next move with Cuba",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq slip as investors weigh Trump's next move with Cuba",
       "image": null,
       "link": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html?.tsrc=rss",
       "published": "2026-12-29T12:39:17Z",
@@ -242,35 +274,11 @@
       "sentiment": "bearish"
     },
     {
-      "category": "financials",
-      "headline": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/articles/wall-street-futures-lean-lower-121651299.html?.tsrc=rss",
-      "published": "2026-12-29T12:16:51Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "tech",
       "headline": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
       "published": "2026-12-29T12:03:33Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/28/cuba-flights-halted-after-us-attack.html",
-      "published": "2026-12-29T11:19:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/28/cuba-flight-disruptions-travel-insurance-refunds.html",
-      "published": "2026-12-29T10:23:53Z",
       "sentiment": "neutral"
     },
     {
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=deedd363-7c35-4fd1-ae7f-508d5e0aa9bf&amp;mod=mw_rss_bulletins",
       "published": "2026-12-28T20:07:40Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Young American families are moving to these affordable places with good jobs",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8472e005-c06b-4e49-b8ea-9845b85c8e2d&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-28T19:18:32Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-29T16:07:00Z",
+  "newest_item_published": "2026-12-29T17:04:00Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 24,
+      "fresh": 26,
       "label": "CNBC",
-      "newest": "2026-12-29T15:55:32Z",
+      "newest": "2026-12-29T16:55:33Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-29T16:07:00Z",
+      "newest": "2026-12-29T17:04:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-29T14:36:12Z",
+      "newest": "2026-12-29T16:31:40Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-29T14:45:40Z",
+      "newest": "2026-12-29T17:00:38Z",
       "ok": true
     }
   }
