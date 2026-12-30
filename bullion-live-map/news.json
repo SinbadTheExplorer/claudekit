@@ -1,6 +1,86 @@
 {
-  "generated_at": "2026-12-30T20:12:22Z",
+  "generated_at": "2026-12-30T21:12:09Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "U.S. stocks close lower as Fed minutes suggest more hawkish rate policy in 2027",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e6cf6e69-819e-4677-a604-296375cc1116&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-30T21:04:45Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "published": "2026-12-30T21:02:40Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "published": "2026-12-30T21:01:56Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-204259833.html?.tsrc=rss",
+      "published": "2026-12-30T20:42:59Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Update: US Equity Indexes Slump Following Hawkish Fed Meeting Minutes",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-slump-following-202102835.html?.tsrc=rss",
+      "published": "2026-12-30T20:21:02Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks got cheaper in 2026 without falling. But don\u2019t get too excited yet.",
+      "image": "news-images/a9bbfc612a1728e81501b43a.jpg",
+      "link": "https://www.marketwatch.com/story/stocks-got-cheaper-in-2026-without-falling-but-dont-get-too-excited-yet-40709084?mod=mw_rss_topstories",
+      "published": "2026-12-30T20:21:00Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These.",
+      "image": null,
+      "link": "https://www.fool.com/investing/2026/12/30/the-sp-500-and-dow-are-flirting-with-a-correction-3-blue-chip-stocks-built-for-times-like-these/?.tsrc=rss",
+      "published": "2026-12-30T20:20:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks down sharply in final hour as Fed minutes reveal hawish approach to rates",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=598b81c3-3ace-416c-8df1-d272ec90fbbd&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-30T20:15:56Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "\u2018I have no financial safety net\u2019: I\u2019m 66, rely on Social Security and have just $500 in savings. What hope do I have?",
+      "image": "news-images/c289c6a3606dc68376f7c1fe.jpg",
+      "link": "https://www.marketwatch.com/story/i-have-no-financial-safety-net-im-66-rely-on-social-security-and-have-500-in-savings-what-politician-speaks-for-me-be2126cb?mod=mw_rss_topstories",
+      "published": "2026-12-30T20:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Palantir deepens U.S. defense ties, with Pentagon AI revenue set to double in 2027, analyst says",
+      "image": "news-images/a5113651dcaec005ce002872.jpg",
+      "link": "https://www.marketwatch.com/story/palantir-deepens-u-s-defense-ties-with-pentagon-ai-revenue-set-to-double-in-2027-analyst-says-dafd1550?mod=mw_rss_topstories",
+      "published": "2026-12-30T20:11:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
@@ -90,22 +170,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Treasury yields inch lower as investors assess Fed minutes",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "published": "2026-12-30T19:23:38Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "published": "2026-12-30T19:20:59Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
       "image": null,
@@ -119,22 +183,6 @@
       "image": "news-images/c4c8fc52a2a593ddcc0a8538.jpg",
       "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
       "published": "2026-12-30T19:01:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "My brother kindly took in our father \u2014 but now he\u2019s evicting my sisters from our family home. What can I do?",
-      "image": "news-images/1b5c66fe29d14e472e53ace3.jpg",
-      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "published": "2026-12-30T19:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
-      "image": "news-images/6d719deba150867502e90b2a.jpg",
-      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
-      "published": "2026-12-30T18:54:00Z",
       "sentiment": "neutral"
     },
     {
@@ -167,14 +215,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
       "published": "2026-12-30T18:24:15Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "published": "2026-12-30T18:15:00Z",
       "sentiment": "neutral"
     },
     {
@@ -242,6 +282,14 @@
       "sentiment": "neutral"
     },
     {
+      "category": "other",
+      "headline": "Stocks Inch Higher in Thin Holiday Trade",
+      "image": null,
+      "link": "https://www.barchart.com/story/news/9480089/stocks-inch-higher-in-thin-holiday-trade?.tsrc=rss",
+      "published": "2026-12-30T14:57:24Z",
+      "sentiment": "neutral"
+    },
+    {
       "category": "federal",
       "headline": "Treasury yields ease as market waits to learn what\u2019s been on Fed minds",
       "image": null,
@@ -272,57 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&amp;mod=mw_rss_bulletins",
       "published": "2026-12-30T13:52:06Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Update: US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-134918708.html?.tsrc=rss",
-      "published": "2026-12-30T13:49:18Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Stock Market Today: Major Indexes Fall for 3rd Straight Day as Traders Await Fed Meeting Minutes for Clues on Interest Rates",
-      "image": null,
-      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12302026-12430367?.tsrc=rss",
-      "published": "2026-12-30T13:48:01Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Gold falls to six-week low \u2014 follow MarketWatch\u2019s minute-by-minute live coverage",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=41db513c-2b1e-449c-94a8-2b79bccc9331&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-30T13:43:29Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-130607148.html?.tsrc=rss",
-      "published": "2026-12-30T13:06:07Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "U.S. dollar hits 2026 high \u2014 follow MarketWatch\u2019s live markets coverage",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16baf2e8-6839-419c-aeca-01468cc8839d&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-30T12:56:10Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-cybersecurity-stocks-jump-125223652.html?.tsrc=rss",
-      "published": "2026-12-30T12:52:23Z",
-      "sentiment": "bullish"
     }
   ],
-  "newest_item_published": "2026-12-30T20:00:00Z",
+  "newest_item_published": "2026-12-30T21:04:45Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 29,
       "label": "CNBC",
-      "newest": "2026-12-30T19:47:49Z",
+      "newest": "2026-12-30T21:02:40Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-30T20:00:00Z",
+      "newest": "2026-12-30T20:21:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-30T19:46:42Z",
+      "newest": "2026-12-30T21:04:45Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-30T19:56:32Z",
+      "newest": "2026-12-30T20:42:59Z",
       "ok": true
     }
   }
