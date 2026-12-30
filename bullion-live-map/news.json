@@ -1,6 +1,102 @@
 {
-  "generated_at": "2026-12-30T18:12:10Z",
+  "generated_at": "2026-12-30T19:12:10Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "Treasury yields inch lower as investors assess Fed minutes",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "published": "2026-12-30T19:04:02Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "The VIX is at its lowest level since October \u2014 and that could spell trouble for stocks in the new year",
+      "image": "news-images/c4c8fc52a2a593ddcc0a8538.jpg",
+      "link": "https://www.marketwatch.com/story/the-vix-is-at-its-lowest-level-since-october-and-that-could-spell-trouble-for-stocks-in-the-new-year-40d5743f?mod=mw_rss_topstories",
+      "published": "2026-12-30T19:01:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My brother kindly took in our father \u2014 but now he\u2019s evicting my sisters from our family home. What can I do?",
+      "image": "news-images/1b5c66fe29d14e472e53ace3.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "published": "2026-12-30T19:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "Medicare Advantage to cut back on drugstore freebies, from bandages to vitamins \u2014 what\u2019s next?",
+      "image": "news-images/6d719deba150867502e90b2a.jpg",
+      "link": "https://www.marketwatch.com/story/medicare-advantage-to-cut-back-on-drugstore-freebies-from-bandages-to-vitamins-whats-next-3e0ce678?mod=mw_rss_topstories",
+      "published": "2026-12-30T18:54:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Update: US Equity Indexes Fall as Markets Weigh Diverging Signals From Washington, Havana",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-markets-184945804.html?.tsrc=rss",
+      "published": "2026-12-30T18:49:45Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Decline in Afternoon Trading",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-afternoon-184436023.html?.tsrc=rss",
+      "published": "2026-12-30T18:44:36Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
+      "image": "news-images/5ce4c2c5ecc9dc50e926543f.jpg",
+      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+      "published": "2026-12-30T18:34:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "published": "2026-12-30T18:32:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Equities Fall Intraday as Markets Await Fed Minutes",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/equities-fall-intraday-markets-await-182522336.html?.tsrc=rss",
+      "published": "2026-12-30T18:25:22Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Google says the Gemini hack was material. It hasn\u2019t said why",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "published": "2026-12-30T18:24:15Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "published": "2026-12-30T18:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+      "image": null,
+      "link": "https://www.cnbc.com/make-it/2026/12/30/gen-z-college-career-fairs.html",
+      "published": "2026-12-30T18:14:38Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "financials",
       "headline": "Restaurant bankruptcies hit record high in 2026",
@@ -24,14 +120,6 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-dow-just-logged-172950013.html?.tsrc=rss",
       "published": "2026-12-30T17:29:50Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "tech",
-      "headline": "Google says the Gemini hack was material. It hasn\u2019t said why",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
-      "published": "2026-12-30T17:20:35Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -107,58 +195,10 @@
     },
     {
       "category": "other",
-      "headline": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "published": "2026-12-30T16:26:04Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Internet access is an \u2018essential tool for life\u2019 \u2014 but the cost is keeping older people offline and putting them at risk",
-      "image": "news-images/b5ac84936c5d9f7923d6387d.jpg",
-      "link": "https://www.marketwatch.com/story/internet-access-is-an-essential-tool-for-life-but-the-cost-is-keeping-older-people-offline-and-putting-them-at-risk-a2c3bf86?mod=mw_rss_topstories",
-      "published": "2026-12-30T16:04:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Social Security\u2019s new name for age 62 comes with a warning \u2014 a \u2018minimum\u2019 claim could now lock in a 45% cut for life",
-      "image": "news-images/ade817a043b9073b759b41d1.jpg",
-      "link": "https://www.marketwatch.com/story/social-securitys-new-name-for-age-62-comes-with-a-warning-a-minimum-claim-could-now-lock-in-a-45-cut-for-life-2e40860f?mod=mw_rss_topstories",
-      "published": "2026-12-30T15:57:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Gifting $19,000 tax-free sounds simple \u2014 until family expectations and strings attached get in the way",
-      "image": "news-images/23afee3d6f9fb2413eb243cc.jpg",
-      "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
-      "published": "2026-12-30T15:56:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "The unlikely driver of value stocks\u2019 dramatic outperformance this year",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=009271b0-0459-4c9f-af6a-85bb1f4bcc89&amp;mod=mw_rss_bulletins",
       "published": "2026-12-30T15:43:18Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The secret to value stocks\u2019 blowout success in 2026 came from an unlikely source",
-      "image": "news-images/10876e3b289588681beee29d.jpg",
-      "link": "https://www.marketwatch.com/story/the-secret-to-value-stocks-blowout-success-in-2026-came-from-an-unlikely-source-4b4ef36a?mod=mw_rss_topstories",
-      "published": "2026-12-30T15:33:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Learn how to moneymaxx in the new year",
-      "image": "news-images/6d45054a7fffcd89dad3baf3.jpg",
-      "link": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
-      "published": "2026-12-30T15:30:00Z",
       "sentiment": "neutral"
     },
     {
@@ -219,19 +259,11 @@
     },
     {
       "category": "federal",
-      "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "published": "2026-12-30T13:48:35Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Today: Major Indexes Give Up Early Gains  as Traders Await Fed Meeting Minutes",
+      "headline": "Stock Market Today: Major Indexes Fall for 3rd Straight Day as Traders Await Fed Meeting Minutes for Clues on Interest Rates",
       "image": null,
       "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12302026-12430367?.tsrc=rss",
       "published": "2026-12-30T13:48:01Z",
-      "sentiment": "bullish"
+      "sentiment": "bearish"
     },
     {
       "category": "other",
@@ -240,14 +272,6 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=41db513c-2b1e-449c-94a8-2b79bccc9331&amp;mod=mw_rss_bulletins",
       "published": "2026-12-30T13:43:29Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "published": "2026-12-30T13:33:31Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -282,30 +306,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Stock Futures Rise Ahead of Fed Meeting Minutes",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-fed-123447240.html?.tsrc=rss",
-      "published": "2026-12-30T12:34:47Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "The S&P 500 and the Dow Just Flashed Death Crosses on the Same Day",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/30/the-sp-500-and-the-dow-just-flashed-death-crosses-on-the-same-day/?.tsrc=rss",
-      "published": "2026-12-30T12:03:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "MARKETS LIVE: Wall Street falls, FTSE closes flat as traders await Federal Reserve minutes",
-      "image": null,
-      "link": "https://www.proactiveinvestors.com/companies/news/1104137/markets-live-chipmakers-lift-american-stock-futures-ahead-of-central-bank-minutes-1104137.html?.tsrc=rss",
-      "published": "2026-12-30T11:30:00Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "tech",
       "headline": "AI CEOs set to face off with Congress. Why more safety rules could help Big Tech",
       "image": null,
@@ -322,7 +322,7 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-30T17:39:28Z",
+  "newest_item_published": "2026-12-30T19:04:02Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 28,
       "label": "CNBC",
-      "newest": "2026-12-30T17:39:28Z",
+      "newest": "2026-12-30T19:04:02Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-30T17:15:00Z",
+      "newest": "2026-12-30T19:01:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-30T17:29:50Z",
+      "newest": "2026-12-30T18:49:45Z",
       "ok": true
     }
   }
