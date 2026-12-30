@@ -1,12 +1,44 @@
 {
-  "generated_at": "2026-12-30T14:12:15Z",
+  "generated_at": "2026-12-30T15:12:09Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "Treasury yields ease as market waits to learn what\u2019s been on Fed minds",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=732cbe5f-2bd5-4d77-8ab9-17cb7495219b&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-30T14:52:35Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally \u2014 follow live",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=af5e23d5-2dad-43c1-aa9a-d812ae0393fc&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-30T14:32:25Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "consumer",
+      "headline": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "2026-12-30T14:30:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "Our top 10 things to watch in the stock market Wednesday",
       "image": null,
       "link": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "published": "2026-12-30T14:11:04Z",
+      "published": "2026-12-30T14:17:33Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-higher-equity-141545248.html?.tsrc=rss",
+      "published": "2026-12-30T14:15:45Z",
       "sentiment": "neutral"
     },
     {
@@ -27,7 +59,7 @@
     },
     {
       "category": "other",
-      "headline": "Economic calendar: We\u2019ll learn at 2 what was said at this month\u2019s Fed meeting",
+      "headline": "Economic calendar: We\u2019ll learn at 2 p.m. what\u2019s been on Fed minds",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&amp;mod=mw_rss_bulletins",
       "published": "2026-12-30T13:52:06Z",
@@ -56,6 +88,14 @@
       "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "published": "2026-12-30T13:48:35Z",
       "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes",
+      "image": null,
+      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12302026-12430367?.tsrc=rss",
+      "published": "2026-12-30T13:48:01Z",
+      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -115,7 +155,7 @@
     },
     {
       "category": "other",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view",
+      "headline": "Stock market today: Dow slips, S&P 500 and Nasdaq waver with Fed minutes, Santa Claus rally in focus",
       "image": null,
       "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html?.tsrc=rss",
       "published": "2026-12-30T12:35:30Z",
@@ -171,7 +211,7 @@
     },
     {
       "category": "federal",
-      "headline": "MARKETS LIVE: Chipmakers lift American stock futures ahead of central bank minutes",
+      "headline": "MARKETS LIVE: Wall Street opens mixed as traders await Federal Reserve minutes",
       "image": null,
       "link": "https://www.proactiveinvestors.com/companies/news/1104137/markets-live-chipmakers-lift-american-stock-futures-ahead-of-central-bank-minutes-1104137.html?.tsrc=rss",
       "published": "2026-12-30T11:30:00Z",
@@ -210,14 +250,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "\u2018I found him researching a trip to Japan\u2019: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
-      "image": "news-images/2641725bac2c42b5520fbe52.jpg",
-      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-      "published": "2026-12-30T10:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "From diamonds to wine, luxury investments are in a downturn \u2014 but 'emotional dividends' are paying out",
       "image": null,
@@ -231,22 +263,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/articles/fed-minutes-ai-financing-cyberattacks-093439242.html?.tsrc=rss",
       "published": "2026-12-30T09:34:39Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Buckle Up! Here's How Many Fed Rate Hikes the FOMC, Investors, and Polymarket Are Forecasting in 2027.",
-      "image": null,
-      "link": "https://www.fool.com/investing/2026/12/30/buckle-up-heres-how-many-fed-rate-hikes-fomc-investors-polymarket-forecast-in-2027/?.tsrc=rss",
-      "published": "2026-12-30T09:26:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market News for Dec 30, 2026",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-30-082200138.html?.tsrc=rss",
-      "published": "2026-12-30T08:22:00Z",
       "sentiment": "neutral"
     },
     {
@@ -304,34 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=5d2c98e8-718e-4825-b356-07b2948cfab1&amp;mod=mw_rss_bulletins",
       "published": "2026-12-29T19:59:15Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "U.S. GDP could show no growth at the end of 2026 \u2014 but don\u2019t be fooled",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=3a6dfe6d-cea5-4728-868e-732e3cdeabf8&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-29T19:10:18Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "The race to build self-improving AI has an unconventional contender",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b54949c0-39fe-4115-b849-511688009295&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-29T17:59:47Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-30T14:11:04Z",
-  "source_item_count": 70,
+  "newest_item_published": "2026-12-30T14:52:35Z",
+  "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 28,
+      "fresh": 26,
       "label": "CNBC",
-      "newest": "2026-12-30T14:11:04Z",
+      "newest": "2026-12-30T14:17:33Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2026-12-30T14:00:00Z",
+      "newest": "2026-12-30T14:30:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-30T13:52:06Z",
+      "newest": "2026-12-30T14:52:35Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 11,
       "error": null,
-      "fetched": 20,
-      "fresh": 20,
+      "fetched": 19,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-30T13:49:18Z",
+      "newest": "2026-12-30T14:15:45Z",
       "ok": true
     }
   }
