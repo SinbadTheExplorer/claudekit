@@ -1,6 +1,46 @@
 {
-  "generated_at": "2026-12-30T17:12:07Z",
+  "generated_at": "2026-12-30T18:12:10Z",
   "headlines": [
+    {
+      "category": "financials",
+      "headline": "Restaurant bankruptcies hit record high in 2026",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
+      "published": "2026-12-30T17:39:28Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "industrials",
+      "headline": "Tesla's SpaceX \u2018safety net\u2019 is gone. Now it has to turn hype into reality.",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=39dc6963-9f80-47b6-9d13-2945b8f16fcc&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-30T17:30:57Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "The S&P 500 and Dow just logged \u2019death crosses.\u2019 Can Santa still deliver a rally?",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/p-500-dow-just-logged-172950013.html?.tsrc=rss",
+      "published": "2026-12-30T17:29:50Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Google says the Gemini hack was material. It hasn\u2019t said why",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+      "published": "2026-12-30T17:20:35Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+      "image": "news-images/917b8e52967ff323e6d983b9.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+      "published": "2026-12-30T17:15:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "international",
       "headline": "\u2018I found him researching a trip to Japan\u2019: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
@@ -26,6 +66,14 @@
       "sentiment": "neutral"
     },
     {
+      "category": "other",
+      "headline": "Palo Alto hits a record, shrugs off a downgrade \u2014 plus, a big win for GE Vernova",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
+      "published": "2026-12-30T16:43:50Z",
+      "sentiment": "bearish"
+    },
+    {
       "category": "federal",
       "headline": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote \u2014 and the next one.",
       "image": "news-images/9c6fada175fa7dd4e5ac867e.jpg",
@@ -39,6 +87,14 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/30/us-cuba-attack-trump-un.html",
       "published": "2026-12-30T16:39:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
+      "published": "2026-12-30T16:35:48Z",
       "sentiment": "neutral"
     },
     {
@@ -56,14 +112,6 @@
       "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
       "published": "2026-12-30T16:26:04Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Restaurant bankruptcies hit record high in 2026",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/restaurant-bankruptcies-2026.html",
-      "published": "2026-12-30T16:05:16Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -130,22 +178,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "consumer",
-      "headline": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "published": "2026-12-30T14:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Our top 10 things to watch in the stock market Wednesday",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
-      "published": "2026-12-30T14:17:33Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Exchange-Traded Funds Higher, Equity Futures Mixed Pre-Bell Wednesday Ahead of FOMC Meeting Minutes",
       "image": null,
@@ -195,11 +227,11 @@
     },
     {
       "category": "other",
-      "headline": "Stock Market Today: Major Indexes Are Steady in Early Trading After Two Days of Losses as Traders Await Fed Meeting Minutes",
+      "headline": "Stock Market Today: Major Indexes Give Up Early Gains  as Traders Await Fed Meeting Minutes",
       "image": null,
       "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12302026-12430367?.tsrc=rss",
       "published": "2026-12-30T13:48:01Z",
-      "sentiment": "neutral"
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -215,14 +247,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
       "published": "2026-12-30T13:33:31Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "published": "2026-12-30T13:25:09Z",
       "sentiment": "neutral"
     },
     {
@@ -275,27 +299,11 @@
     },
     {
       "category": "federal",
-      "headline": "MARKETS LIVE: Wall Street opens mixed as traders await Federal Reserve minutes",
+      "headline": "MARKETS LIVE: Wall Street falls, FTSE closes flat as traders await Federal Reserve minutes",
       "image": null,
       "link": "https://www.proactiveinvestors.com/companies/news/1104137/markets-live-chipmakers-lift-american-stock-futures-ahead-of-central-bank-minutes-1104137.html?.tsrc=rss",
       "published": "2026-12-30T11:30:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Oil Prices, Fed Minutes Cap Wall Street Pre-Bell; Asia, Europe Up",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/policy/articles/oil-prices-fed-minutes-cap-111510919.html?.tsrc=rss",
-      "published": "2026-12-30T11:15:10Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
-      "published": "2026-12-30T10:31:09Z",
-      "sentiment": "neutral"
+      "sentiment": "bearish"
     },
     {
       "category": "tech",
@@ -312,26 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=86e01421-e9fc-4afd-9ba0-08868aaf2b4f&amp;mod=mw_rss_bulletins",
       "published": "2026-12-29T22:02:54Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stocks end lower, as Dow and S&P 500 log first 'death crosses' since April 2025",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=790d976c-d4bd-4b8b-a1ef-5f166674eae3&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-29T21:07:08Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-30T17:02:00Z",
+  "newest_item_published": "2026-12-30T17:39:28Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 26,
+      "fresh": 28,
       "label": "CNBC",
-      "newest": "2026-12-30T16:39:00Z",
+      "newest": "2026-12-30T17:39:28Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-30T17:02:00Z",
+      "newest": "2026-12-30T17:15:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-30T16:55:58Z",
+      "newest": "2026-12-30T17:30:57Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-30T14:15:45Z",
+      "newest": "2026-12-30T17:29:50Z",
       "ok": true
     }
   }
