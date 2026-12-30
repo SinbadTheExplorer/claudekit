@@ -1,12 +1,116 @@
 {
-  "generated_at": "2026-12-30T19:12:10Z",
+  "generated_at": "2026-12-30T20:11:15Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "\u2018I work full time\u2019: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+      "image": "news-images/1d1bb40cf2ca8f3a6c1444cf.jpg",
+      "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+      "published": "2026-12-30T20:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "international",
+      "headline": "\u2018I found him researching a trip to Japan\u2019: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
+      "image": "news-images/2641725bac2c42b5520fbe52.jpg",
+      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
+      "published": "2026-12-30T20:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "Michael Burry Swapped His NVIDIA Calls for Broadcom Last Week. Broadcom Has Climbed 26% in a Month, While NVIDIA Is Falling 3% Today",
+      "image": null,
+      "link": "https://247wallst.com/investing/2026/12/30/michael-burry-swapped-his-nvidia-calls-for-broadcom-last-week-broadcom-has-climbed-26-in-a-month-while-nvidia-is-falling-3-today/?.tsrc=rss",
+      "published": "2026-12-30T19:56:32Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Prediction market traders are split on rate outlook for 2027",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
+      "published": "2026-12-30T19:47:49Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Fed officials backed future rate hikes after inflation fight \u2018stalled\u2019: minutes",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=e3dd5504-9086-425a-a035-6758547c2489&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-30T19:46:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "published": "2026-12-30T19:43:41Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/30/elon-musk-disputes-a-new-york-times-article-thats-pressuring-spacex-stock.html",
+      "published": "2026-12-30T19:43:26Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Fed officials backed more aggressive rate hikes in 2027 after inflation fight \u2018stalled\u2019",
+      "image": "news-images/9c6fada175fa7dd4e5ac867e.jpg",
+      "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "published": "2026-12-30T19:42:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
+      "image": "news-images/5ce4c2c5ecc9dc50e926543f.jpg",
+      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
+      "published": "2026-12-30T19:41:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "2026-12-30T19:30:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Should a 35-year-old buy a mobile home? Can you sue your landlord for not fixing the elevator? These were our most-read Dollar Signs columns of 2026.",
+      "image": "news-images/4f4a511b34f1eea9929d7c17.jpg",
+      "link": "https://www.marketwatch.com/story/should-a-35-year-old-buy-a-mobile-home-can-you-sue-your-landlord-for-not-fixing-the-elevator-these-were-our-most-read-dollar-signs-columns-of-2026-277f39c3?mod=mw_rss_topstories",
+      "published": "2026-12-30T19:28:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "federal",
       "headline": "Treasury yields inch lower as investors assess Fed minutes",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "published": "2026-12-30T19:04:02Z",
+      "published": "2026-12-30T19:23:38Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
+      "published": "2026-12-30T19:20:59Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dow, S&P 500 and Nasdaq down sharply as Fed releases December meeting minutes",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=a2da1220-ae21-4a7c-b4f2-ffee68e00f89&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-30T19:19:14Z",
       "sentiment": "neutral"
     },
     {
@@ -47,22 +151,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-decline-afternoon-184436023.html?.tsrc=rss",
       "published": "2026-12-30T18:44:36Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed.",
-      "image": "news-images/5ce4c2c5ecc9dc50e926543f.jpg",
-      "link": "https://www.marketwatch.com/story/the-10-year-treasury-yield-is-on-track-to-finish-the-year-above-5-for-the-first-time-since-2001-heres-how-stocks-have-typically-performed-827c3ae4?mod=mw_rss_topstories",
-      "published": "2026-12-30T18:34:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-      "published": "2026-12-30T18:32:33Z",
       "sentiment": "neutral"
     },
     {
@@ -123,50 +211,10 @@
     },
     {
       "category": "other",
-      "headline": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-      "image": "news-images/917b8e52967ff323e6d983b9.jpg",
-      "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-      "published": "2026-12-30T17:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "\u2018I found him researching a trip to Japan\u2019: My husband, 62, wants to retire. Is it selfish to ask him to wait?",
-      "image": "news-images/2641725bac2c42b5520fbe52.jpg",
-      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-      "published": "2026-12-30T17:02:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "What if there\u2019s no \u2018Santa Claus rally\u2019 again this year? Why investors shouldn\u2019t panic about 2027.",
-      "image": "news-images/7943c09c176a10a57a99ead1.jpg",
-      "link": "https://www.marketwatch.com/story/what-if-theres-no-santa-claus-rally-again-this-year-why-investors-shouldnt-panic-about-2027-1f10b623?mod=mw_rss_topstories",
-      "published": "2026-12-30T17:01:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
       "headline": "Watch the Fed minutes for insight into the last rate decision. And the next.",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=16916aae-7071-4526-8b89-0de8a87f9891&amp;mod=mw_rss_bulletins",
       "published": "2026-12-30T16:55:58Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Palo Alto hits a record, shrugs off a downgrade \u2014 plus, a big win for GE Vernova",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/30/palo-alto-hits-a-record-shrugs-off-a-downgrade-plus-a-big-win-for-ge-vernova.html",
-      "published": "2026-12-30T16:43:50Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "federal",
-      "headline": "How far is the Fed willing to go to smother inflation? Meeting minutes may offer more clues about the December vote \u2014 and the next one.",
-      "image": "news-images/9c6fada175fa7dd4e5ac867e.jpg",
-      "link": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
-      "published": "2026-12-30T16:41:00Z",
       "sentiment": "neutral"
     },
     {
@@ -184,14 +232,6 @@
       "link": "https://www.cnbc.com/2026/12/30/trump-cuba-attack-venezuela-oil.html",
       "published": "2026-12-30T16:35:48Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-      "image": "news-images/2b44cfe9540372db51b90467.jpg",
-      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-      "published": "2026-12-30T16:34:00Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -227,14 +267,6 @@
     },
     {
       "category": "other",
-      "headline": "After years of waiting, some rare disease patients got first treatments this year",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
-      "published": "2026-12-30T14:07:31Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Economic calendar: We\u2019ll learn at 2 p.m. what\u2019s been on Fed minds",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&amp;mod=mw_rss_bulletins",
@@ -247,14 +279,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-134918708.html?.tsrc=rss",
       "published": "2026-12-30T13:49:18Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-      "published": "2026-12-30T13:48:53Z",
       "sentiment": "neutral"
     },
     {
@@ -296,42 +320,18 @@
       "link": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-cybersecurity-stocks-jump-125223652.html?.tsrc=rss",
       "published": "2026-12-30T12:52:23Z",
       "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Stock market today: Dow, S&P 500, Nasdaq fall with Fed minutes, Santa Claus rally in focus",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html?.tsrc=rss",
-      "published": "2026-12-30T12:35:30Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "AI CEOs set to face off with Congress. Why more safety rules could help Big Tech",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=37311e4f-e732-4261-8bb2-7dcbad494daf&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-29T23:20:35Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Want to work less but not ready to retire? Here\u2019s how to make the shift.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=86e01421-e9fc-4afd-9ba0-08868aaf2b4f&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-29T22:02:54Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-30T19:04:02Z",
+  "newest_item_published": "2026-12-30T20:00:00Z",
   "source_item_count": 68,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 28,
+      "fresh": 29,
       "label": "CNBC",
-      "newest": "2026-12-30T19:04:02Z",
+      "newest": "2026-12-30T19:47:49Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-30T19:01:00Z",
+      "newest": "2026-12-30T20:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-30T17:30:57Z",
+      "newest": "2026-12-30T19:46:42Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 18,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-30T18:49:45Z",
+      "newest": "2026-12-30T19:56:32Z",
       "ok": true
     }
   }
