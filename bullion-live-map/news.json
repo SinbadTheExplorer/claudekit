@@ -1,6 +1,94 @@
 {
-  "generated_at": "2026-12-30T13:12:07Z",
+  "generated_at": "2026-12-30T14:12:15Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "Our top 10 things to watch in the stock market Wednesday",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/30/our-top-10-things-to-watch-in-the-stock-market-wednesday.html",
+      "published": "2026-12-30T14:11:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "After years of waiting, some rare disease patients got first treatments this year",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
+      "published": "2026-12-30T14:07:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Should I dip into my 401(k) to pay my credit-card debt? What happens if I lose my job?",
+      "image": "news-images/db034421c6529ac5ae66cafb.jpg",
+      "link": "https://www.marketwatch.com/story/should-i-dip-into-my-401-k-to-pay-my-credit-card-debt-what-happens-if-i-lose-my-job-7b7c7327?mod=mw_rss_topstories",
+      "published": "2026-12-30T14:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Economic calendar: We\u2019ll learn at 2 what was said at this month\u2019s Fed meeting",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-30T13:52:06Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Update: US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-futures-rise-pre-134918708.html?.tsrc=rss",
+      "published": "2026-12-30T13:49:18Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "published": "2026-12-30T13:48:53Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "published": "2026-12-30T13:48:35Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Gold falls to six-week low \u2014 follow MarketWatch\u2019s minute-by-minute live coverage",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=41db513c-2b1e-449c-94a8-2b79bccc9331&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-30T13:43:29Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "published": "2026-12-30T13:33:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "crypto",
+      "headline": "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
+      "published": "2026-12-30T13:25:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "My brother kindly took in our father \u2014 but now he\u2019s evicting my sisters from our family home. What can I do?",
+      "image": "news-images/1b5c66fe29d14e472e53ace3.jpg",
+      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+      "published": "2026-12-30T13:15:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "other",
       "headline": "US Equity Futures Rise Pre-Bell as Traders Await Fed December Minutes",
@@ -66,14 +154,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-      "published": "2026-12-30T12:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "industrials",
       "headline": "The SpaceX \u2018safety net\u2019 is gone. Now Tesla has to turn hype into reality.",
       "image": "news-images/a2b07b5e59918646ace8fbcb.jpg",
@@ -87,6 +167,14 @@
       "image": "news-images/b86b026b0d672bd22bad6d64.jpg",
       "link": "https://www.marketwatch.com/story/the-fed-may-be-finished-hiking-sooner-than-markets-think-why-this-strategist-sees-a-dovish-pivot-coming-ef6173a3?mod=mw_rss_topstories",
       "published": "2026-12-30T11:47:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "MARKETS LIVE: Chipmakers lift American stock futures ahead of central bank minutes",
+      "image": null,
+      "link": "https://www.proactiveinvestors.com/companies/news/1104137/markets-live-chipmakers-lift-american-stock-futures-ahead-of-central-bank-minutes-1104137.html?.tsrc=rss",
+      "published": "2026-12-30T11:30:00Z",
       "sentiment": "neutral"
     },
     {
@@ -115,27 +203,11 @@
     },
     {
       "category": "other",
-      "headline": "After years of waiting, some rare disease patients got first treatments this year",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/some-rare-disease-patients-got-first-approved-treatments-this-year.html",
-      "published": "2026-12-30T11:00:02Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "Claude Desktop privacy backlash tests Anthropic\u2019s safety pitch",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/30/anthropic-claude-privacy-backlash.html",
       "published": "2026-12-30T10:31:09Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "published": "2026-12-30T10:15:02Z",
-      "sentiment": "bearish"
     },
     {
       "category": "international",
@@ -151,14 +223,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/30/luxury-collectibles-investment-emotional-yield.html",
       "published": "2026-12-30T10:13:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "How NFL star Rob Gronkowski built this $13 million real estate portfolio after frugal lifestyle in his rookie years",
-      "image": "news-images/c66d01379a52899dd69d6563.jpg",
-      "link": "https://www.marketwatch.com/story/how-nfl-star-rob-gronkowski-built-this-13-million-real-estate-portfolio-after-frugal-lifestyle-in-his-rookie-years-8c405eff?mod=mw_rss_topstories",
-      "published": "2026-12-30T10:03:00Z",
       "sentiment": "neutral"
     },
     {
@@ -203,58 +267,10 @@
     },
     {
       "category": "tech",
-      "headline": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
-      "published": "2026-12-30T06:23:11Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "China's stock market is headed for its worst year since 2022. Here\u2019s what to expect in 2027",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
-      "published": "2026-12-30T04:51:27Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Jim Cramer Sees Weeks of \u2018Purgatory\u2019 for Stocks After Death Cross Hits S&P 500 and Dow",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/jim-cramer-sees-weeks-purgatory-033136820.html?.tsrc=rss",
-      "published": "2026-12-30T03:31:36Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Dow and S&P 500 see their first \u2018death crosses\u2019 since April 2025",
-      "image": "news-images/8098a5f4cae55e628004f26e.jpg",
-      "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-      "published": "2026-12-30T01:33:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-muted-wall-003500305.html?.tsrc=rss",
-      "published": "2026-12-30T00:35:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
       "headline": "AI CEOs set to face off with Congress. Why more safety rules could help Big Tech",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=37311e4f-e732-4261-8bb2-7dcbad494daf&amp;mod=mw_rss_bulletins",
       "published": "2026-12-29T23:20:35Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html",
-      "published": "2026-12-29T22:24:58Z",
       "sentiment": "neutral"
     },
     {
@@ -304,25 +320,9 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b54949c0-39fe-4115-b849-511688009295&amp;mod=mw_rss_bulletins",
       "published": "2026-12-29T17:59:47Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Tech stocks hit day\u2019s lows as Congress seeks testimony from AI leaders",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ac026795-df8f-4226-b292-e044e188b30b&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-29T16:31:40Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Tentative start for stocks as investors warily eye Treasury yields \u2014 follow live",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b932ded4-f3f0-4b5b-a04c-6a3d936c9dd9&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-29T14:36:12Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-30T13:06:07Z",
+  "newest_item_published": "2026-12-30T14:11:04Z",
   "source_item_count": 70,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 28,
       "label": "CNBC",
-      "newest": "2026-12-30T12:00:01Z",
+      "newest": "2026-12-30T14:11:04Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2026-12-30T12:30:00Z",
+      "newest": "2026-12-30T14:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MW Bulletins",
-      "newest": "2026-12-30T12:56:10Z",
+      "newest": "2026-12-30T13:52:06Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 20,
       "fresh": 20,
       "label": "Yahoo Finance",
-      "newest": "2026-12-30T13:06:07Z",
+      "newest": "2026-12-30T13:49:18Z",
       "ok": true
     }
   }
