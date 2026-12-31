@@ -1,6 +1,54 @@
 {
-  "generated_at": "2026-12-31T18:12:04Z",
+  "generated_at": "2026-12-31T19:12:20Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=0639719f-4ac2-4976-af21-6d8d8f689f5a&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-31T18:47:09Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
+      "image": "news-images/ef1182ef4874f49fac96c1c6.jpg",
+      "link": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
+      "published": "2026-12-31T18:43:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Update: Equities Fall Intraday; Oil Jumps Amid Reports Trump Mulls Iran Strikes",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/articles/equities-fall-intraday-oil-jumps-183531461.html?.tsrc=rss",
+      "published": "2026-12-31T18:35:31Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Edge Lower Thursday Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-182526779.html?.tsrc=rss",
+      "published": "2026-12-31T18:25:26Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How the stock market has been transformed heading into 2027",
+      "image": "news-images/de9cf35198c9efff5aeb8354.jpg",
+      "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
+      "published": "2026-12-31T18:16:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "published": "2026-12-31T18:15:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "federal",
       "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
@@ -106,36 +154,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "energy",
-      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "published": "2026-12-31T16:52:54Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "other",
       "headline": "Three big things that will shape the U.S. economy in 2027",
       "image": "news-images/d624b68554db69c1fdbb035b.jpg",
       "link": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
       "published": "2026-12-31T16:52:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why wealth advisers scrambled to get clients into a strategy that  books losses on purpose",
-      "image": "news-images/b25fb94a1a9bc0a8d1737fb3.jpg",
-      "link": "https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories",
-      "published": "2026-12-31T16:47:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
-      "image": "news-images/1222df8b22f19d9bfc415f3d.jpg",
-      "link": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
-      "published": "2026-12-31T16:43:00Z",
-      "sentiment": "bullish"
     },
     {
       "category": "international",
@@ -175,14 +199,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c8fe16b6-cfda-4970-804d-74ad3d706278&amp;mod=mw_rss_bulletins",
       "published": "2026-12-31T16:07:27Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "U.S. layoffs fell in 2026 to a 57-year low by one measure. There\u2019s good news and bad news.",
-      "image": "news-images/80ff0670c32b009acd656770.jpg",
-      "link": "https://www.marketwatch.com/story/u-s-layoffs-fell-in-2026-to-a-57-year-low-by-one-measure-theres-good-news-and-bad-news-d9f50c34?mod=mw_rss_topstories",
-      "published": "2026-12-31T15:37:00Z",
       "sentiment": "neutral"
     },
     {
@@ -242,20 +258,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Stock Market Today: Major Indexes Tumble as Year-End Slump Continues; S&P 500 Set for Longest Monthly Losing Streak Since 2011",
+      "category": "tech",
+      "headline": "Stock Market Today: Major Indexes Tumble for 4th Straight Day as Tech Stocks Slide; S&P 500 Set for Longest Monthly Losing Streak Since 2011",
       "image": null,
       "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12312026-12433678?.tsrc=rss",
       "published": "2026-12-31T13:51:42Z",
       "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Investors Urged to Go Beyond AI Trade in 2027 as Hawkish Monetary Policy Likely to Undermine Consumers",
-      "image": null,
-      "link": "https://finance.yahoo.com/economy/policy/articles/investors-urged-beyond-ai-trade-134523551.html?.tsrc=rss",
-      "published": "2026-12-31T13:45:23Z",
-      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -282,14 +290,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "energy",
-      "headline": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-equity-futures-132457833.html?.tsrc=rss",
-      "published": "2026-12-31T13:24:57Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "other",
       "headline": "What you need to know about stock and bond trading on New Year\u2019s Eve",
       "image": null,
@@ -314,22 +314,22 @@
       "sentiment": "bullish"
     },
     {
-      "category": "other",
-      "headline": "Should I dip into my 401(k) to pay my credit-card debt?",
+      "category": "healthcare",
+      "headline": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
       "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=732d58b1-638b-40c6-a0f0-ed661163befa&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-31T00:28:36Z",
+      "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+      "published": "2026-12-31T06:00:01Z",
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-31T18:06:35Z",
+  "newest_item_published": "2026-12-31T18:47:09Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 29,
+      "fresh": 28,
       "label": "CNBC",
       "newest": "2026-12-31T18:06:35Z",
       "ok": true
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-31T18:01:00Z",
+      "newest": "2026-12-31T18:43:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,16 +349,16 @@
       "fetched": 10,
       "fresh": 9,
       "label": "MW Bulletins",
-      "newest": "2026-12-31T17:37:34Z",
+      "newest": "2026-12-31T18:47:09Z",
       "ok": true
     },
     "yahoo_dji": {
       "contributed": 12,
       "error": null,
       "fetched": 19,
-      "fresh": 17,
+      "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2026-12-31T17:57:22Z",
+      "newest": "2026-12-31T18:35:31Z",
       "ok": true
     }
   }
