@@ -1,6 +1,110 @@
 {
-  "generated_at": "2026-12-31T16:12:07Z",
+  "generated_at": "2026-12-31T17:12:06Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "published": "2026-12-31T17:08:51Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "international",
+      "headline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "published": "2026-12-31T17:03:21Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Energy investing outlook for 2027: Four themes to watch",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
+      "published": "2026-12-31T17:02:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "image": "news-images/bf622c0e82b99056a2fd9ea2.jpg",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "published": "2026-12-31T16:56:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "published": "2026-12-31T16:52:54Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Three big things that will shape the U.S. economy in 2027",
+      "image": "news-images/d624b68554db69c1fdbb035b.jpg",
+      "link": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
+      "published": "2026-12-31T16:52:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why wealth advisers scrambled to get clients into a strategy that  books losses on purpose",
+      "image": "news-images/b25fb94a1a9bc0a8d1737fb3.jpg",
+      "link": "https://www.marketwatch.com/story/why-wealth-advisers-scrambled-to-get-clients-into-a-strategy-that-books-losses-on-purpose-7709e483?mod=mw_rss_topstories",
+      "published": "2026-12-31T16:47:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "ServiceNow stands out on this list of beaten-down stocks expected to recover in 2027",
+      "image": "news-images/1222df8b22f19d9bfc415f3d.jpg",
+      "link": "https://www.marketwatch.com/story/servicenow-stands-out-on-this-list-of-beaten-down-stocks-expected-to-recover-in-2027-000ed415?mod=mw_rss_topstories",
+      "published": "2026-12-31T16:43:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "international",
+      "headline": "Update: US Equity Indexes Fall in Midday Trading Amid Renewed Middle East Tensions",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-midday-163134656.html?.tsrc=rss",
+      "published": "2026-12-31T16:31:34Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "tech",
+      "headline": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
+      "published": "2026-12-31T16:30:24Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "tech",
+      "headline": "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom",
+      "image": null,
+      "link": "https://www.ibtimes.com/wall-street-stock-market-gains-2027-ai-risks-3811474?.tsrc=rss",
+      "published": "2026-12-31T16:24:47Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "healthcare",
+      "headline": "New Medicaid work requirements are about to go into effect. Many states are not ready",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
+      "published": "2026-12-31T16:20:58Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Stocks drop on final day of 2026 \u2014 plus, how our portfolio may change in 2027",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
+      "published": "2026-12-31T16:15:11Z",
+      "sentiment": "bearish"
+    },
     {
       "category": "other",
       "headline": "The U.S. dollar is on track for its best year since 2015 \u2014 live market updates",
@@ -42,14 +146,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "energy",
-      "headline": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-      "published": "2026-12-31T15:12:39Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "healthcare",
       "headline": "Medicare says it\u2019s \u2018crushing\u2019 waste, fraud and abuse with AI-backed prior authorizations",
       "image": "news-images/744c723cfa3560aa64e58168.jpg",
@@ -82,14 +178,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "international",
-      "headline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
-      "published": "2026-12-31T14:38:59Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "energy",
       "headline": "Oil Jumps on Iran Tensions",
       "image": null,
@@ -106,51 +194,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "\u2018The house feels hostile as we age\u2019: We spent $35,000 making our \u2018forever\u2019 home safe for our retirement",
-      "image": "news-images/d778b2e058ff123794afed8d.jpg",
-      "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-      "published": "2026-12-31T14:28:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Is the stock market open on New Year\u2019s Eve and New Year\u2019s Day?",
-      "image": "news-images/4f6256d077eb8b97ae332cc2.jpg",
-      "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
-      "published": "2026-12-31T14:27:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Learn how to moneymaxx in the new year",
-      "image": "news-images/6d45054a7fffcd89dad3baf3.jpg",
-      "link": "https://www.marketwatch.com/story/moneymaxxing-in-the-new-year-a148260e?mod=mw_rss_topstories",
-      "published": "2026-12-31T14:16:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
-      "image": "news-images/7a152e086c45b1f85c8ea139.jpg",
-      "link": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
-      "published": "2026-12-31T14:14:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "international",
       "headline": "Geopolitical Strains Lower Pre-Markets on New Year's Eve",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/geopolitical-strains-lower-pre-markets-140800960.html?.tsrc=rss",
       "published": "2026-12-31T14:08:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Our top 10 things to watch in the stock market Thursday",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-10-things-to-watch-in-the-stock-market-thursday.html",
-      "published": "2026-12-31T14:07:36Z",
       "sentiment": "neutral"
     },
     {
@@ -226,14 +274,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "federal",
-      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "published": "2026-12-31T13:11:15Z",
-      "sentiment": "bullish"
-    },
-    {
       "category": "international",
       "headline": "US Equity Futures Decline Pre-Bell Amid Trade, War Worries",
       "image": null,
@@ -266,14 +306,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "Blame Goldman and Caterpillar for the Dow Losing 50,000",
-      "image": null,
-      "link": "https://247wallst.com/investing/2026/12/31/blame-goldman-and-caterpillar-for-the-dow-losing-50000/?.tsrc=rss",
-      "published": "2026-12-31T12:13:04Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "energy",
       "headline": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
       "image": null,
@@ -282,48 +314,16 @@
       "sentiment": "bullish"
     },
     {
-      "category": "healthcare",
-      "headline": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-      "published": "2026-12-31T06:00:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/31/crypto-hack-losses-2026.html",
-      "published": "2026-12-31T03:26:20Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "industrials",
-      "headline": "China's factory activity contracts for a third straight month",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
-      "published": "2026-12-31T02:42:53Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Should I dip into my 401(k) to pay my credit-card debt?",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=732d58b1-638b-40c6-a0f0-ed661163befa&amp;mod=mw_rss_bulletins",
       "published": "2026-12-31T00:28:36Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Why cybersecurity stocks look poised to soar again in 2027",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=793d0000-997b-469e-ac27-8d156b483e26&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-30T22:47:05Z",
-      "sentiment": "bullish"
     }
   ],
-  "newest_item_published": "2026-12-31T16:07:27Z",
-  "source_item_count": 70,
+  "newest_item_published": "2026-12-31T17:08:51Z",
+  "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 10,
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 29,
       "label": "CNBC",
-      "newest": "2026-12-31T15:27:24Z",
+      "newest": "2026-12-31T17:08:51Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-31T15:37:00Z",
+      "newest": "2026-12-31T16:56:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 9,
+      "contributed": 8,
       "error": null,
       "fetched": 10,
-      "fresh": 9,
+      "fresh": 8,
       "label": "MW Bulletins",
-      "newest": "2026-12-31T16:07:27Z",
+      "newest": "2026-12-31T16:32:05Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 11,
+      "contributed": 12,
       "error": null,
-      "fetched": 20,
-      "fresh": 18,
+      "fetched": 19,
+      "fresh": 17,
       "label": "Yahoo Finance",
-      "newest": "2026-12-31T14:38:00Z",
+      "newest": "2026-12-31T16:31:34Z",
       "ok": true
     }
   }
