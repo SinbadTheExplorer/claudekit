@@ -1,6 +1,62 @@
 {
-  "generated_at": "2026-12-31T19:12:20Z",
+  "generated_at": "2026-12-31T20:12:04Z",
   "headlines": [
+    {
+      "category": "federal",
+      "headline": "Stocks down sharply in final hour of 2026 as inflation fears push up bond yields",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=07d7dff2-ac3a-4f79-8ba0-02578534941c&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-31T20:07:43Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Sector Update: Energy Stocks Mixed Late Afternoon",
+      "image": null,
+      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-200037310.html?.tsrc=rss",
+      "published": "2026-12-31T20:00:37Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "image": "news-images/bf622c0e82b99056a2fd9ea2.jpg",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "published": "2026-12-31T20:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "After a rough year-end selloff, why Micron\u2019s stock could regain its mojo in 2027",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=8cfa566b-a287-4c90-b9b4-0d886f69323a&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-31T19:38:31Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Our top and bottom 3 stocks this year \u2014 and what the laggards need to get back on track",
+      "image": null,
+      "link": "https://www.cnbc.com/investingclub/2026/12/31/our-top-and-bottom-3-stocks-this-year-and-what-the-laggards-need-to-get-back-on-track.html",
+      "published": "2026-12-31T19:29:07Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "published": "2026-12-31T19:21:31Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "realestate",
+      "headline": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "image": "news-images/7e979feafb31723add8b2b4f.jpg",
+      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "published": "2026-12-31T19:21:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "federal",
       "headline": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
@@ -48,14 +104,6 @@
       "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
       "published": "2026-12-31T18:15:00Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "published": "2026-12-31T18:04:43Z",
-      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -123,6 +171,14 @@
     },
     {
       "category": "other",
+      "headline": "Three big things that will shape the U.S. economy in 2027",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=6988baaf-4359-4303-9ee9-b568c9dfde69&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-31T17:37:34Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
       "headline": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
       "image": "news-images/917b8e52967ff323e6d983b9.jpg",
       "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
@@ -143,22 +199,6 @@
       "image": null,
       "link": "https://www.cnbc.com/2026/12/31/energy-investing-outlook-for-2027-four-themes-to-watch.html",
       "published": "2026-12-31T17:02:05Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "image": "news-images/bf622c0e82b99056a2fd9ea2.jpg",
-      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "published": "2026-12-31T16:56:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Three big things that will shape the U.S. economy in 2027",
-      "image": "news-images/d624b68554db69c1fdbb035b.jpg",
-      "link": "https://www.marketwatch.com/story/three-big-things-that-will-shape-the-u-s-economy-in-2027-3e4d2133?mod=mw_rss_topstories",
-      "published": "2026-12-31T16:52:00Z",
       "sentiment": "neutral"
     },
     {
@@ -184,14 +224,6 @@
       "link": "https://www.cnbc.com/2026/12/31/medicaid-work-requirements-eligibility.html",
       "published": "2026-12-31T16:20:58Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stocks drop on final day of 2026 \u2014 plus, how our portfolio may change in 2027",
-      "image": null,
-      "link": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
-      "published": "2026-12-31T16:15:11Z",
-      "sentiment": "bearish"
     },
     {
       "category": "other",
@@ -250,22 +282,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "Update: US Equity Futures Decline Pre-Bell Amid Trade, War Worries",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/articles/us-equity-futures-decline-pre-135519912.html?.tsrc=rss",
-      "published": "2026-12-31T13:55:19Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "Stock Market Today: Major Indexes Tumble for 4th Straight Day as Tech Stocks Slide; S&P 500 Set for Longest Monthly Losing Streak Since 2011",
-      "image": null,
-      "link": "https://www.investopedia.com/stock-market-today-dow-jones-s-and-p-500-nasdaq-12312026-12433678?.tsrc=rss",
-      "published": "2026-12-31T13:51:42Z",
-      "sentiment": "bearish"
-    },
-    {
       "category": "other",
       "headline": "Economic calendar: Weekly jobless claims are year\u2019s final major data point",
       "image": null,
@@ -290,28 +306,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "other",
-      "headline": "What you need to know about stock and bond trading on New Year\u2019s Eve",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f5242350-c3d4-4023-831f-d84c4379d567&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-31T12:37:38Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "crypto",
       "headline": "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
       "image": null,
       "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
       "published": "2026-12-31T12:27:24Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-31T09:37:14Z",
-      "sentiment": "bullish"
     },
     {
       "category": "healthcare",
@@ -322,7 +322,7 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-31T18:47:09Z",
+  "newest_item_published": "2026-12-31T20:07:43Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
@@ -331,7 +331,7 @@
       "fetched": 30,
       "fresh": 28,
       "label": "CNBC",
-      "newest": "2026-12-31T18:06:35Z",
+      "newest": "2026-12-31T19:29:07Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,25 +340,25 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-31T18:43:00Z",
+      "newest": "2026-12-31T20:00:00Z",
       "ok": true
     },
     "mw_bulletins": {
-      "contributed": 8,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
       "fresh": 9,
       "label": "MW Bulletins",
-      "newest": "2026-12-31T18:47:09Z",
+      "newest": "2026-12-31T20:07:43Z",
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 12,
+      "contributed": 11,
       "error": null,
       "fetched": 19,
-      "fresh": 18,
+      "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-31T18:35:31Z",
+      "newest": "2026-12-31T20:00:37Z",
       "ok": true
     }
   }
