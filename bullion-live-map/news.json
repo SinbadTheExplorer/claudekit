@@ -1,6 +1,30 @@
 {
-  "generated_at": "2027-01-01T14:12:20Z",
+  "generated_at": "2027-01-01T15:12:03Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "image": "news-images/2b44cfe9540372db51b90467.jpg",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "published": "2027-01-01T14:51:00Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "realestate",
+      "headline": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
+      "image": "news-images/7e979feafb31723add8b2b4f.jpg",
+      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
+      "published": "2027-01-01T14:48:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us.",
+      "image": null,
+      "link": "https://www.fool.com/investing/2027/01/01/how-likely-is-it-stock-market-crashes-under-donald-trump-in-2027-heres-what-history-tells-us/?.tsrc=rss",
+      "published": "2027-01-01T14:26:02Z",
+      "sentiment": "bearish"
+    },
     {
       "category": "other",
       "headline": "The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next.",
@@ -107,14 +131,6 @@
     },
     {
       "category": "other",
-      "headline": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-      "image": "news-images/2b44cfe9540372db51b90467.jpg",
-      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-      "published": "2026-12-31T23:07:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
       "headline": "ServiceNow stands out on this list of stocks expected to recover in 2027",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce0fceb3-ccbb-4516-baad-f8a24bf88b49&amp;mod=mw_rss_bulletins",
@@ -127,14 +143,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/why-vici-properties-inc-vici-221505580.html?.tsrc=rss",
       "published": "2026-12-31T22:15:05Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
-      "published": "2026-12-31T22:15:04Z",
       "sentiment": "neutral"
     },
     {
@@ -258,14 +266,6 @@
       "sentiment": "bullish"
     },
     {
-      "category": "realestate",
-      "headline": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-      "image": "news-images/7e979feafb31723add8b2b4f.jpg",
-      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-      "published": "2026-12-31T19:21:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "federal",
       "headline": "Treasurys are flashing a 5% warning for stocks and the economy ahead of 2027",
       "image": null,
@@ -322,7 +322,7 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2027-01-01T13:40:02Z",
+  "newest_item_published": "2027-01-01T14:51:00Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2027-01-01T13:15:00Z",
+      "newest": "2027-01-01T14:51:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -358,7 +358,7 @@
       "fetched": 19,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2027-01-01T13:40:02Z",
+      "newest": "2027-01-01T14:26:02Z",
       "ok": true
     }
   }
