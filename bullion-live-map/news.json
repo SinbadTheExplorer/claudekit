@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T20:12:06Z",
+  "generated_at": "2027-01-01T20:48:52Z",
   "headlines": [
     {
       "category": "other",
-      "headline": "The Dow\u2019s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
+      "headline": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
       "image": null,
-      "link": "https://247wallst.com/investing/2027/01/01/the-dows-10-highest-yielders-beat-the-magnificent-seven-by-18-points/?.tsrc=rss",
-      "published": "2027-01-01T19:32:54Z",
+      "link": "https://247wallst.com/investing/2027/01/01/the-dow-kicked-out-exxon-in-2020-and-verizon-in-2026-both-beat-their-replacements/?.tsrc=rss",
+      "published": "2027-01-01T20:32:13Z",
       "sentiment": "bullish"
     },
     {
@@ -14,8 +14,16 @@
       "headline": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
       "image": "news-images/15ee3017d6ee11357af80848.jpg",
       "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
-      "published": "2027-01-01T18:04:00Z",
+      "published": "2027-01-01T20:30:00Z",
       "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "The Dow\u2019s 10 Highest Yielders Beat the Magnificent Seven by 18 Points",
+      "image": null,
+      "link": "https://247wallst.com/investing/2027/01/01/the-dows-10-highest-yielders-beat-the-magnificent-seven-by-18-points/?.tsrc=rss",
+      "published": "2027-01-01T19:32:54Z",
+      "sentiment": "bullish"
     },
     {
       "category": "realestate",
@@ -195,9 +203,9 @@
     },
     {
       "category": "other",
-      "headline": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+      "headline": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
       "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-teladoc-tdoc-dipped-more-221504626.html?.tsrc=rss",
       "published": "2026-12-31T22:15:04Z",
       "sentiment": "neutral"
     },
@@ -206,14 +214,6 @@
       "headline": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/solaredge-technologies-sedg-dips-more-221504451.html?.tsrc=rss",
-      "published": "2026-12-31T22:15:04Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Why Clearway Energy (CWEN) Dipped More Than Broader Market Today",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-clearway-energy-cwen-dipped-221504655.html?.tsrc=rss",
       "published": "2026-12-31T22:15:04Z",
       "sentiment": "neutral"
     },
@@ -322,7 +322,7 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2027-01-01T19:32:54Z",
+  "newest_item_published": "2027-01-01T20:32:13Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2027-01-01T18:04:00Z",
+      "newest": "2027-01-01T20:30:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -358,7 +358,7 @@
       "fetched": 19,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2027-01-01T19:32:54Z",
+      "newest": "2027-01-01T20:32:13Z",
       "ok": true
     }
   }
