@@ -1,6 +1,54 @@
 {
-  "generated_at": "2027-01-01T17:12:06Z",
+  "generated_at": "2027-01-01T18:12:04Z",
   "headlines": [
+    {
+      "category": "other",
+      "headline": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+      "image": "news-images/15ee3017d6ee11357af80848.jpg",
+      "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+      "published": "2027-01-01T18:04:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "\u2018It was 8 years of torture\u2019: My sister emptied my parents\u2019 $1.8 million estate. She did it so easily.",
+      "image": "news-images/cd5c6bbc20ec9417d93e7461.jpg",
+      "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+      "published": "2027-01-01T18:00:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "\u2018This keeps me awake at night\u2019: Could rogue AI agents empty my bank account and life savings?",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+      "published": "2027-01-01T17:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+      "image": null,
+      "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+      "published": "2027-01-01T17:22:10Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "realestate",
+      "headline": "\u2018I don\u2019t want to blow this opportunity\u2019: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+      "image": "news-images/15b8054fc36953a60001e978.jpg",
+      "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+      "published": "2027-01-01T17:22:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Warren Buffett found 3 \u2018magic beans\u2019 to grow your wealth. I find them invaluable.",
+      "image": "news-images/6e44cf103488265b3a02a66a.jpg",
+      "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+      "published": "2027-01-01T17:15:00Z",
+      "sentiment": "neutral"
+    },
     {
       "category": "consumer",
       "headline": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
@@ -50,38 +98,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "consumer",
-      "headline": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "image": "news-images/bf622c0e82b99056a2fd9ea2.jpg",
-      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "published": "2027-01-01T15:35:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "My brother took in our father \u2014 but now he\u2019s evicting my two sisters from our family home. What can I do?",
-      "image": "news-images/1b5c66fe29d14e472e53ace3.jpg",
-      "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-      "published": "2027-01-01T15:32:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-      "image": "news-images/2b44cfe9540372db51b90467.jpg",
-      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-      "published": "2027-01-01T14:51:00Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "realestate",
-      "headline": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-      "image": "news-images/7e979feafb31723add8b2b4f.jpg",
-      "link": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-      "published": "2027-01-01T14:48:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us.",
       "image": null,
@@ -98,27 +114,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "My husband, 62, wants to retire and take a trip to Japan. Is it wrong to ask him to wait?",
-      "image": "news-images/2641725bac2c42b5520fbe52.jpg",
-      "link": "https://www.marketwatch.com/story/i-found-him-researching-a-trip-to-japan-my-husband-62-wants-to-retire-is-it-selfish-to-ask-him-to-wait-b707e43a?mod=mw_rss_topstories",
-      "published": "2027-01-01T13:15:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "Nike Tops the 2027 Dogs of the Dow. Can It Afford the Dividend?",
       "image": null,
       "link": "https://247wallst.com/investing/2027/01/01/nike-tops-the-2027-dogs-of-the-dow-can-it-afford-the-dividend/?.tsrc=rss",
       "published": "2027-01-01T12:37:23Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "tech",
-      "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
-      "image": null,
-      "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
-      "published": "2027-01-01T11:00:01Z",
       "sentiment": "neutral"
     },
     {
@@ -211,6 +211,14 @@
     },
     {
       "category": "other",
+      "headline": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
+      "published": "2026-12-31T22:15:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
       "headline": "Why SpaceX's $1 trillion revenue goal in 2027 isn\u2019t as \u2018outlandish\u2019 as it sounds",
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f13db55e-cfec-4c05-b393-1d52ca92b407&amp;mod=mw_rss_bulletins",
@@ -231,14 +239,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=9835d84e-1938-4831-85b4-ea82574cedfa&amp;mod=mw_rss_bulletins",
       "published": "2026-12-31T21:04:53Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "federal",
-      "headline": "Social Security\u2019s future, Dolly Parton\u2019s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-      "image": "news-images/5d9de3f1fb1bfb4dc88118be.jpg",
-      "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-      "published": "2026-12-31T20:59:00Z",
       "sentiment": "neutral"
     },
     {
@@ -322,25 +322,25 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2027-01-01T17:00:00Z",
+  "newest_item_published": "2027-01-01T18:04:00Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 25,
+      "fresh": 24,
       "label": "CNBC",
-      "newest": "2027-01-01T11:00:01Z",
+      "newest": "2027-01-01T17:22:10Z",
       "ok": true
     },
     "marketwatch": {
-      "contributed": 10,
+      "contributed": 9,
       "error": null,
       "fetched": 10,
-      "fresh": 10,
+      "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2027-01-01T17:00:00Z",
+      "newest": "2027-01-01T18:04:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -353,7 +353,7 @@
       "ok": true
     },
     "yahoo_dji": {
-      "contributed": 11,
+      "contributed": 12,
       "error": null,
       "fetched": 19,
       "fresh": 18,
