@@ -1,13 +1,165 @@
 {
-  "generated_at": "2026-12-31T21:12:05Z",
+  "generated_at": "2027-01-01T01:52:34Z",
   "headlines": [
     {
-      "category": "energy",
-      "headline": "Prospects of Renewed Attacks on Iran Are Rising. Oil Jumped and Stocks Fell to Close the Year.",
+      "category": "other",
+      "headline": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+      "published": "2026-12-31T23:45:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
+      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
+      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+      "published": "2026-12-31T23:31:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How does your wealth stack up? Our 10 most read personal-finance stories of 2026",
       "image": null,
-      "link": "https://www.ibtimes.com/stocks-fall-renewed-iran-strikes-push-oil-above-90-3811481?.tsrc=rss",
-      "published": "2026-12-31T21:07:47Z",
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=132140da-9d8c-423e-a572-5af35eef27e1&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-31T23:24:42Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "federal",
+      "headline": "Trump hikes Canada auto tariffs to 35%",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "published": "2026-12-31T23:22:08Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "consumer",
+      "headline": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+      "image": "news-images/bf622c0e82b99056a2fd9ea2.jpg",
+      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+      "published": "2026-12-31T23:15:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+      "image": "news-images/2b44cfe9540372db51b90467.jpg",
+      "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+      "published": "2026-12-31T23:07:00Z",
       "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "ServiceNow stands out on this list of stocks expected to recover in 2027",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=ce0fceb3-ccbb-4516-baad-f8a24bf88b49&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-31T22:17:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why VICI Properties Inc. (VICI) Dipped More Than Broader Market Today",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-vici-properties-inc-vici-221505580.html?.tsrc=rss",
+      "published": "2026-12-31T22:15:05Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-teladoc-tdoc-dipped-more-221504626.html?.tsrc=rss",
+      "published": "2026-12-31T22:15:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/solaredge-technologies-sedg-dips-more-221504451.html?.tsrc=rss",
+      "published": "2026-12-31T22:15:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "energy",
+      "headline": "Why Clearway Energy (CWEN) Dipped More Than Broader Market Today",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-clearway-energy-cwen-dipped-221504655.html?.tsrc=rss",
+      "published": "2026-12-31T22:15:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Oneok Inc. (OKE) Dips More Than Broader Market: What You Should Know",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/oneok-inc-oke-dips-more-221504869.html?.tsrc=rss",
+      "published": "2026-12-31T22:15:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why Pacific Biosciences of California (PACB) Dipped More Than Broader Market Today",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-pacific-biosciences-california-pacb-221504044.html?.tsrc=rss",
+      "published": "2026-12-31T22:15:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Rithm (RITM) Sees a More Significant Dip Than Broader Market: Some Facts to Know",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/rithm-ritm-sees-more-significant-221504436.html?.tsrc=rss",
+      "published": "2026-12-31T22:15:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why ATI (ATI) Dipped More Than Broader Market Today",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/why-ati-ati-dipped-more-221504104.html?.tsrc=rss",
+      "published": "2026-12-31T22:15:04Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dropbox (DBX) Suffers a Larger Drop Than the General Market: Key Insights",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dropbox-dbx-suffers-larger-drop-221503978.html?.tsrc=rss",
+      "published": "2026-12-31T22:15:03Z",
+      "sentiment": "bearish"
+    },
+    {
+      "category": "other",
+      "headline": "Annaly Capital Management (NLY) Dips More Than Broader Market: What You Should Know",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/annaly-capital-management-nly-dips-221503536.html?.tsrc=rss",
+      "published": "2026-12-31T22:15:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Dynatrace (DT) Dips More Than Broader Market: What You Should Know",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/dynatrace-dt-dips-more-broader-221503223.html?.tsrc=rss",
+      "published": "2026-12-31T22:15:03Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "other",
+      "headline": "Why SpaceX's $1 trillion revenue goal in 2027 isn\u2019t as \u2018outlandish\u2019 as it sounds",
+      "image": null,
+      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=f13db55e-cfec-4c05-b393-1d52ca92b407&amp;mod=mw_rss_bulletins",
+      "published": "2026-12-31T21:33:23Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "tech",
+      "headline": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
+      "published": "2026-12-31T21:18:13Z",
+      "sentiment": "neutral"
     },
     {
       "category": "other",
@@ -27,7 +179,7 @@
     },
     {
       "category": "tech",
-      "headline": "Nvidia\u2019s stock is having its worst year since 2022 \u2014 why analysts are betting on a big 2027 comeback",
+      "headline": "Nvidia\u2019s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
       "image": "news-images/81f2554dc858c3d16ad3ef55.jpg",
       "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
       "published": "2026-12-31T20:35:00Z",
@@ -35,11 +187,11 @@
     },
     {
       "category": "energy",
-      "headline": "Update: US Equity Indexes Fall Amid Oil Price Surge, China Trade Tensions Over Vehicle Ban",
+      "headline": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
       "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-amid-202608376.html?.tsrc=rss",
-      "published": "2026-12-31T20:26:08Z",
-      "sentiment": "neutral"
+      "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
+      "published": "2026-12-31T20:07:56Z",
+      "sentiment": "bearish"
     },
     {
       "category": "federal",
@@ -47,22 +199,6 @@
       "image": null,
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=07d7dff2-ac3a-4f79-8ba0-02578534941c&amp;mod=mw_rss_bulletins",
       "published": "2026-12-31T20:07:43Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Sector Update: Energy Stocks Mixed Late Afternoon",
-      "image": null,
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mixed-afternoon-200037310.html?.tsrc=rss",
-      "published": "2026-12-31T20:00:37Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "consumer",
-      "headline": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-      "image": "news-images/bf622c0e82b99056a2fd9ea2.jpg",
-      "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-      "published": "2026-12-31T20:00:00Z",
       "sentiment": "neutral"
     },
     {
@@ -114,35 +250,11 @@
       "sentiment": "neutral"
     },
     {
-      "category": "energy",
-      "headline": "Update: Equities Fall Intraday; Oil Jumps Amid Reports Trump Mulls Iran Strikes",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/articles/equities-fall-intraday-oil-jumps-183531461.html?.tsrc=rss",
-      "published": "2026-12-31T18:35:31Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "energy",
-      "headline": "Sector Update: Energy Stocks Edge Lower Thursday Afternoon",
-      "image": null,
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-lower-182526779.html?.tsrc=rss",
-      "published": "2026-12-31T18:25:26Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "other",
       "headline": "How the stock market has been transformed heading into 2027",
       "image": "news-images/de9cf35198c9efff5aeb8354.jpg",
       "link": "https://www.marketwatch.com/story/how-the-stock-market-has-been-transformed-heading-into-2027-f71b8478?mod=mw_rss_topstories",
       "published": "2026-12-31T18:16:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "published": "2026-12-31T18:15:00Z",
       "sentiment": "neutral"
     },
     {
@@ -154,44 +266,12 @@
       "sentiment": "neutral"
     },
     {
-      "category": "consumer",
-      "headline": "The year\u2019s most popular Moneyist letter came from a Walmart worker in his 70s",
-      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
-      "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-      "published": "2026-12-31T18:00:00Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "energy",
-      "headline": "Sector Update: Energy",
+      "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
       "image": null,
-      "link": "https://finance.yahoo.com/energy/articles/sector-energy-175722273.html?.tsrc=rss",
-      "published": "2026-12-31T17:57:22Z",
+      "link": "https://www.cnbc.com/2026/12/31/houthi-mine-red-sea-saudi-arabia-iran-war.html",
+      "published": "2026-12-31T17:45:33Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Want to work less but not ready to retire? Here\u2019s how to make the shift.",
-      "image": "news-images/b9c2bf2a88ef35292d264fa6.jpg",
-      "link": "https://www.marketwatch.com/story/want-to-work-less-but-not-ready-to-retire-heres-how-to-make-the-shift-0001cdf7?mod=mw_rss_topstories",
-      "published": "2026-12-31T17:57:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Update: US Equity Indexes Fall as Oil Prices Surge on Geopolitical Concerns",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-oil-174904667.html?.tsrc=rss",
-      "published": "2026-12-31T17:49:04Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain",
-      "image": null,
-      "link": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-midday-dec-31-markets-slide-as-headwinds-mount-copper-stocks-gain/?.tsrc=rss",
-      "published": "2026-12-31T17:39:25Z",
-      "sentiment": "bullish"
     },
     {
       "category": "tech",
@@ -226,22 +306,6 @@
       "sentiment": "neutral"
     },
     {
-      "category": "international",
-      "headline": "Update: US Equity Indexes Fall in Midday Trading Amid Renewed Middle East Tensions",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-midday-163134656.html?.tsrc=rss",
-      "published": "2026-12-31T16:31:34Z",
-      "sentiment": "bearish"
-    },
-    {
-      "category": "tech",
-      "headline": "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom",
-      "image": null,
-      "link": "https://www.ibtimes.com/wall-street-stock-market-gains-2027-ai-risks-3811474?.tsrc=rss",
-      "published": "2026-12-31T16:24:47Z",
-      "sentiment": "neutral"
-    },
-    {
       "category": "healthcare",
       "headline": "New Medicaid work requirements are about to go into effect. Many states are not ready",
       "image": null,
@@ -256,82 +320,18 @@
       "link": "https://www.marketwatch.com/bulletins/redirect/go?g=c8fe16b6-cfda-4970-804d-74ad3d706278&amp;mod=mw_rss_bulletins",
       "published": "2026-12-31T16:07:27Z",
       "sentiment": "neutral"
-    },
-    {
-      "category": "realestate",
-      "headline": "What leaked remarks by Gucci parent Kering\u2019s CEO say about the state of luxury",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=21854552-a340-4ef0-8013-9a66bc87c920&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-31T15:36:51Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "financials",
-      "headline": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/31/employer-student-loan-repayment-benefits-2027.html",
-      "published": "2026-12-31T15:23:57Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "Stocks Retreat as Crude Prices and Bond Yields Jump",
-      "image": null,
-      "link": "https://www.barchart.com/story/news/9494879/stocks-retreat-as-crude-prices-and-bond-yields-jump?.tsrc=rss",
-      "published": "2026-12-31T15:04:25Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "MarketWatch Live: S&P 500 looks set to end year in four-day tailspin. Again.",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=1a8a0ca5-a1ba-432b-a5e8-1738f13696c2&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-31T15:01:33Z",
-      "sentiment": "bullish"
-    },
-    {
-      "category": "other",
-      "headline": "Economic calendar: Weekly jobless claims are year\u2019s final major data point",
-      "image": null,
-      "link": "https://www.marketwatch.com/bulletins/redirect/go?g=b2dccedb-c494-40b4-88e9-cdd4dd921048&amp;mod=mw_rss_bulletins",
-      "published": "2026-12-31T13:35:07Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Nike: Just buy it \u2014 for less, says Mike Khouw",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/31/nike-just-buy-it-for-less-says-mike-khouw.html",
-      "published": "2026-12-31T13:28:05Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "crypto",
-      "headline": "Bombshell court ruling takes down one of crypto\u2019s hottest trades",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/30/bombshell-court-ruling-takes-down-one-of-cryptos-hottest-trades.html",
-      "published": "2026-12-31T12:27:24Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "healthcare",
-      "headline": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-      "image": null,
-      "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
-      "published": "2026-12-31T06:00:01Z",
-      "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2026-12-31T21:07:47Z",
+  "newest_item_published": "2026-12-31T23:45:00Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 28,
+      "fresh": 29,
       "label": "CNBC",
-      "newest": "2026-12-31T19:29:07Z",
+      "newest": "2026-12-31T23:22:08Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 10,
       "label": "MarketWatch",
-      "newest": "2026-12-31T20:59:00Z",
+      "newest": "2026-12-31T23:45:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -349,7 +349,7 @@
       "fetched": 10,
       "fresh": 9,
       "label": "MW Bulletins",
-      "newest": "2026-12-31T21:04:53Z",
+      "newest": "2026-12-31T23:24:42Z",
       "ok": true
     },
     "yahoo_dji": {
@@ -358,7 +358,7 @@
       "fetched": 19,
       "fresh": 19,
       "label": "Yahoo Finance",
-      "newest": "2026-12-31T21:07:47Z",
+      "newest": "2026-12-31T22:15:05Z",
       "ok": true
     }
   }
