@@ -1,13 +1,29 @@
 {
-  "generated_at": "2027-01-01T21:12:04Z",
+  "generated_at": "2027-01-02T01:56:28Z",
   "headlines": [
     {
       "category": "international",
-      "headline": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "headline": "Trump says the U.S. has launched airstrikes against Iran",
       "image": null,
-      "link": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
-      "published": "2027-01-01T21:01:48Z",
-      "sentiment": "bearish"
+      "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "published": "2027-01-02T01:47:44Z",
+      "sentiment": "bullish"
+    },
+    {
+      "category": "energy",
+      "headline": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
+      "image": "news-images/7db307818f63e9a5d8e10468.jpg",
+      "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
+      "published": "2027-01-02T01:16:00Z",
+      "sentiment": "neutral"
+    },
+    {
+      "category": "financials",
+      "headline": "Prediction: The Dow Will More Than Double Its 1,457-Point Gain in 2027. Here's What History and Wall Street Say",
+      "image": null,
+      "link": "https://www.fool.com/investing/2027/01/01/prediction-the-dow-will-more-than-double-its-1-457-point-gain-in-2027-here-s-what-history-and-wall-street-say/?.tsrc=rss",
+      "published": "2027-01-01T21:25:41Z",
+      "sentiment": "bullish"
     },
     {
       "category": "other",
@@ -32,6 +48,14 @@
       "link": "https://247wallst.com/investing/2027/01/01/the-dows-10-highest-yielders-beat-the-magnificent-seven-by-18-points/?.tsrc=rss",
       "published": "2027-01-01T19:32:54Z",
       "sentiment": "bullish"
+    },
+    {
+      "category": "other",
+      "headline": "Cisco best performing Dow 30 stock of 2026, while Nike is the worst",
+      "image": null,
+      "link": "https://finance.yahoo.com/markets/stocks/articles/cisco-best-performing-dow-30-182410410.html?.tsrc=rss",
+      "published": "2027-01-01T18:24:10Z",
+      "sentiment": "neutral"
     },
     {
       "category": "realestate",
@@ -115,14 +139,6 @@
     },
     {
       "category": "other",
-      "headline": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-      "image": "news-images/a3b29bac92f6352442d9e0dd.jpg",
-      "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-      "published": "2027-01-01T15:45:00Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
       "headline": "How Likely Is It That the Stock Market Crashes Under President Donald Trump in 2027? Here's What History Tells Us.",
       "image": null,
       "link": "https://www.fool.com/investing/2027/01/01/how-likely-is-it-stock-market-crashes-under-donald-trump-in-2027-heres-what-history-tells-us/?.tsrc=rss",
@@ -151,14 +167,6 @@
       "image": null,
       "link": "https://www.fool.com/investing/2027/01/01/alphabet-took-verizon-s-place-in-the-dow-in-june-here-s-which-stock-i-like-better-for-2027/?.tsrc=rss",
       "published": "2027-01-01T08:54:01Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "international",
-      "headline": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-      "image": null,
-      "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-      "published": "2027-01-01T08:05:30Z",
       "sentiment": "neutral"
     },
     {
@@ -207,22 +215,6 @@
       "image": null,
       "link": "https://finance.yahoo.com/markets/stocks/articles/why-vici-properties-inc-vici-221505580.html?.tsrc=rss",
       "published": "2026-12-31T22:15:05Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "other",
-      "headline": "Why Teladoc (TDOC) Dipped More Than Broader Market Today",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/why-teladoc-tdoc-dipped-more-221504626.html?.tsrc=rss",
-      "published": "2026-12-31T22:15:04Z",
-      "sentiment": "neutral"
-    },
-    {
-      "category": "energy",
-      "headline": "SolarEdge Technologies (SEDG) Dips More Than Broader Market: What You Should Know",
-      "image": null,
-      "link": "https://finance.yahoo.com/markets/stocks/articles/solaredge-technologies-sedg-dips-more-221504451.html?.tsrc=rss",
-      "published": "2026-12-31T22:15:04Z",
       "sentiment": "neutral"
     },
     {
@@ -314,6 +306,14 @@
       "sentiment": "neutral"
     },
     {
+      "category": "international",
+      "headline": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+      "image": null,
+      "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+      "published": "2026-12-31T17:03:21Z",
+      "sentiment": "neutral"
+    },
+    {
       "category": "other",
       "headline": "The U.S. dollar is on track for its best year since 2015 \u2014 live market updates",
       "image": null,
@@ -322,16 +322,16 @@
       "sentiment": "neutral"
     }
   ],
-  "newest_item_published": "2027-01-01T21:01:48Z",
+  "newest_item_published": "2027-01-02T01:47:44Z",
   "source_item_count": 69,
   "sources": {
     "cnbc": {
       "contributed": 10,
       "error": null,
       "fetched": 30,
-      "fresh": 20,
+      "fresh": 18,
       "label": "CNBC",
-      "newest": "2027-01-01T21:01:48Z",
+      "newest": "2027-01-02T01:47:44Z",
       "ok": true
     },
     "marketwatch": {
@@ -340,7 +340,7 @@
       "fetched": 10,
       "fresh": 9,
       "label": "MarketWatch",
-      "newest": "2027-01-01T20:30:00Z",
+      "newest": "2027-01-02T01:16:00Z",
       "ok": true
     },
     "mw_bulletins": {
@@ -358,7 +358,7 @@
       "fetched": 19,
       "fresh": 18,
       "label": "Yahoo Finance",
-      "newest": "2027-01-01T20:32:13Z",
+      "newest": "2027-01-01T21:25:41Z",
       "ok": true
     }
   }
